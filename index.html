@@ -131,8 +131,8 @@
   }
   .lvl-card.cleared { border-color: var(--ok); }
   .lvl-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .lvl-name { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
-  .lvl-desc { font-size: 12.5px; color: var(--muted); }
+  .lvl-name { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 6px; line-height: 1.35; word-break: keep-all; }
+  .lvl-desc { font-size: 12.5px; color: var(--muted); word-break: keep-all; }
   .lvl-right {
     flex-shrink: 0;
     text-align: right;
@@ -150,6 +150,19 @@
     color: var(--ink);
   }
   .lvl-badge.ok { background: var(--ok-soft); color: var(--ok); }
+  /* 좁은 모바일: 4·5단계 긴 별명이 한 글자만 다음 줄로 떨어지지 않게 여백·글자 크기 조정 */
+  @media (max-width: 430px) {
+    .lvl-card { padding: 11px 12px; gap: 7px; }
+    .lvl-name { font-size: 14px; gap: 4px; }
+    .lvl-desc { font-size: 12px; }
+    .lvl-right { font-size: 11px; }
+    .lvl-badge { font-size: 10.5px; padding: 2px 6px; }
+  }
+  @media (max-width: 360px) {
+    .lvl-card { padding: 10px 11px; gap: 6px; }
+    .lvl-name { font-size: 13.5px; }
+    .lvl-right { font-size: 10.5px; }
+  }
 
   .btn {
     width: 100%;
@@ -449,15 +462,7 @@
     <div id="review-list" class="review-list hidden"></div>
   </section>
 
-  <!-- DICTIONARY / 50문항 해설 (시작 화면에서만 노출) -->
-  <section id="dictionary" class="card" style="margin-top:14px;">
-    <details>
-      <summary style="cursor:pointer;font-size:14.5px;font-weight:800;list-style:none;">📖 2026 밈·신조어 50선 해설 사전 <span style="font-weight:600;font-size:12px;color:var(--muted);">(눌러서 펼치기)</span></summary>
-      <div id="dict-body" style="margin-top:14px;"></div>
-    </details>
-  </section>
-
-  <footer style="margin-top:18px;text-align:center;font-size:12px;color:var(--muted);">2026 밈·신조어 능력고사 · <a href="privacy.html" style="color:inherit;">개인정보처리방침</a></footer>
+  <footer style="margin-top:18px;text-align:center;font-size:12px;color:var(--muted);">2026 밈·신조어 능력고사 · <a href="guide.html" style="color:inherit;">밈 해설집</a> · <a href="privacy.html" style="color:inherit;">개인정보처리방침</a></footer>
 </div>
 
 <canvas id="share-canvas" width="900" height="1125" style="display:none;"></canvas>
@@ -591,7 +596,6 @@ const elStart = document.getElementById("screen-start");
 const elQuiz = document.getElementById("screen-quiz");
 const elResult = document.getElementById("screen-result");
 const elLevelList = document.getElementById("level-list");
-const elDict = document.getElementById("dictionary");
 
 function getBestKey(lvlId) { return `meme_exam_lvl_${lvlId}_best`; }
 function getClearKey(lvlId) { return `meme_exam_lvl_${lvlId}_cleared`; }
@@ -627,34 +631,6 @@ function renderLevelList() {
 }
 renderLevelList();
 
-function renderDictionary() {
-  const body = document.getElementById("dict-body");
-  if (!body) return;
-  body.innerHTML = "";
-  const frag = document.createDocumentFragment();
-  LEVELS.forEach(lvl => {
-    const head = document.createElement("div");
-    head.style.cssText = "font-size:13.5px;font-weight:800;color:var(--accent);margin:2px 0 8px;";
-    head.textContent = `LV.${lvl.id} ${lvl.name}`;
-    frag.appendChild(head);
-    lvl.questions.forEach((item, i) => {
-      const d = document.createElement("div");
-      d.className = "review-item";
-      d.style.marginBottom = "8px";
-      const qHead = document.createElement("div");
-      qHead.className = "rw-head";
-      qHead.textContent = `${i + 1}. ${item.q}`;
-      const ansLine = document.createElement("div");
-      ansLine.textContent = `정답: ${item.opts[item.ans]} · ${item.exp}`;
-      d.appendChild(qHead);
-      d.appendChild(ansLine);
-      frag.appendChild(d);
-    });
-  });
-  body.appendChild(frag);
-}
-renderDictionary();
-
 document.getElementById("btn-retry").addEventListener("click", () => startLevel(currentLevel.id));
 document.getElementById("btn-home").addEventListener("click", goHome);
 document.getElementById("btn-next").addEventListener("click", nextQuestion);
@@ -678,7 +654,6 @@ function goHome() {
   elQuiz.classList.add("hidden");
   elResult.classList.add("hidden");
   elStart.classList.remove("hidden");
-  elDict.classList.remove("hidden");
   document.getElementById("header-badge").textContent = "총 50문항 · 5초 타임어택";
 }
 
@@ -686,7 +661,6 @@ function startLevel(lvlId) {
   currentLevel = LEVELS.find(l => l.id === lvlId) || LEVELS[0];
   idx = 0; score = 0; combo = 0; maxCombo = 0; correctCount = 0; results = [];
   elStart.classList.add("hidden");
-  elDict.classList.add("hidden");
   elResult.classList.add("hidden");
   elQuiz.classList.remove("hidden");
   document.getElementById("header-badge").textContent = currentLevel.name;

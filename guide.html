@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko" id="top">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>2026 밈·신조어 50선 해설집 | 2026 밈·신조어 능력고사</title>
+<meta name="description" content="2026 밈·신조어 능력고사 5단계 50문항의 문제·정답·해설을 한 번에 보는 해설집. 능력고사를 풀고 나서 보는 걸 추천해요." />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="2026 밈·신조어 50선 해설집" />
+<meta property="og:description" content="5단계 50문항 문제·정답·해설 모음. 능력고사 풀고 나서 보는 걸 추천해요!" />
+<style>
+  :root {
+    --bg: #f6f3ea;
+    --paper: #fffdf7;
+    --ink: #171717;
+    --muted: #66635b;
+    --line: #d9d3c3;
+    --accent: #ff3b30;
+    --accent-soft: #ffe8e6;
+    --ok: #12804a;
+    --ok-soft: #e3f6ec;
+    --shadow: 0 10px 28px rgba(23, 23, 23, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --paper: #1e1e1c;
+      --ink: #f3f1ea;
+      --muted: #a39f93;
+      --line: #33322d;
+      --accent: #ff5a4f;
+      --accent-soft: rgba(255, 90, 79, 0.16);
+      --ok: #30c47a;
+      --ok-soft: rgba(48, 196, 122, 0.16);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  body { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 16px 16px 0; }
+  a { color: inherit; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between;
+    border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
+    padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+  }
+  .top a { text-decoration: none; }
+  .kick { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; margin: 18px 0 6px; }
+  h1 {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 27px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em;
+    word-break: keep-all;
+  }
+  .sub { color: var(--muted); font-size: 13.5px; line-height: 1.55; margin: 0 0 14px; word-break: keep-all; }
+  .notice {
+    background: var(--accent-soft); border: 1.5px solid var(--accent);
+    border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5;
+    margin-bottom: 12px; word-break: keep-all;
+  }
+  .notice b { display: block; margin-bottom: 2px; color: var(--accent); font-size: 13.5px; }
+  .home-btn {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    text-decoration: none; background: var(--ink); color: var(--paper);
+    border: 1.5px solid var(--ink); border-radius: 12px;
+    padding: 12px 16px; font-size: 15px; font-weight: 800; margin-bottom: 16px;
+  }
+  .lvl-nav { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; }
+  .lvl-nav a {
+    flex: 1 1 auto; text-align: center; text-decoration: none;
+    border: 1.5px solid var(--line); border-radius: 999px;
+    padding: 7px 10px; font-size: 12.5px; font-weight: 800; background: var(--paper);
+  }
+  .lvl-sec { margin-bottom: 26px; scroll-margin-top: 12px; }
+  .lvl-head { border-left: 4px solid var(--accent); padding: 2px 0 2px 10px; margin-bottom: 12px; }
+  .lvl-lv { font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 800; color: var(--accent); letter-spacing: 0.08em; }
+  .lvl-title { font-size: 19px; font-weight: 800; margin: 2px 0 4px; line-height: 1.3; word-break: keep-all; }
+  .lvl-desc { font-size: 12.5px; color: var(--muted); margin: 0; line-height: 1.45; word-break: keep-all; }
+  .qa {
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px;
+    padding: 14px 15px; margin-bottom: 10px; box-shadow: var(--shadow);
+  }
+  .qa-tag {
+    display: inline-block; font-size: 11px; font-weight: 800; padding: 2px 8px;
+    border-radius: 6px; background: var(--bg); border: 1px solid var(--line);
+    color: var(--muted); margin-bottom: 8px;
+  }
+  .qa-q { font-size: 15.5px; font-weight: 800; line-height: 1.45; margin: 0 0 10px; word-break: keep-all; }
+  .qa-q .num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 21px; height: 21px; border-radius: 50%; background: var(--ink); color: var(--paper);
+    font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 800;
+    margin-right: 7px; vertical-align: 1px;
+  }
+  .opts { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+  .opt {
+    font-size: 13.5px; line-height: 1.4; color: var(--muted);
+    padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px;
+    word-break: keep-all;
+  }
+  .opt.correct { border-color: var(--ok); background: var(--ok-soft); color: var(--ink); font-weight: 800; }
+  .opt .mk {
+    display: inline-block; font-size: 10.5px; font-weight: 900; background: var(--ok);
+    color: #fff; border-radius: 5px; padding: 1px 6px; margin-right: 5px; vertical-align: 1px;
+  }
+  .exp {
+    font-size: 13px; line-height: 1.5; margin: 0; padding-top: 9px;
+    border-top: 1px dashed var(--line); color: var(--muted); word-break: keep-all;
+  }
+  .exp b { font-size: 11px; font-weight: 900; color: var(--ok); margin-right: 5px; }
+  .backtop { text-align: center; margin: 6px 0 18px; font-size: 12.5px; }
+  footer {
+    margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line);
+    text-align: center; font-size: 12px; color: var(--muted); line-height: 1.6;
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span>2026 밈·신조어 능력고사</span>
+    <a href="index.html">← 홈</a>
+  </div>
+
+  <div class="kick">SPOILER BOOK · 5단계 50문항</div>
+  <h1>2026 밈·신조어 50선 해설집</h1>
+  <p class="sub">능력고사 5단계, 50문항의 문제와 정답, 해설을 한 번에 모았어요. 헷갈렸던 밈은 여기서 바로 확인하세요.</p>
+
+  <div class="notice">
+    <b>⚠️ 스포일러 주의</b>
+    능력고사 풀고 나서 보는 걸 추천해요! 정답이 다 나와 있어요.
+  </div>
+
+  <a class="home-btn" href="index.html">← 능력고사 홈으로 돌아가기</a>
+
+  <div class="lvl-nav">
+      <a href="#lv1">LV.1</a>
+      <a href="#lv2">LV.2</a>
+      <a href="#lv3">LV.3</a>
+      <a href="#lv4">LV.4</a>
+      <a href="#lv5">LV.5</a>
+  </div>
+
+    <section class="lvl-sec" id="lv1">
+      <div class="lvl-head">
+        <div class="lvl-lv">LV.1</div>
+        <h2 class="lvl-title">🗿 디지털 석기시대</h2>
+        <p class="lvl-desc">입문 · 이 정도도 모르면 폰으로 알람만 켜는 수준</p>
+      </div>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">1</span>'느좋'은 무슨 뜻의 줄임말일까요?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>느낌 좋다</li>
+          <li class="opt">느리게 좋아짐</li>
+          <li class="opt">느긋하게 즐김</li>
+          <li class="opt">느린 좋아요</li>
+        </ol>
+        <p class="exp"><b>해설</b>분위기나 감성이 마음에 들 때 '여기 완전 느좋이다'처럼 쓰는 말이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">2</span>'추구미'가 뜻하는 말로 알맞은 것은?</h3>
+        <ol class="opts">
+          <li class="opt">추억하고 싶은 미래</li>
+          <li class="opt correct"><span class="mk">정답</span>내가 닮고 싶은 이미지</li>
+          <li class="opt">추천하는 맛집 미식</li>
+          <li class="opt">추가 구매한 아이템</li>
+        </ol>
+        <p class="exp"><b>해설</b>자신이 지향하고 닮고 싶어 하는 분위기나 스타일을 '추구미'라고 해요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">3</span>SNS에서 '분좋카'를 찾는다 할 때 '분좋카'는?</h3>
+        <ol class="opts">
+          <li class="opt">분식 좋아하는 카톡방</li>
+          <li class="opt correct"><span class="mk">정답</span>분위기 좋은 카페</li>
+          <li class="opt">분실물 조회 카드</li>
+          <li class="opt">분명 좋은 카메라</li>
+        </ol>
+        <p class="exp"><b>해설</b>사진 찍기 좋고 감성 있는 '분위기 좋은 카페'의 줄임말이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">4</span>운동 끝난 뒤 인증샷에 꼭 붙이는 '오운완'의 뜻은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>오늘 운동 완료</li>
+          <li class="opt">오전 운세 완벽</li>
+          <li class="opt">오랜 운명 만남</li>
+          <li class="opt">오후 운영 완료</li>
+        </ol>
+        <p class="exp"><b>해설</b>'오늘 운동 완료'의 줄임말로 헬스·러닝 인증할 때 단골 태그예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">5</span>일이나 약속을 정하자마자 캘린더에 바로 적어두는 걸 뜻하는 말은?</h3>
+        <ol class="opts">
+          <li class="opt">일정 박제</li>
+          <li class="opt correct"><span class="mk">정답</span>캘박</li>
+          <li class="opt">달력 찜</li>
+          <li class="opt">스케줄 픽</li>
+        </ol>
+        <p class="exp"><b>해설</b>'캘린더 박제'를 줄여서 '캘박'이라고 해요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">6</span>점심 메뉴 추천해 달라는 뜻으로 직장에서 자주 쓰는 줄임말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>점메추</li>
+          <li class="opt">밥메고</li>
+          <li class="opt">런치픽</li>
+          <li class="opt">점심콜</li>
+        </ol>
+        <p class="exp"><b>해설</b>'점심 메뉴 추천'을 줄여 '점메추', 저녁은 '저메추'라고 써요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">7</span>'알잘딱깔센'에서 빠진 단어 조합으로 맞는 것은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>알아서 잘 딱 깔끔하고 센스있게</li>
+          <li class="opt">알고 보면 잘생기고 딱 센스있게</li>
+          <li class="opt">알뜰하고 잘나고 딱 깔끔한 센스</li>
+          <li class="opt">알차고 잘하고 딱 끝내는 센스</li>
+        </ol>
+        <p class="exp"><b>해설</b>'알아서 잘 딱 깔끔하고 센스있게'의 앞 글자를 딴 대표 줄임말이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">8</span>이상이 전혀 꺾이지 않고 끝까지 밀고 나간다는 뜻의 '중꺾마' 원문은?</h3>
+        <ol class="opts">
+          <li class="opt">중간에 꺾여도 마음만은</li>
+          <li class="opt correct"><span class="mk">정답</span>중요한 건 꺾이지 않는 마음</li>
+          <li class="opt">중심만 꺾이지 마라</li>
+          <li class="opt">중독은 꺾기 힘든 마음</li>
+        </ol>
+        <p class="exp"><b>해설</b>e스포츠 인터뷰에서 시작돼 국민 유행어가 된 '중요한 건 꺾이지 않는 마음'이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">9</span>화려하거나 부지런하게 하루를 알차게 사는 걸 뜻하는 말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>갓생</li>
+          <li class="opt">풀생</li>
+          <li class="opt">진생</li>
+          <li class="opt">핫생</li>
+        </ol>
+        <p class="exp"><b>해설</b>신(God)과 인생을 합친 말로 모범적이고 부지런한 루틴을 뜻해요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.1 · 기초</div>
+        <h3 class="qa-q"><span class="num">10</span>'스불재'는 무슨 상황일 때 쓰는 말일까요?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>스스로 불러온 재앙</li>
+          <li class="opt">스타일이 불타는 재능</li>
+          <li class="opt">스쳐 지나간 불운한 재회</li>
+          <li class="opt">스피드가 붙은 재테크</li>
+        </ol>
+        <p class="exp"><b>해설</b>내가 스스로 일을 벌여 놓고 내가 힘들어할 때 쓰는 자학 줄임말이에요.</p>
+      </article>
+    </section>
+    <section class="lvl-sec" id="lv2">
+      <div class="lvl-head">
+        <div class="lvl-lv">LV.2</div>
+        <h2 class="lvl-title">🦖 2016년 냉동인간</h2>
+        <p class="lvl-desc">일반 · 인스타·유튜브 좀 본다면 맞춰야 하는 밈</p>
+      </div>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 생활 밈</div>
+        <h3 class="qa-q"><span class="num">1</span>부정적인 상황도 억지로 초긍정으로 뒤집어 생각하는 '원영적 사고'의 대표 감탄사는?</h3>
+        <ol class="opts">
+          <li class="opt">해피엔딩</li>
+          <li class="opt correct"><span class="mk">정답</span>럭키비키</li>
+          <li class="opt">완전땡큐</li>
+          <li class="opt">포지티브</li>
+        </ol>
+        <p class="exp"><b>해설</b>장원영 이름(비키)과 럭키를 합친 '오히려 좋아' 상위 호환 유행어예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 성향 밈</div>
+        <h3 class="qa-q"><span class="num">2</span>요즘 MBTI 대신 유행한 '에겐남 · 테토녀'에서 '테토'는 무엇의 줄임말일까요?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>테스토스테론 성향</li>
+          <li class="opt">테크노 토크 마니아</li>
+          <li class="opt">테이블 토핑 고수</li>
+          <li class="opt">테니스 토너먼트 중독</li>
+        </ol>
+        <p class="exp"><b>해설</b>남성 호르몬 테스토스테론(적극·직진 이미지)에서 따온 성향 분류예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 디저트 밈</div>
+        <h3 class="qa-q"><span class="num">3</span>올해 초 오픈런까지 부른 디저트 줄임말 '두쫀쿠'는 무엇일까요?</h3>
+        <ol class="opts">
+          <li class="opt">두툼한 쫀득쿠키</li>
+          <li class="opt correct"><span class="mk">정답</span>두바이 쫀득쿠키</li>
+          <li class="opt">두유 쫀득크림빵</li>
+          <li class="opt">두부 쫀득쿠키슈</li>
+        </ol>
+        <p class="exp"><b>해설</b>두바이 초콜릿 유행 뒤를 이어 품절 대란을 부른 '두바이 쫀득쿠키'예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 인물 밈</div>
+        <h3 class="qa-q"><span class="num">4</span>겉은 해맑고 순한데 눈빛만은 묘하게 집요하거나 광기가 서린 사람을 부르는 말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>맑눈광</li>
+          <li class="opt">순눈독</li>
+          <li class="opt">해맑광</li>
+          <li class="opt">백안광</li>
+        </ol>
+        <p class="exp"><b>해설</b>'맑은 눈의 광인'을 줄여서 '맑눈광'이라고 불러요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 취향 밈</div>
+        <h3 class="qa-q"><span class="num">5</span>내 마음에 쏙 들어서 완전 내 스타일이라는 뜻의 줄임말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>완내스</li>
+          <li class="opt">찐내픽</li>
+          <li class="opt">딱내취</li>
+          <li class="opt">풀내맘</li>
+        </ol>
+        <p class="exp"><b>해설</b>'완전 내 스타일'의 줄임말이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 소비 밈</div>
+        <h3 class="qa-q"><span class="num">6</span>자기 돈은 잘 안 쓰면서 남의 소비는 엄청 부추기는 사람을 뜻하는 말은?</h3>
+        <ol class="opts">
+          <li class="opt">소추요정</li>
+          <li class="opt correct"><span class="mk">정답</span>소비요정</li>
+          <li class="opt">카드요정</li>
+          <li class="opt">지름신부</li>
+        </ol>
+        <p class="exp"><b>해설</b>원래 잘 사는 사람도 뜻하지만 친구한테 '사라 사' 부추길 때도 많이 써요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 리액션</div>
+        <h3 class="qa-q"><span class="num">7</span>전 UFC 파이터 김동현 선수가 뭘 하든 진지하게 던져 밈이 된 멘트는?</h3>
+        <ol class="opts">
+          <li class="opt">오늘도 득근하셨네</li>
+          <li class="opt correct"><span class="mk">정답</span>운동 많이 된다</li>
+          <li class="opt">단백질 챙기셔야죠</li>
+          <li class="opt">텐션 미쳤다</li>
+        </ol>
+        <p class="exp"><b>해설</b>엉뚱한 동작 앞에서도 담담하게 '운동 많이 된다', '도움 많이 된다'고 하는 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 캐릭터 밈</div>
+        <h3 class="qa-q"><span class="num">8</span>선글라스 쓰고 바지 주머니에 손 넣은 채 '별일 아니야' 표정을 짓는 강아지 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>칠가이</li>
+          <li class="opt">쿨독</li>
+          <li class="opt">스웩멍</li>
+          <li class="opt">릴랙스독</li>
+        </ol>
+        <p class="exp"><b>해설</b>여유롭게 넘기라는 뜻의 '칠가이(Chill Guy)' 밈으로 전 세계적으로 유행했어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 식물 밈</div>
+        <h3 class="qa-q"><span class="num">9</span>반려식물을 정성스럽게 키우는 사람을 부르는 신조어는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>식집사</li>
+          <li class="opt">풀부모</li>
+          <li class="opt">화분러</li>
+          <li class="opt">초록맘</li>
+        </ol>
+        <p class="exp"><b>해설</b>고양이 '냥집사'처럼 식물을 돌보는 사람을 '식집사'라고 불러요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.2 · 응원 밈</div>
+        <h3 class="qa-q"><span class="num">10</span>뭔가 시작하기 전에 기합 넣듯 외치는 유행어는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>가보자고</li>
+          <li class="opt">달려보시</li>
+          <li class="opt">뛰어가자</li>
+          <li class="opt">해보자고</li>
+        </ol>
+        <p class="exp"><b>해설</b>작은 일에도 '가보자고!'를 붙이며 텐션을 끌어올리는 유행어예요.</p>
+      </article>
+    </section>
+    <section class="lvl-sec" id="lv3">
+      <div class="lvl-head">
+        <div class="lvl-lv">LV.3</div>
+        <h2 class="lvl-title">👔 영포티 의심자</h2>
+        <p class="lvl-desc">실전 · 올해 스레드·인스타를 실제로 휩쓴 밈</p>
+      </div>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 성격 테스트</div>
+        <h3 class="qa-q"><span class="num">1</span>'사망자', '가난뱅이'처럼 웃픈 자학 코드로 SNS에서 화제가 된 4글자 성격 테스트는?</h3>
+        <ol class="opts">
+          <li class="opt">KBTI</li>
+          <li class="opt">FBTI</li>
+          <li class="opt correct"><span class="mk">정답</span>SBTI</li>
+          <li class="opt">NBTI</li>
+        </ol>
+        <p class="exp"><b>해설</b>Silly Big Personality Test의 약자로 웃픈 자학 유형과 궁합으로 터졌어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 댓글 밈</div>
+        <h3 class="qa-q"><span class="num">2</span>릴스나 스레드에서 정보를 반만 주고 "궁금하면 ○○○을 입력하세요"로 댓글을 유도하던 밈은?</h3>
+        <ol class="opts">
+          <li class="opt">야옹야옹</li>
+          <li class="opt">메롱메롱</li>
+          <li class="opt">삐약삐약</li>
+          <li class="opt correct"><span class="mk">정답</span>냐냐냥</li>
+        </ol>
+        <p class="exp"><b>해설</b>자동 DM·댓글 유도로 숏폼을 도배한 '냐냐냥' 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 세대 밈</div>
+        <h3 class="qa-q"><span class="num">3</span>원래 '젊게 사는 40대'였지만, 요즘은 눈치 없이 젊어 보이려 애쓰는 사람을 꼬집을 때 쓰는 말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>영포티</li>
+          <li class="opt">네오포티</li>
+          <li class="opt">힙포티</li>
+          <li class="opt">올드포티</li>
+        </ol>
+        <p class="exp"><b>해설</b>나잇값 못 하는 착장이나 말투를 풍자할 때 '영포티'라고 많이 썼어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 밸런스 밈</div>
+        <h3 class="qa-q"><span class="num">4</span>좌석 배치도에 최악 또는 최애 캐릭터를 앉혀 놓고 "너라면 어디 앉음?" 묻는 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>비행기 옆자리 고르기</li>
+          <li class="opt">고속버스 뒷자리 챌린지</li>
+          <li class="opt">지하철 맞은편 테스트</li>
+          <li class="opt">영화관 명당 월드컵</li>
+        </ol>
+        <p class="exp"><b>해설</b>장시간 비행 좌석에 캐릭터를 배치해 댓글 싸움을 부른 '비행기 옆자리 고르기'예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 복고 밈</div>
+        <h3 class="qa-q"><span class="num">5</span>정교한 AI 영상에 지쳐 '10년 전 저화질 감성으로 돌아가자'며 올해 다시 유행한 복고 코드는?</h3>
+        <ol class="opts">
+          <li class="opt">2002년 감성</li>
+          <li class="opt correct"><span class="mk">정답</span>2016년 감성</li>
+          <li class="opt">1999년 감성</li>
+          <li class="opt">2010년 감성</li>
+        </ol>
+        <p class="exp"><b>해설</b>스냅챗 필터와 저화질 사진으로 돌아가자는 '2026 is the new 2016' 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 사주 밈</div>
+        <h3 class="qa-q"><span class="num">6</span>인스타 스토리에 내 생일 결과를 올리고 친구가 링크를 눌러 궁합을 확인하던 올해 9월 유행 놀이는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>귀인 지도</li>
+          <li class="opt">수호천사 테스트</li>
+          <li class="opt">전생 인연표</li>
+          <li class="opt">띠별 케미판</li>
+        </ol>
+        <p class="exp"><b>해설</b>'생일로 알아보는 귀인 지도'가 인스타 스토리 링크 공유로 크게 돌았어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 연애 밈</div>
+        <h3 class="qa-q"><span class="num">7</span>프로필 대신 매시간 2초 영상으로 3일간 일상을 공유하고 만나는 신종 소개팅은?</h3>
+        <ol class="opts">
+          <li class="opt">블라인드 데이트</li>
+          <li class="opt">릴스 스와이프팅</li>
+          <li class="opt">타임캡슐 소개팅</li>
+          <li class="opt correct"><span class="mk">정답</span>셋로그 3일팅</li>
+        </ol>
+        <p class="exp"><b>해설</b>2초짜리 리얼 일상 영상을 3일간 보며 만나는 '셋로그 3일팅'이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 모임 밈</div>
+        <h3 class="qa-q"><span class="num">8</span>뒤풀이나 다음 약속 부담 없이, 딱 하나의 경험만 같이 하고 쿨하게 흩어지는 모임 문화는?</h3>
+        <ol class="opts">
+          <li class="opt">원데이 클럽</li>
+          <li class="opt">제로 미팅</li>
+          <li class="opt correct"><span class="mk">정답</span>숏셜링</li>
+          <li class="opt">쿨게더</li>
+        </ol>
+        <p class="exp"><b>해설</b>가볍고 짧게 경험만 나누고 끝내는 '숏셜링'이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 소비 밈</div>
+        <h3 class="qa-q"><span class="num">9</span>이것저것 따지지 않고 '지금 당장 기분 좋아지는 소비'를 부르는 요즘 식 소비 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>도파민 쇼핑</li>
+          <li class="opt">감정 플렉스</li>
+          <li class="opt">즉흥 리워드</li>
+          <li class="opt">텐션 결제</li>
+        </ol>
+        <p class="exp"><b>해설</b>스트레스 풀려고 숏폼 보듯 충동적으로 결제하는 걸 '도파민 쇼핑'이라 해요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.3 · 사주 테스트</div>
+        <h3 class="qa-q"><span class="num">10</span>올해 8월 X와 스레드에서 생년월일로 사주를 계산해 닮은 캐릭터를 뽑아주던 테스트는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>운명의 포켓몬</li>
+          <li class="opt">사주 디즈니</li>
+          <li class="opt">오행 산리오</li>
+          <li class="opt">간지 지브리</li>
+        </ol>
+        <p class="exp"><b>해설</b>생년월일 오행을 분석해 닮은 포켓몬과 궁합을 뽑아주는 '내 운명의 포켓몬'이에요.</p>
+      </article>
+    </section>
+    <section class="lvl-sec" id="lv4">
+      <div class="lvl-head">
+        <div class="lvl-lv">LV.4</div>
+        <h2 class="lvl-title">💉 도파민 수액 24시간 투여중</h2>
+        <p class="lvl-desc">고인물 · 하루에 릴스 1시간 이상 안 보면 헷갈림</p>
+      </div>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 숏폼 밈</div>
+        <h3 class="qa-q"><span class="num">1</span>AI로 만든 기괴한 캐릭터(운동화 신은 상어 등)와 엉터리 이탈리아어 음성이 붙어 유행한 밈은?</h3>
+        <ol class="opts">
+          <li class="opt">스페니쉬 딥페이크</li>
+          <li class="opt">프렌치 AI 챌린지</li>
+          <li class="opt correct"><span class="mk">정답</span>이탈리안 브레인롯</li>
+          <li class="opt">로마 밈 바이러스</li>
+        </ol>
+        <p class="exp"><b>해설</b>트랄랄레로 트랄랄라 같은 기묘한 AI 캐릭터들이 유행한 '이탈리안 브레인롯'이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 대사 밈</div>
+        <h3 class="qa-q"><span class="num">2</span>크리에이터 팔리아치의 대사에서 나와 '[휴가]에서 누가 돌아왔게~?'처럼 변형해 쓰던 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>감옥에서 누가 돌아왔게</li>
+          <li class="opt">군대에서 누가 돌아왔게</li>
+          <li class="opt">우주에서 누가 돌아왔게</li>
+          <li class="opt">출장에서 누가 돌아왔게</li>
+        </ol>
+        <p class="exp"><b>해설</b>특유의 억양으로 '감옥에서 누가 돌아왔게~?'를 패러디하던 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 자기소개 밈</div>
+        <h3 class="qa-q"><span class="num">3</span>출생연도와 직업을 먼저 밝힌 뒤 반전 한 줄로 웃기는 자기소개 밈 포맷은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>나 ○○년생 ○○인데</li>
+          <li class="opt">우리 집 ○○인데</li>
+          <li class="opt">어제까지 ○○였는데</li>
+          <li class="opt">사실 나 ○○인데</li>
+        </ol>
+        <p class="exp"><b>해설</b>'나 98년생 개발자인데~' 뒤에 엉뚱한 반전을 붙이는 밈이 유행했어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 직장 밈</div>
+        <h3 class="qa-q"><span class="num">4</span>'밤마다 남의 서버에 몰래 코드를 심습니다(개발자)'처럼 내 일을 수상하게 포장해 말하는 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>내 직업 불법적으로 설명하기</li>
+          <li class="opt">내 일 은밀하게 자랑하기</li>
+          <li class="opt">월급루팡 공식 보고서</li>
+          <li class="opt">직업 스릴러 번역기</li>
+        </ol>
+        <p class="exp"><b>해설</b>멀쩡한 직업을 범죄 조직원처럼 과장해 웃음을 주는 '내 직업 불법적으로 설명하기'예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 음식 밈</div>
+        <h3 class="qa-q"><span class="num">5</span>수건처럼 둘둘 말아 크림을 채운 디저트로 올해 숏폼 먹방을 도배한 간식은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>수건 케이크</li>
+          <li class="opt">담요 롤빵</li>
+          <li class="opt">이불 크레페</li>
+          <li class="opt">행주 파이</li>
+        </ol>
+        <p class="exp"><b>해설</b>중국에서 건너와 편의점까지 점령한 '수건 케이크(마오진젠)'예요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 밈 키워드</div>
+        <h3 class="qa-q"><span class="num">6</span>타인 시선에 흔들리지 않고 본인 하고 싶은 대로 쿨하게 사는 태도를 뜻하는 올해의 사고 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>장항준적 사고</li>
+          <li class="opt">봉준호적 사고</li>
+          <li class="opt">나영석적 사고</li>
+          <li class="opt">유재석적 사고</li>
+        </ol>
+        <p class="exp"><b>해설</b>자유롭고 낙천적인 마이웨이 태도를 빗댄 '장항준적 사고' 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 리액션</div>
+        <h3 class="qa-q"><span class="num">7</span>고민 끝에 '포기하겠습니다' 했다가 1분 만에 '역시 하겠습니다' 번복하는 밈의 원본은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>면접 포기하겠습니다</li>
+          <li class="opt">다이어트 포기하겠습니다</li>
+          <li class="opt">퇴사 취소하겠습니다</li>
+          <li class="opt">고백 무르겠습니다</li>
+        </ol>
+        <p class="exp"><b>해설</b>취업 커뮤니티의 '면접 포기하겠습니다 -&gt; 역시 보겠습니다' 문자 밈에서 나왔어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 음악 밈</div>
+        <h3 class="qa-q"><span class="num">8</span>2025년 말부터 올해까지 뜻 없이 손동작과 함께 감탄사처럼 쓰인 숫자 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>식스 세븐</li>
+          <li class="opt">파이브 나인</li>
+          <li class="opt">쓰리 포</li>
+          <li class="opt">에이트 제로</li>
+        </ol>
+        <p class="exp"><b>해설</b>래퍼 스크릴라 노래 가사에서 퍼져 영미권 올해의 단어까지 오른 '6 7(식스 세븐)'이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 건강 밈</div>
+        <h3 class="qa-q"><span class="num">9</span>몸이 늙는 속도를 늦추는 식습관·생활을 뜻하며 2030을 휩쓴 키워드는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>저속노화</li>
+          <li class="opt">역노화법</li>
+          <li class="opt">슬로우에이징</li>
+          <li class="opt">영바디</li>
+        </ol>
+        <p class="exp"><b>해설</b>혈당 스파이크를 막고 천천히 늙자는 '저속노화' 열풍이 불었어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.4 · 심리 밈</div>
+        <h3 class="qa-q"><span class="num">10</span>현실성 없는 초긍정 망상이나 행복회로를 과하게 돌릴 때 쓰는 영어 유래 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>딜룰루</li>
+          <li class="opt">빌룰루</li>
+          <li class="opt">라룰루</li>
+          <li class="opt">스룰루</li>
+        </ol>
+        <p class="exp"><b>해설</b>망상적(Delusional)에서 따온 '딜룰루(Delulu)'가 한국 숏폼에서도 많이 쓰였어요.</p>
+      </article>
+    </section>
+    <section class="lvl-sec" id="lv5">
+      <div class="lvl-head">
+        <div class="lvl-lv">LV.5</div>
+        <h2 class="lvl-title">🧠 릴스로 뇌 절여진 도파민 괴물</h2>
+        <p class="lvl-desc">최종 보스 · 커뮤니티·X 안쪽 딥한 최신 밈까지 총망라</p>
+      </div>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">1</span>중국 애니 캐릭터가 노려보는 장면과 함께 "누가 감히 상상했겠어"라는 뜻으로 쓰인 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>쉐이칸샹</li>
+          <li class="opt">니하오마</li>
+          <li class="opt">쎼쎼니</li>
+          <li class="opt">짜이찌엔</li>
+        </ol>
+        <p class="exp"><b>해설</b>중국어 '谁敢想(쉐이칸샹)' 음성이 중독성 있게 퍼진 숏폼 밈이에요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">2</span>올해 8월 커뮤니티 '삐에로 남친' 글에서 파생돼 말끝마다 '대박삐', '선배삐'처럼 붙이던 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>삐바삐</li>
+          <li class="opt">삐리삐</li>
+          <li class="opt">코바코</li>
+          <li class="opt">조커삐</li>
+        </ol>
+        <p class="exp"><b>해설</b>'삐에로 바이 삐에로'에서 나온 '삐바삐' 밈이 커뮤니티를 휩쓸었어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">3</span>불안할 때 만지작거리는 돌을 뜻하는 '워리스톤'과 반대되게, 불을 끄고 어둠 속에서 씻으며 마음을 가라앉히는 루틴은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>다크샤워</li>
+          <li class="opt">나이트배스</li>
+          <li class="opt">블랙워시</li>
+          <li class="opt">섀도우힐</li>
+        </ol>
+        <p class="exp"><b>해설</b>조명을 끄고 감각 자극을 줄여 씻는 '다크샤워(Dark Showering)'가 불안 해소 루틴으로 유행했어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">4</span>AI가 인터넷에 무분별하게 찍어낸 저품질 쓰레기 콘텐츠를 비하할 때 쓰는 말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>슬롭</li>
+          <li class="opt">스팸봇</li>
+          <li class="opt">더스트</li>
+          <li class="opt">글리치</li>
+        </ol>
+        <p class="exp"><b>해설</b>음식물 찌꺼기(Slop)에서 유래해 'AI 슬롭(AI Slop)'이라는 말이 널리 쓰였어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">5</span>실제로는 존재하지 않는 AI 챗봇이나 아이돌에게 과하게 마음을 내주는 관계를 뜻하는 용어는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>파라소셜</li>
+          <li class="opt">메타연애</li>
+          <li class="opt">버추얼썸</li>
+          <li class="opt">픽셀애착</li>
+        </ol>
+        <p class="exp"><b>해설</b>일방향적인 준사회적 관계를 뜻하는 '파라소셜(Parasocial)'이 올해 테스트 주제로도 떴어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">6</span>부모 집을 떠나 독립하지 않고 얹혀살되, 눈치만 보며 지내는 유형을 웃프게 부른 말은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>프로 눈치캥</li>
+          <li class="opt">눈치 거북이</li>
+          <li class="opt">안방 히키</li>
+          <li class="opt">거실 유령</li>
+        </ol>
+        <p class="exp"><b>해설</b>캥거루족 밈 파생형으로 유료캥·블루투스캥·프로 눈치캥 같은 분류가 유행했어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">7</span>한국에서 '여름 한 해 수고했어' 느낌으로 일본어 감탄사를 붙여 유행했던 챌린지 밈은?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>오츠카레 섬머</li>
+          <li class="opt">곤니치와 윈터</li>
+          <li class="opt">아리가또 스프링</li>
+          <li class="opt">사요나라 어텀</li>
+        </ol>
+        <p class="exp"><b>해설</b>여름 끝무렵 '오츠카레 섬머!'라며 여름 정산·인증샷을 올리는 챌린지가 돌았어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">8</span>식당이나 숙소에서 '가성비보다 내 기분이 제일 중요하다'며 아낌없이 지갑을 여는 최근 소비 키워드는?</h3>
+        <ol class="opts">
+          <li class="opt">기분파 소비</li>
+          <li class="opt correct"><span class="mk">정답</span>필코노미</li>
+          <li class="opt">무드페이</li>
+          <li class="opt">해피코스트</li>
+        </ol>
+        <p class="exp"><b>해설</b>감정(Feel)과 경제(Economy)를 합친 '필코노미'가 핵심 소비 트렌드로 꼽혔어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">9</span>연예인이나 인플루언서의 춤을 과장된 표정과 몸짓으로 따라 하며 크게 터진 올해의 숏폼 챌린지는?</h3>
+        <ol class="opts">
+          <li class="opt correct"><span class="mk">정답</span>앙탈 챌린지</li>
+          <li class="opt">투정 챌린지</li>
+          <li class="opt">애교 챌린지</li>
+          <li class="opt">꼬장 챌린지</li>
+        </ol>
+        <p class="exp"><b>해설</b>노래에 맞춰 과한 표정으로 추는 '앙탈 챌린지'가 릴스·틱톡을 도배했어요.</p>
+      </article>
+      <article class="qa">
+        <div class="qa-tag">LV.5 · 극악 밈</div>
+        <h3 class="qa-q"><span class="num">10</span>코딩을 몰라도 AI에게 분위기만 말로 설명해 프로그램이나 웹을 뚝딱 만들어 내는 방식을 뜻하는 말은?</h3>
+        <ol class="opts">
+          <li class="opt">프롬프트 빌딩</li>
+          <li class="opt">노타자 코딩</li>
+          <li class="opt correct"><span class="mk">정답</span>바이브 코딩</li>
+          <li class="opt">챗봇 디자이닝</li>
+        </ol>
+        <p class="exp"><b>해설</b>말로 느낌을 전달해 AI가 코드를 짜게 하는 '바이브 코딩'이 1인 제작자 사이에서 대유행했어요.</p>
+      </article>
+    </section>
+
+  <p class="backtop"><a href="#top">↑ 맨 위로</a></p>
+
+  <footer>
+    2026 밈·신조어 능력고사 · <a href="index.html">능력고사 하러 가기</a> · <a href="privacy.html">개인정보처리방침</a>
+  </footer>
+</div>
+</body>
+</html>
