@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>2026 밈·신조어 능력고사</title>
+<meta name="description" content="5초 타임어택 2026 밈·신조어 능력고사! 5단계 승급전에서 내 계급을 확인하고 친구들과 점수를 겨뤄보세요." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="2026 밈·신조어 능력고사 (5단계 승급전)" />
+<meta property="og:description" content="5초 타임어택! 50문항 밈 능력고사에서 내 계급을 확인해 보세요." />
+<style>
+  :root {
+    --bg: #f6f3ea;
+    --paper: #fffdf7;
+    --ink: #171717;
+    --muted: #66635b;
+    --line: #d9d3c3;
+    --accent: #ff3b30;
+    --accent-soft: #ffe8e6;
+    --ok: #12804a;
+    --ok-soft: #e3f6ec;
+    --gold: #d98200;
+    --shadow: 0 10px 28px rgba(23, 23, 23, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --paper: #1e1e1c;
+      --ink: #f3f1ea;
+      --muted: #a39f93;
+      --line: #33322d;
+      --accent: #ff5a4f;
+      --accent-soft: rgba(255, 90, 79, 0.16);
+      --ok: #30c47a;
+      --ok-soft: rgba(48, 196, 122, 0.16);
+      --gold: #ffb020;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    min-height: 100dvh;
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 16px 16px calc(28px + env(safe-area-inset-bottom));
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  .header-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 7px 2px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 14px;
+  }
+  .badge-pill {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+  }
+  .card {
+    background: var(--paper);
+    border: 1.5px solid var(--ink);
+    border-radius: 16px;
+    padding: 20px 18px;
+    box-shadow: var(--shadow);
+  }
+  .hidden { display: none !important; }
+
+  /* Start Screen */
+  .exam-kicker {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  h1.exam-title {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 30px;
+    line-height: 1.15;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .exam-sub {
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+  }
+  .level-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 14px;
+  }
+  .lvl-card {
+    width: 100%;
+    text-align: left;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    transition: border-color 0.12s, transform 0.08s;
+  }
+  .lvl-card:active { transform: scale(0.99); }
+  .lvl-card.locked {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .lvl-card.cleared { border-color: var(--ok); }
+  .lvl-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .lvl-name { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+  .lvl-desc { font-size: 12.5px; color: var(--muted); }
+  .lvl-right {
+    flex-shrink: 0;
+    text-align: right;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .lvl-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    background: var(--line);
+    color: var(--ink);
+  }
+  .lvl-badge.ok { background: var(--ok-soft); color: var(--ok); }
+
+  .btn {
+    width: 100%;
+    border: 1.5px solid var(--ink);
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-size: 15.5px;
+    font-weight: 800;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.08s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .btn-accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn-ghost { background: transparent; color: var(--ink); }
+
+  /* Quiz Screen */
+  .hud {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .q-count { font-family: "JetBrains Mono", monospace; font-size: 13.5px; font-weight: 800; }
+  .score-live {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .combo-chip {
+    background: var(--gold);
+    color: #111;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 2px 7px;
+    border-radius: 999px;
+  }
+  .timer-track {
+    width: 100%;
+    height: 8px;
+    background: var(--line);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .timer-fill {
+    height: 100%;
+    width: 100%;
+    background: var(--ink);
+    transition: width 0.06s linear, background 0.2s ease;
+  }
+  .timer-fill.danger { background: var(--accent); }
+
+  .q-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .q-text {
+    font-size: 18.5px;
+    font-weight: 800;
+    line-height: 1.42;
+    margin: 0 0 16px;
+    word-break: keep-all;
+  }
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .opt-btn {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    text-align: left;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color 0.12s, background 0.12s, transform 0.08s;
+  }
+  .opt-btn:active { transform: scale(0.99); }
+  .omr-num {
+    flex-shrink: 0;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 1px;
+  }
+  .opt-btn.correct { border-color: var(--ok); background: var(--ok-soft); }
+  .opt-btn.correct .omr-num { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .opt-btn.wrong { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.wrong .omr-num { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  .feedback-box {
+    margin-top: 14px;
+    padding: 12px 13px;
+    border-radius: 10px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.48;
+  }
+  .feedback-box strong { display: block; margin-bottom: 3px; font-size: 13.5px; }
+
+  /* Result Screen */
+  .grade-stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 2.5px solid var(--accent);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: 13.5px;
+    transform: rotate(-2deg);
+    margin-bottom: 12px;
+  }
+  .res-title {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 6px;
+    word-break: keep-all;
+  }
+  .res-desc {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin: 0 0 14px;
+  }
+  .res-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .meta-box {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 9px 6px;
+    text-align: center;
+  }
+  .meta-box .k { font-size: 11px; color: var(--muted); display: block; margin-bottom: 2px; }
+  .meta-box .v { font-family: "JetBrains Mono", monospace; font-size: 14.5px; font-weight: 800; }
+
+  .ox-strip {
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    margin-bottom: 14px;
+  }
+  .ox-cell {
+    flex: 1;
+    height: 26px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 900;
+    font-family: "JetBrains Mono", monospace;
+  }
+  .ox-cell.o { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+  .ox-cell.x { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
+
+  .action-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  .toast {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ok);
+    min-height: 16px;
+    margin-bottom: 8px;
+  }
+  .review-list {
+    margin-top: 12px;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .review-item {
+    font-size: 13px;
+    line-height: 1.45;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--bg);
+  }
+  .review-item .rw-head { font-weight: 800; margin-bottom: 3px; }
+  .ad-slot {
+    margin-top: 14px;
+    border: 1.5px dashed var(--line);
+    border-radius: 12px;
+    padding: 11px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header-strip">
+    <span>2026 밈·신조어 능력고사</span>
+    <span class="badge-pill" id="header-badge">총 50문항 · 5초 타임어택</span>
+  </div>
+
+  <!-- START / LEVEL SELECT -->
+  <section id="screen-start" class="card">
+    <div class="exam-kicker">승급전 챌린지 · 5단계</div>
+    <h1 class="exam-title">2026 연말 밈·신조어<br>능력고사</h1>
+    <p class="exam-sub">한 단계에 10문제, 제한시간은 딱 5초! <b>7문제 이상</b> 맞혀야 다음 별명 단계가 열려요.</p>
+
+    <div class="level-list" id="level-list"></div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="screen-quiz" class="card hidden">
+    <div class="hud">
+      <div class="q-count" id="q-count">LV.1 · 01/10</div>
+      <div class="score-live">
+        <span id="combo-chip" class="combo-chip hidden">2 COMBO</span>
+        <span id="score-live">0점</span>
+      </div>
+    </div>
+    <div class="timer-track"><div id="timer-fill" class="timer-fill"></div></div>
+    <div class="q-tag" id="q-tag"></div>
+    <h2 class="q-text" id="q-text"></h2>
+    <div class="options" id="options"></div>
+    <div id="feedback-box" class="feedback-box hidden"></div>
+    <button id="btn-next" class="btn btn-primary hidden" style="margin-top:12px;">다음 문제</button>
+  </section>
+
+  <!-- RESULT -->
+  <section id="screen-result" class="card hidden">
+    <div class="grade-stamp" id="res-grade">LV.1 · 1등급</div>
+    <h2 class="res-title" id="res-title"></h2>
+    <p class="res-desc" id="res-desc"></p>
+
+    <div class="res-stats">
+      <div class="meta-box"><span class="k">총점</span><span class="v" id="res-score">0</span></div>
+      <div class="meta-box"><span class="k">정답</span><span class="v" id="res-correct">0/10</span></div>
+      <div class="meta-box"><span class="k">최대 콤보</span><span class="v" id="res-combo">0</span></div>
+    </div>
+
+    <div class="ox-strip" id="ox-strip"></div>
+
+    <pre id="share-text-box" class="feedback-box" style="white-space:pre-wrap;user-select:text;-webkit-user-select:text;margin-top:0;margin-bottom:10px;font-family:inherit;"></pre>
+
+    <div class="action-row">
+      <button id="btn-copy" class="btn btn-accent">공유하기</button>
+      <a id="btn-save-img" class="btn btn-ghost" style="text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center;" download="2026-meme-score.png" href="#">이미지 저장</a>
+    </div>
+    <div class="toast" id="toast"></div>
+
+    <div class="action-row">
+      <button id="btn-next-lvl" class="btn btn-primary">다음 레벨 도전</button>
+      <button id="btn-retry" class="btn btn-ghost">이 레벨 다시</button>
+    </div>
+    <div class="action-row" style="margin-bottom:0;">
+      <button id="btn-toggle-review" class="btn btn-ghost">오답·해설</button>
+      <button id="btn-home" class="btn btn-ghost">레벨 목록</button>
+    </div>
+
+    <div id="review-list" class="review-list hidden"></div>
+  </section>
+
+  <!-- DICTIONARY / 50문항 해설 (시작 화면에서만 노출) -->
+  <section id="dictionary" class="card" style="margin-top:14px;">
+    <details>
+      <summary style="cursor:pointer;font-size:14.5px;font-weight:800;list-style:none;">📖 2026 밈·신조어 50선 해설 사전 <span style="font-weight:600;font-size:12px;color:var(--muted);">(눌러서 펼치기)</span></summary>
+      <div id="dict-body" style="margin-top:14px;"></div>
+    </details>
+  </section>
+
+  <footer style="margin-top:18px;text-align:center;font-size:12px;color:var(--muted);">2026 밈·신조어 능력고사 · <a href="privacy.html" style="color:inherit;">개인정보처리방침</a></footer>
+</div>
+
+<canvas id="share-canvas" width="900" height="1125" style="display:none;"></canvas>
+
+<script>
+const LEVELS = [
+  {
+    id: 1,
+    name: "🗿 디지털 석기시대",
+    desc: "입문 · 이 정도도 모르면 폰으로 알람만 켜는 수준",
+    grades: [
+      { min: 1300, grade: "승급 성공!", title: "🐣 아기 밈린이 졸업", desc: "기본기는 탄탄해요! 이제 '2016년 냉동인간' 단계가 열렸어요.", shareLine: "디지털 석기시대 가볍게 탈출함 ㅋㅋ 다음 단계 간다" },
+      { min: 900,  grade: "승급 성공!", title: "🙂 평범한 현대인", desc: "일상 줄임말은 무난히 알아듣네요. 다음 단계 도전!", shareLine: "석기시대는 겨우 탈출함 ㅋㅋ 너도 어디까지 가나 해봐" },
+      { min: 500,  grade: "승급 실패", title: "🤨 카톡만 겨우 하는 편", desc: "7문제 이상 맞혀야 다음 단계가 열려요. 조금만 더!", shareLine: "아 석기시대 단계에서도 막힘;; 나만 헷갈리냐" },
+      { min: 0,    grade: "승급 실패", title: "🗿 찐 석기시대 원주민", desc: "스마트폰을 시계로만 쓰시는 건 아니죠...? 다시 도전!", shareLine: "디지털 석기시대 멸종 위기 뜸 ㅠㅠ 이거 실화냐" }
+    ],
+    questions: [
+      { tag: "LV.1 · 기초", q: "'느좋'은 무슨 뜻의 줄임말일까요?", opts: ["느낌 좋다", "느리게 좋아짐", "느긋하게 즐김", "느린 좋아요"], ans: 0, exp: "분위기나 감성이 마음에 들 때 '여기 완전 느좋이다'처럼 쓰는 말이에요." },
+      { tag: "LV.1 · 기초", q: "'추구미'가 뜻하는 말로 알맞은 것은?", opts: ["추억하고 싶은 미래", "내가 닮고 싶은 이미지", "추천하는 맛집 미식", "추가 구매한 아이템"], ans: 1, exp: "자신이 지향하고 닮고 싶어 하는 분위기나 스타일을 '추구미'라고 해요." },
+      { tag: "LV.1 · 기초", q: "SNS에서 '분좋카'를 찾는다 할 때 '분좋카'는?", opts: ["분식 좋아하는 카톡방", "분위기 좋은 카페", "분실물 조회 카드", "분명 좋은 카메라"], ans: 1, exp: "사진 찍기 좋고 감성 있는 '분위기 좋은 카페'의 줄임말이에요." },
+      { tag: "LV.1 · 기초", q: "운동 끝난 뒤 인증샷에 꼭 붙이는 '오운완'의 뜻은?", opts: ["오늘 운동 완료", "오전 운세 완벽", "오랜 운명 만남", "오후 운영 완료"], ans: 0, exp: "'오늘 운동 완료'의 줄임말로 헬스·러닝 인증할 때 단골 태그예요." },
+      { tag: "LV.1 · 기초", q: "일이나 약속을 정하자마자 캘린더에 바로 적어두는 걸 뜻하는 말은?", opts: ["일정 박제", "캘박", "달력 찜", "스케줄 픽"], ans: 1, exp: "'캘린더 박제'를 줄여서 '캘박'이라고 해요." },
+      { tag: "LV.1 · 기초", q: "점심 메뉴 추천해 달라는 뜻으로 직장에서 자주 쓰는 줄임말은?", opts: ["점메추", "밥메고", "런치픽", "점심콜"], ans: 0, exp: "'점심 메뉴 추천'을 줄여 '점메추', 저녁은 '저메추'라고 써요." },
+      { tag: "LV.1 · 기초", q: "'알잘딱깔센'에서 빠진 단어 조합으로 맞는 것은?", opts: ["알아서 잘 딱 깔끔하고 센스있게", "알고 보면 잘생기고 딱 센스있게", "알뜰하고 잘나고 딱 깔끔한 센스", "알차고 잘하고 딱 끝내는 센스"], ans: 0, exp: "'알아서 잘 딱 깔끔하고 센스있게'의 앞 글자를 딴 대표 줄임말이에요." },
+      { tag: "LV.1 · 기초", q: "이상이 전혀 꺾이지 않고 끝까지 밀고 나간다는 뜻의 '중꺾마' 원문은?", opts: ["중간에 꺾여도 마음만은", "중요한 건 꺾이지 않는 마음", "중심만 꺾이지 마라", "중독은 꺾기 힘든 마음"], ans: 1, exp: "e스포츠 인터뷰에서 시작돼 국민 유행어가 된 '중요한 건 꺾이지 않는 마음'이에요." },
+      { tag: "LV.1 · 기초", q: "화려하거나 부지런하게 하루를 알차게 사는 걸 뜻하는 말은?", opts: ["갓생", "풀생", "진생", "핫생"], ans: 0, exp: "신(God)과 인생을 합친 말로 모범적이고 부지런한 루틴을 뜻해요." },
+      { tag: "LV.1 · 기초", q: "'스불재'는 무슨 상황일 때 쓰는 말일까요?", opts: ["스스로 불러온 재앙", "스타일이 불타는 재능", "스쳐 지나간 불운한 재회", "스피드가 붙은 재테크"], ans: 0, exp: "내가 스스로 일을 벌여 놓고 내가 힘들어할 때 쓰는 자학 줄임말이에요." }
+    ]
+  },
+  {
+    id: 2,
+    name: "🦖 2016년 냉동인간",
+    desc: "일반 · 인스타·유튜브 좀 본다면 맞춰야 하는 밈",
+    grades: [
+      { min: 1300, grade: "승급 성공!", title: "📱 알고리즘 해동 완료", desc: "감각 잘 살아있네요! 이제 '영포티 의심자' 단계가 열렸어요.", shareLine: "냉동인간 탈출하고 영포티 의심자 단계 뚫음 ㅋㅋ" },
+      { min: 900,  grade: "승급 성공!", title: "😎 눈치 빠른 일반인", desc: "요즘 다들 쓰는 밈은 막힘없이 알아듣는 편이에요.", shareLine: "냉동인간은 통과했는데 슬슬 헷갈리는 거 나오기 시작함" },
+      { min: 500,  grade: "승급 실패", title: "🫠 살짝 녹은 냉동인간", desc: "7문제 이상 맞혀야 다음 단계가 열려요! 한 번 더 해봐요.", shareLine: "냉동인간 단계에서 미끄러짐;; 문제 은근 까다롭네" },
+      { min: 0,    grade: "승급 실패", title: "🦕 화석 발자국 발견", desc: "이전 단계부터 다시 복습하고 오시는 걸 추천해요.", shareLine: "냉동인간 광탈함 ㅠ 나 진짜 유행 모르나 봐" }
+    ],
+    questions: [
+      { tag: "LV.2 · 생활 밈", q: "부정적인 상황도 억지로 초긍정으로 뒤집어 생각하는 '원영적 사고'의 대표 감탄사는?", opts: ["해피엔딩", "럭키비키", "완전땡큐", "포지티브"], ans: 1, exp: "장원영 이름(비키)과 럭키를 합친 '오히려 좋아' 상위 호환 유행어예요." },
+      { tag: "LV.2 · 성향 밈", q: "요즘 MBTI 대신 유행한 '에겐남 · 테토녀'에서 '테토'는 무엇의 줄임말일까요?", opts: ["테스토스테론 성향", "테크노 토크 마니아", "테이블 토핑 고수", "테니스 토너먼트 중독"], ans: 0, exp: "남성 호르몬 테스토스테론(적극·직진 이미지)에서 따온 성향 분류예요." },
+      { tag: "LV.2 · 디저트 밈", q: "올해 초 오픈런까지 부른 디저트 줄임말 '두쫀쿠'는 무엇일까요?", opts: ["두툼한 쫀득쿠키", "두바이 쫀득쿠키", "두유 쫀득크림빵", "두부 쫀득쿠키슈"], ans: 1, exp: "두바이 초콜릿 유행 뒤를 이어 품절 대란을 부른 '두바이 쫀득쿠키'예요." },
+      { tag: "LV.2 · 인물 밈", q: "겉은 해맑고 순한데 눈빛만은 묘하게 집요하거나 광기가 서린 사람을 부르는 말은?", opts: ["맑눈광", "순눈독", "해맑광", "백안광"], ans: 0, exp: "'맑은 눈의 광인'을 줄여서 '맑눈광'이라고 불러요." },
+      { tag: "LV.2 · 취향 밈", q: "내 마음에 쏙 들어서 완전 내 스타일이라는 뜻의 줄임말은?", opts: ["완내스", "찐내픽", "딱내취", "풀내맘"], ans: 0, exp: "'완전 내 스타일'의 줄임말이에요." },
+      { tag: "LV.2 · 소비 밈", q: "자기 돈은 잘 안 쓰면서 남의 소비는 엄청 부추기는 사람을 뜻하는 말은?", opts: ["소추요정", "소비요정", "카드요정", "지름신부"], ans: 1, exp: "원래 잘 사는 사람도 뜻하지만 친구한테 '사라 사' 부추길 때도 많이 써요." },
+      { tag: "LV.2 · 리액션", q: "전 UFC 파이터 김동현 선수가 뭘 하든 진지하게 던져 밈이 된 멘트는?", opts: ["오늘도 득근하셨네", "운동 많이 된다", "단백질 챙기셔야죠", "텐션 미쳤다"], ans: 1, exp: "엉뚱한 동작 앞에서도 담담하게 '운동 많이 된다', '도움 많이 된다'고 하는 밈이에요." },
+      { tag: "LV.2 · 캐릭터 밈", q: "선글라스 쓰고 바지 주머니에 손 넣은 채 '별일 아니야' 표정을 짓는 강아지 밈은?", opts: ["칠가이", "쿨독", "스웩멍", "릴랙스독"], ans: 0, exp: "여유롭게 넘기라는 뜻의 '칠가이(Chill Guy)' 밈으로 전 세계적으로 유행했어요." },
+      { tag: "LV.2 · 식물 밈", q: "반려식물을 정성스럽게 키우는 사람을 부르는 신조어는?", opts: ["식집사", "풀부모", "화분러", "초록맘"], ans: 0, exp: "고양이 '냥집사'처럼 식물을 돌보는 사람을 '식집사'라고 불러요." },
+      { tag: "LV.2 · 응원 밈", q: "뭔가 시작하기 전에 기합 넣듯 외치는 유행어는?", opts: ["가보자고", "달려보시", "뛰어가자", "해보자고"], ans: 0, exp: "작은 일에도 '가보자고!'를 붙이며 텐션을 끌어올리는 유행어예요." }
+    ]
+  },
+  {
+    id: 3,
+    name: "👔 영포티 의심자",
+    desc: "실전 · 올해 스레드·인스타를 실제로 휩쓴 밈",
+    grades: [
+      { min: 1300, grade: "승급 성공!", title: "🔥 영포티 혐의 벗음", desc: "2026년 트렌드 다 꿰고 있네요! 이제 '단톡방 밈 번역기'가 열렸어요.", shareLine: "영포티 의심자 혐의 벗고 다음 단계 뚫었음 ㅋㅋ" },
+      { min: 900,  grade: "승급 성공!", title: "😎 어중간한 요즘 애", desc: "큰 밈은 아는데 살짝 디테일에서 삐끗! 그래도 현역입니다.", shareLine: "영포티 단계 겨우 통과;; 아는 척하기 힘드네" },
+      { min: 500,  grade: "승급 실패", title: "👔 영포티 확정 대기중", desc: "7문제 이상 맞혀야 다음 단계가 열려요. 아재 판정 위기!", shareLine: "아 나 영포티 의심자 단계에서 못 넘어감 ㅠㅠ 너 몇 점임?" },
+      { min: 0,    grade: "승급 실패", title: "👴 영포티 100% 판정", desc: "본인은 젊은 줄 아는데, 요즘 애들 말 들으면 속으로 당황하는 중.", shareLine: "영포티 테스트 완전 박살남 ㅋㅋㅋ 나 아재 맞나 봐" }
+    ],
+    questions: [
+      { tag: "LV.3 · 성격 테스트", q: "'사망자', '가난뱅이'처럼 웃픈 자학 코드로 SNS에서 화제가 된 4글자 성격 테스트는?", opts: ["KBTI", "FBTI", "SBTI", "NBTI"], ans: 2, exp: "Silly Big Personality Test의 약자로 웃픈 자학 유형과 궁합으로 터졌어요." },
+      { tag: "LV.3 · 댓글 밈", q: "릴스나 스레드에서 정보를 반만 주고 \"궁금하면 ○○○을 입력하세요\"로 댓글을 유도하던 밈은?", opts: ["야옹야옹", "메롱메롱", "삐약삐약", "냐냐냥"], ans: 3, exp: "자동 DM·댓글 유도로 숏폼을 도배한 '냐냐냥' 밈이에요." },
+      { tag: "LV.3 · 세대 밈", q: "원래 '젊게 사는 40대'였지만, 요즘은 눈치 없이 젊어 보이려 애쓰는 사람을 꼬집을 때 쓰는 말은?", opts: ["영포티", "네오포티", "힙포티", "올드포티"], ans: 0, exp: "나잇값 못 하는 착장이나 말투를 풍자할 때 '영포티'라고 많이 썼어요." },
+      { tag: "LV.3 · 밸런스 밈", q: "좌석 배치도에 최악 또는 최애 캐릭터를 앉혀 놓고 \"너라면 어디 앉음?\" 묻는 밈은?", opts: ["비행기 옆자리 고르기", "고속버스 뒷자리 챌린지", "지하철 맞은편 테스트", "영화관 명당 월드컵"], ans: 0, exp: "장시간 비행 좌석에 캐릭터를 배치해 댓글 싸움을 부른 '비행기 옆자리 고르기'예요." },
+      { tag: "LV.3 · 복고 밈", q: "정교한 AI 영상에 지쳐 '10년 전 저화질 감성으로 돌아가자'며 올해 다시 유행한 복고 코드는?", opts: ["2002년 감성", "2016년 감성", "1999년 감성", "2010년 감성"], ans: 1, exp: "스냅챗 필터와 저화질 사진으로 돌아가자는 '2026 is the new 2016' 밈이에요." },
+      { tag: "LV.3 · 사주 밈", q: "인스타 스토리에 내 생일 결과를 올리고 친구가 링크를 눌러 궁합을 확인하던 올해 9월 유행 놀이는?", opts: ["귀인 지도", "수호천사 테스트", "전생 인연표", "띠별 케미판"], ans: 0, exp: "'생일로 알아보는 귀인 지도'가 인스타 스토리 링크 공유로 크게 돌았어요." },
+      { tag: "LV.3 · 연애 밈", q: "프로필 대신 매시간 2초 영상으로 3일간 일상을 공유하고 만나는 신종 소개팅은?", opts: ["블라인드 데이트", "릴스 스와이프팅", "타임캡슐 소개팅", "셋로그 3일팅"], ans: 3, exp: "2초짜리 리얼 일상 영상을 3일간 보며 만나는 '셋로그 3일팅'이에요." },
+      { tag: "LV.3 · 모임 밈", q: "뒤풀이나 다음 약속 부담 없이, 딱 하나의 경험만 같이 하고 쿨하게 흩어지는 모임 문화는?", opts: ["원데이 클럽", "제로 미팅", "숏셜링", "쿨게더"], ans: 2, exp: "가볍고 짧게 경험만 나누고 끝내는 '숏셜링'이에요." },
+      { tag: "LV.3 · 소비 밈", q: "이것저것 따지지 않고 '지금 당장 기분 좋아지는 소비'를 부르는 요즘 식 소비 밈은?", opts: ["도파민 쇼핑", "감정 플렉스", "즉흥 리워드", "텐션 결제"], ans: 0, exp: "스트레스 풀려고 숏폼 보듯 충동적으로 결제하는 걸 '도파민 쇼핑'이라 해요." },
+      { tag: "LV.3 · 사주 테스트", q: "올해 8월 X와 스레드에서 생년월일로 사주를 계산해 닮은 캐릭터를 뽑아주던 테스트는?", opts: ["운명의 포켓몬", "사주 디즈니", "오행 산리오", "간지 지브리"], ans: 0, exp: "생년월일 오행을 분석해 닮은 포켓몬과 궁합을 뽑아주는 '내 운명의 포켓몬'이에요." }
+    ]
+  },
+  {
+    id: 4,
+    name: "🫡 단톡방 밈 번역기",
+    desc: "고인물 · 하루에 릴스 1시간 이상 안 보면 헷갈림",
+    grades: [
+      { min: 1300, grade: "승급 성공!", title: "⚡ 알고리즘 조련사", desc: "진짜 숏폼 고인물이시네요. 이제 마지막 '릴스로 뇌 절여진 도파민 괴물' 단계만 남았어요!", shareLine: "단톡방 밈 번역기까지 뚫음 ㅋㅋ 마지막 보스 간다" },
+      { min: 900,  grade: "승급 성공!", title: "📲 릴스 1일 2시간", desc: "웬만한 숏폼 밈은 다 보셨네요! 훌륭합니다.", shareLine: "밈 번역기 단계까지 살아남음. 너 여기 몇 개 맞힘?" },
+      { min: 500,  grade: "승급 실패", title: "🫠 알고리즘 문외한", desc: "7문제 이상 맞혀야 마지막 단계가 열려요. 현생 열심히 사셨군요!", shareLine: "단톡방 밈 번역기부터 난이도 미쳤네;; 못 뚫겠음" },
+      { min: 0,    grade: "승급 실패", title: "📵 디지털 디톡스 모범생", desc: "스마트폰 중독과는 거리가 아주 머시네요. 축하드려요!", shareLine: "여긴 그냥 외계어 수준인데? 난 폰 덜 보나 봐" }
+    ],
+    questions: [
+      { tag: "LV.4 · 숏폼 밈", q: "AI로 만든 기괴한 캐릭터(운동화 신은 상어 등)와 엉터리 이탈리아어 음성이 붙어 유행한 밈은?", opts: ["스페니쉬 딥페이크", "프렌치 AI 챌린지", "이탈리안 브레인롯", "로마 밈 바이러스"], ans: 2, exp: "트랄랄레로 트랄랄라 같은 기묘한 AI 캐릭터들이 유행한 '이탈리안 브레인롯'이에요." },
+      { tag: "LV.4 · 대사 밈", q: "크리에이터 팔리아치의 대사에서 나와 '[휴가]에서 누가 돌아왔게~?'처럼 변형해 쓰던 밈은?", opts: ["감옥에서 누가 돌아왔게", "군대에서 누가 돌아왔게", "우주에서 누가 돌아왔게", "출장에서 누가 돌아왔게"], ans: 0, exp: "특유의 억양으로 '감옥에서 누가 돌아왔게~?'를 패러디하던 밈이에요." },
+      { tag: "LV.4 · 자기소개 밈", q: "출생연도와 직업을 먼저 밝힌 뒤 반전 한 줄로 웃기는 자기소개 밈 포맷은?", opts: ["나 ○○년생 ○○인데", "우리 집 ○○인데", "어제까지 ○○였는데", "사실 나 ○○인데"], ans: 0, exp: "'나 98년생 개발자인데~' 뒤에 엉뚱한 반전을 붙이는 밈이 유행했어요." },
+      { tag: "LV.4 · 직장 밈", q: "'밤마다 남의 서버에 몰래 코드를 심습니다(개발자)'처럼 내 일을 수상하게 포장해 말하는 밈은?", opts: ["내 직업 불법적으로 설명하기", "내 일 은밀하게 자랑하기", "월급루팡 공식 보고서", "직업 스릴러 번역기"], ans: 0, exp: "멀쩡한 직업을 범죄 조직원처럼 과장해 웃음을 주는 '내 직업 불법적으로 설명하기'예요." },
+      { tag: "LV.4 · 음식 밈", q: "수건처럼 둘둘 말아 크림을 채운 디저트로 올해 숏폼 먹방을 도배한 간식은?", opts: ["수건 케이크", "담요 롤빵", "이불 크레페", "행주 파이"], ans: 0, exp: "중국에서 건너와 편의점까지 점령한 '수건 케이크(마오진젠)'예요." },
+      { tag: "LV.4 · 밈 키워드", q: "타인 시선에 흔들리지 않고 본인 하고 싶은 대로 쿨하게 사는 태도를 뜻하는 올해의 사고 밈은?", opts: ["장항준적 사고", "봉준호적 사고", "나영석적 사고", "유재석적 사고"], ans: 0, exp: "자유롭고 낙천적인 마이웨이 태도를 빗댄 '장항준적 사고' 밈이에요." },
+      { tag: "LV.4 · 리액션", q: "고민 끝에 '포기하겠습니다' 했다가 1분 만에 '역시 하겠습니다' 번복하는 밈의 원본은?", opts: ["면접 포기하겠습니다", "다이어트 포기하겠습니다", "퇴사 취소하겠습니다", "고백 무르겠습니다"], ans: 0, exp: "취업 커뮤니티의 '면접 포기하겠습니다 -> 역시 보겠습니다' 문자 밈에서 나왔어요." },
+      { tag: "LV.4 · 음악 밈", q: "2025년 말부터 올해까지 뜻 없이 손동작과 함께 감탄사처럼 쓰인 숫자 밈은?", opts: ["식스 세븐", "파이브 나인", "쓰리 포", "에이트 제로"], ans: 0, exp: "래퍼 스크릴라 노래 가사에서 퍼져 영미권 올해의 단어까지 오른 '6 7(식스 세븐)'이에요." },
+      { tag: "LV.4 · 건강 밈", q: "몸이 늙는 속도를 늦추는 식습관·생활을 뜻하며 2030을 휩쓴 키워드는?", opts: ["저속노화", "역노화법", "슬로우에이징", "영바디"], ans: 0, exp: "혈당 스파이크를 막고 천천히 늙자는 '저속노화' 열풍이 불었어요." },
+      { tag: "LV.4 · 심리 밈", q: "현실성 없는 초긍정 망상이나 행복회로를 과하게 돌릴 때 쓰는 영어 유래 밈은?", opts: ["딜룰루", "빌룰루", "라룰루", "스룰루"], ans: 0, exp: "망상적(Delusional)에서 따온 '딜룰루(Delulu)'가 한국 숏폼에서도 많이 쓰였어요." }
+    ]
+  },
+  {
+    id: 5,
+    name: "🧠 릴스로 뇌 절여진 도파민 괴물",
+    desc: "최종 보스 · 커뮤니티·X 안쪽 딥한 최신 밈까지 총망라",
+    grades: [
+      { min: 1300, grade: "최종 정복!", title: "👑 2026 도파민 최종 보스", desc: "이걸 다 뚫다니... 인스타랑 X 서버가 당신 폰에서 도는 중이에요. 현생 좀 사세요!", shareLine: "도파민 중독 들켜서 기분 나쁘네;; 릴스로 뇌 절여진 도파민 괴물 최종 단계 깸" },
+      { min: 900,  grade: "최종 통과!", title: "🧠 걸어 다니는 밈 사전", desc: "이 어려운 걸 통과하네요. 주변에서 밈 백과사전 소리 들을 듯!", shareLine: "릴스로 뇌 절여진 도파민 괴물 최종 보스까지 뚫음 ㅋㅋ 너도 끝판왕 도전해 봐" },
+      { min: 500,  grade: "최종 보스 고전", title: "😵 뇌에 과부하 옴", desc: "여긴 진짜 극악이라 7개 넘기기 쉽지 않아요. 반만 맞아도 선방!", shareLine: "릴스로 뇌 절여진 도파민 괴물 단계 난이도 실화냐;; 뇌 정지 옴" },
+      { min: 0,    grade: "최종 보스 전멸", title: "🏳️ 백기 투항", desc: "괜찮아요, 이건 하루 종일 커뮤니티만 붙잡고 있는 사람이나 다 맞히는 문제예요.", shareLine: "마지막 단계는 외계어 시험인데? 이거 다 맞히는 사람 존재함?" }
+    ],
+    questions: [
+      { tag: "LV.5 · 극악 밈", q: "중국 애니 캐릭터가 노려보는 장면과 함께 \"누가 감히 상상했겠어\"라는 뜻으로 쓰인 밈은?", opts: ["쉐이칸샹", "니하오마", "쎼쎼니", "짜이찌엔"], ans: 0, exp: "중국어 '谁敢想(쉐이칸샹)' 음성이 중독성 있게 퍼진 숏폼 밈이에요." },
+      { tag: "LV.5 · 극악 밈", q: "올해 8월 커뮤니티 '삐에로 남친' 글에서 파생돼 말끝마다 '대박삐', '선배삐'처럼 붙이던 밈은?", opts: ["삐바삐", "삐리삐", "코바코", "조커삐"], ans: 0, exp: "'삐에로 바이 삐에로'에서 나온 '삐바삐' 밈이 커뮤니티를 휩쓸었어요." },
+      { tag: "LV.5 · 극악 밈", q: "불안할 때 만지작거리는 돌을 뜻하는 '워리스톤'과 반대되게, 불을 끄고 어둠 속에서 씻으며 마음을 가라앉히는 루틴은?", opts: ["다크샤워", "나이트배스", "블랙워시", "섀도우힐"], ans: 0, exp: "조명을 끄고 감각 자극을 줄여 씻는 '다크샤워(Dark Showering)'가 불안 해소 루틴으로 유행했어요." },
+      { tag: "LV.5 · 극악 밈", q: "AI가 인터넷에 무분별하게 찍어낸 저품질 쓰레기 콘텐츠를 비하할 때 쓰는 말은?", opts: ["슬롭", "스팸봇", "더스트", "글리치"], ans: 0, exp: "음식물 찌꺼기(Slop)에서 유래해 'AI 슬롭(AI Slop)'이라는 말이 널리 쓰였어요." },
+      { tag: "LV.5 · 극악 밈", q: "실제로는 존재하지 않는 AI 챗봇이나 아이돌에게 과하게 마음을 내주는 관계를 뜻하는 용어는?", opts: ["파라소셜", "메타연애", "버추얼썸", "픽셀애착"], ans: 0, exp: "일방향적인 준사회적 관계를 뜻하는 '파라소셜(Parasocial)'이 올해 테스트 주제로도 떴어요." },
+      { tag: "LV.5 · 극악 밈", q: "부모 집을 떠나 독립하지 않고 얹혀살되, 눈치만 보며 지내는 유형을 웃프게 부른 말은?", opts: ["프로 눈치캥", "눈치 거북이", "안방 히키", "거실 유령"], ans: 0, exp: "캥거루족 밈 파생형으로 유료캥·블루투스캥·프로 눈치캥 같은 분류가 유행했어요." },
+      { tag: "LV.5 · 극악 밈", q: "한국에서 '여름 한 해 수고했어' 느낌으로 일본어 감탄사를 붙여 유행했던 챌린지 밈은?", opts: ["오츠카레 섬머", "곤니치와 윈터", "아리가또 스프링", "사요나라 어텀"], ans: 0, exp: "여름 끝무렵 '오츠카레 섬머!'라며 여름 정산·인증샷을 올리는 챌린지가 돌았어요." },
+      { tag: "LV.5 · 극악 밈", q: "식당이나 숙소에서 '가성비보다 내 기분이 제일 중요하다'며 아낌없이 지갑을 여는 최근 소비 키워드는?", opts: ["기분파 소비", "필코노미", "무드페이", "해피코스트"], ans: 1, exp: "감정(Feel)과 경제(Economy)를 합친 '필코노미'가 핵심 소비 트렌드로 꼽혔어요." },
+      { tag: "LV.5 · 극악 밈", q: "연예인이나 인플루언서의 춤을 과장된 표정과 몸짓으로 따라 하며 크게 터진 올해의 숏폼 챌린지는?", opts: ["앙탈 챌린지", "투정 챌린지", "애교 챌린지", "꼬장 챌린지"], ans: 0, exp: "노래에 맞춰 과한 표정으로 추는 '앙탈 챌린지'가 릴스·틱톡을 도배했어요." },
+      { tag: "LV.5 · 극악 밈", q: "코딩을 몰라도 AI에게 분위기만 말로 설명해 프로그램이나 웹을 뚝딱 만들어 내는 방식을 뜻하는 말은?", opts: ["프롬프트 빌딩", "노타자 코딩", "바이브 코딩", "챗봇 디자이닝"], ans: 2, exp: "말로 느낌을 전달해 AI가 코드를 짜게 하는 '바이브 코딩'이 1인 제작자 사이에서 대유행했어요." }
+    ]
+  }
+];
+
+const TIME_LIMIT = 5.0;
+let currentLevel = LEVELS[0];
+let idx = 0, score = 0, combo = 0, maxCombo = 0, correctCount = 0;
+let results = [];
+let timerId = null, timeLeft = TIME_LIMIT, locked = false;
+
+const elStart = document.getElementById("screen-start");
+const elQuiz = document.getElementById("screen-quiz");
+const elResult = document.getElementById("screen-result");
+const elLevelList = document.getElementById("level-list");
+const elDict = document.getElementById("dictionary");
+
+function getBestKey(lvlId) { return `meme_exam_lvl_${lvlId}_best`; }
+function getClearKey(lvlId) { return `meme_exam_lvl_${lvlId}_cleared`; }
+
+function isUnlocked(lvlId) {
+  if (lvlId === 1) return true;
+  return localStorage.getItem(getClearKey(lvlId - 1)) === "1";
+}
+
+function renderLevelList() {
+  elLevelList.innerHTML = "";
+  LEVELS.forEach(lvl => {
+    const best = localStorage.getItem(getBestKey(lvl.id));
+    const cleared = localStorage.getItem(getClearKey(lvl.id)) === "1";
+    const unlocked = isUnlocked(lvl.id);
+    const btn = document.createElement("button");
+    btn.className = `lvl-card ${cleared ? "cleared" : ""} ${!unlocked ? "locked" : ""}`;
+    btn.innerHTML = `
+      <div class="lvl-left">
+        <div class="lvl-name">${unlocked ? lvl.name : "🔒 " + lvl.name}</div>
+        <div class="lvl-desc">${unlocked ? lvl.desc : "이전 단계에서 7문제 이상 맞히면 열려요"}</div>
+      </div>
+      <div class="lvl-right">
+        ${cleared ? '<span class="lvl-badge ok">통과</span>' : unlocked ? '<span class="lvl-badge">도전 가능</span>' : '<span class="lvl-badge">잠김</span>'}
+        <div style="margin-top:4px;color:var(--muted);">${best ? Number(best).toLocaleString() + "점" : (unlocked ? "미도전" : "7개 이상 필요")}</div>
+      </div>
+    `;
+    if (unlocked) {
+      btn.addEventListener("click", () => startLevel(lvl.id));
+    }
+    elLevelList.appendChild(btn);
+  });
+}
+renderLevelList();
+
+function renderDictionary() {
+  const body = document.getElementById("dict-body");
+  if (!body) return;
+  body.innerHTML = "";
+  const frag = document.createDocumentFragment();
+  LEVELS.forEach(lvl => {
+    const head = document.createElement("div");
+    head.style.cssText = "font-size:13.5px;font-weight:800;color:var(--accent);margin:2px 0 8px;";
+    head.textContent = `LV.${lvl.id} ${lvl.name}`;
+    frag.appendChild(head);
+    lvl.questions.forEach((item, i) => {
+      const d = document.createElement("div");
+      d.className = "review-item";
+      d.style.marginBottom = "8px";
+      const qHead = document.createElement("div");
+      qHead.className = "rw-head";
+      qHead.textContent = `${i + 1}. ${item.q}`;
+      const ansLine = document.createElement("div");
+      ansLine.textContent = `정답: ${item.opts[item.ans]} · ${item.exp}`;
+      d.appendChild(qHead);
+      d.appendChild(ansLine);
+      frag.appendChild(d);
+    });
+  });
+  body.appendChild(frag);
+}
+renderDictionary();
+
+document.getElementById("btn-retry").addEventListener("click", () => startLevel(currentLevel.id));
+document.getElementById("btn-home").addEventListener("click", goHome);
+document.getElementById("btn-next").addEventListener("click", nextQuestion);
+document.getElementById("btn-toggle-review").addEventListener("click", () => {
+  document.getElementById("review-list").classList.toggle("hidden");
+});
+document.getElementById("btn-copy").addEventListener("click", copyResult);
+document.getElementById("btn-next-lvl").addEventListener("click", () => {
+  const nextId = currentLevel.id < LEVELS.length ? currentLevel.id + 1 : 1;
+  startLevel(nextId);
+});
+
+function getShareUrl() {
+  const href = window.location.href;
+  return href.startsWith("http") ? href.split("#")[0] : "";
+}
+
+function goHome() {
+  clearInterval(timerId);
+  renderLevelList();
+  elQuiz.classList.add("hidden");
+  elResult.classList.add("hidden");
+  elStart.classList.remove("hidden");
+  elDict.classList.remove("hidden");
+  document.getElementById("header-badge").textContent = "총 50문항 · 5초 타임어택";
+}
+
+function startLevel(lvlId) {
+  currentLevel = LEVELS.find(l => l.id === lvlId) || LEVELS[0];
+  idx = 0; score = 0; combo = 0; maxCombo = 0; correctCount = 0; results = [];
+  elStart.classList.add("hidden");
+  elDict.classList.add("hidden");
+  elResult.classList.add("hidden");
+  elQuiz.classList.remove("hidden");
+  document.getElementById("header-badge").textContent = currentLevel.name;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  locked = false;
+  const qs = currentLevel.questions;
+  const item = qs[idx];
+  document.getElementById("q-count").textContent = `${String(idx + 1).padStart(2, "0")} / ${qs.length}`;
+  document.getElementById("score-live").textContent = `${score.toLocaleString()}점`;
+  const comboChip = document.getElementById("combo-chip");
+  if (combo >= 2) {
+    comboChip.textContent = `${combo} COMBO`;
+    comboChip.classList.remove("hidden");
+  } else {
+    comboChip.classList.add("hidden");
+  }
+
+  document.getElementById("q-tag").textContent = item.tag;
+  document.getElementById("q-text").textContent = item.q;
+  document.getElementById("feedback-box").classList.add("hidden");
+  document.getElementById("btn-next").classList.add("hidden");
+
+  const optsWrap = document.getElementById("options");
+  optsWrap.innerHTML = "";
+  item.opts.forEach((txt, i) => {
+    const b = document.createElement("button");
+    b.className = "opt-btn";
+    b.innerHTML = `<span class="omr-num">${i + 1}</span><span>${txt}</span>`;
+    b.addEventListener("click", () => pickOption(i));
+    optsWrap.appendChild(b);
+  });
+
+  startTimer();
+}
+
+function startTimer() {
+  clearInterval(timerId);
+  timeLeft = TIME_LIMIT;
+  const fill = document.getElementById("timer-fill");
+  fill.style.width = "100%";
+  fill.classList.remove("danger");
+
+  const started = performance.now();
+  timerId = setInterval(() => {
+    const elapsed = (performance.now() - started) / 1000;
+    timeLeft = Math.max(0, TIME_LIMIT - elapsed);
+    const pct = (timeLeft / TIME_LIMIT) * 100;
+    fill.style.width = `${pct}%`;
+    if (timeLeft <= 1.8) fill.classList.add("danger");
+    if (timeLeft <= 0) {
+      clearInterval(timerId);
+      if (!locked) pickOption(-1);
+    }
+  }, 50);
+}
+
+function pickOption(choice) {
+  if (locked) return;
+  locked = true;
+  clearInterval(timerId);
+
+  const qs = currentLevel.questions;
+  const item = qs[idx];
+  const isCorrect = choice === item.ans;
+  const buttons = document.querySelectorAll(".opt-btn");
+  buttons.forEach((b, i) => {
+    b.disabled = true;
+    if (i === item.ans) b.classList.add("correct");
+    else if (i === choice) b.classList.add("wrong");
+  });
+
+  let gained = 0;
+  if (isCorrect) {
+    correctCount++;
+    combo++;
+    if (combo > maxCombo) maxCombo = combo;
+    const speedBonus = Math.round(timeLeft * 10);
+    const comboBonus = combo >= 2 ? (combo - 1) * 15 : 0;
+    gained = 100 + speedBonus + comboBonus;
+    score += gained;
+  } else {
+    combo = 0;
+  }
+
+  results.push({ q: item.q, ok: isCorrect, ansText: item.opts[item.ans], exp: item.exp });
+  document.getElementById("score-live").textContent = `${score.toLocaleString()}점`;
+
+  const fb = document.getElementById("feedback-box");
+  fb.innerHTML = isCorrect
+    ? `<strong>⭕ 정답! (+${gained}점)</strong>${item.exp}`
+    : `<strong>❌ ${choice === -1 ? "시간 초과!" : "아쉬워요!"} 정답: ${item.ans + 1}번</strong>${item.exp}`;
+  fb.classList.remove("hidden");
+
+  const nextBtn = document.getElementById("btn-next");
+  nextBtn.textContent = idx === qs.length - 1 ? "성적표 확인하기" : "다음 문제";
+  nextBtn.classList.remove("hidden");
+}
+
+function nextQuestion() {
+  if (idx < currentLevel.questions.length - 1) {
+    idx++;
+    renderQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function getGradeObj(s) {
+  const list = currentLevel.grades;
+  return list.find(g => s >= g.min) || list[list.length - 1];
+}
+
+function showResult() {
+  elQuiz.classList.add("hidden");
+  elResult.classList.remove("hidden");
+  document.getElementById("header-badge").textContent = `${currentLevel.name} · 성적표`;
+
+  const g = getGradeObj(score);
+  document.getElementById("res-grade").textContent = g.grade;
+  document.getElementById("res-title").textContent = g.title;
+  document.getElementById("res-desc").textContent = g.desc;
+  document.getElementById("res-score").textContent = score.toLocaleString();
+  document.getElementById("res-correct").textContent = `${correctCount}/${currentLevel.questions.length}`;
+  document.getElementById("res-combo").textContent = `${maxCombo}`;
+
+  const passed = correctCount >= 7;
+  const prevBest = Number(localStorage.getItem(getBestKey(currentLevel.id)) || "0");
+  if (score > prevBest) localStorage.setItem(getBestKey(currentLevel.id), String(score));
+  if (passed) localStorage.setItem(getClearKey(currentLevel.id), "1");
+
+  const nextLvl = LEVELS.find(l => l.id === currentLevel.id + 1);
+  const nextLvlBtn = document.getElementById("btn-next-lvl");
+  if (nextLvl) {
+    if (isUnlocked(nextLvl.id)) {
+      nextLvlBtn.textContent = `${nextLvl.name} 도전`;
+      nextLvlBtn.disabled = false;
+      nextLvlBtn.style.opacity = "1";
+    } else {
+      nextLvlBtn.textContent = `7개 이상 맞추면 다음 단계 오픈 (${correctCount}/7)`;
+      nextLvlBtn.disabled = true;
+      nextLvlBtn.style.opacity = "0.5";
+    }
+  } else {
+    nextLvlBtn.textContent = "처음부터 다시";
+    nextLvlBtn.disabled = false;
+    nextLvlBtn.style.opacity = "1";
+  }
+
+  const strip = document.getElementById("ox-strip");
+  strip.innerHTML = "";
+  results.forEach(r => {
+    const c = document.createElement("div");
+    c.className = `ox-cell ${r.ok ? "o" : "x"}`;
+    c.textContent = r.ok ? "O" : "X";
+    strip.appendChild(c);
+  });
+
+  const rev = document.getElementById("review-list");
+  rev.innerHTML = "";
+  rev.classList.add("hidden");
+  results.forEach((r, i) => {
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `<div class="rw-head">${r.ok ? "⭕" : "❌"} ${i + 1}. ${r.q}</div><div>정답: <b>${r.ansText}</b> · ${r.exp}</div>`;
+    rev.appendChild(div);
+  });
+
+  const ox = results.map(r => r.ok ? "🟩" : "🟥").join("");
+  const shareUrl = getShareUrl();
+  document.getElementById("share-text-box").textContent =
+    `📝 2026 밈·신조어 능력고사 [${currentLevel.name}]\n` +
+    `나 '${g.title}' 나옴 (${score.toLocaleString()}점)\n` +
+    `${ox}\n` +
+    `${g.shareLine}` +
+    (shareUrl ? `\n\n👉 너도 해보기: ${shareUrl}` : "");
+  document.getElementById("toast").textContent = "";
+
+  renderShareImage(g);
+}
+
+async function copyResult() {
+  const txt = document.getElementById("share-text-box").textContent;
+  const toast = document.getElementById("toast");
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: `2026 밈 능력고사 LV.${currentLevel.id}`,
+        text: txt
+      });
+      toast.textContent = "공유가 완료됐어요!";
+      return;
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+    }
+  }
+  // PC 등 웹 공유 미지원 브라우저: 클립보드 복사
+  if (await copyToClipboard(txt)) {
+    toast.textContent = "결과 문구를 복사했어요! 친구에게 붙여넣기 해보세요 📋";
+    return;
+  }
+  const box = document.getElementById("share-text-box");
+  box.style.borderColor = "var(--accent)";
+  toast.textContent = "위 문구를 길게 눌러 직접 복사해 주세요!";
+}
+
+async function copyToClipboard(text) {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (e) { /* fall through */ }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    const ok = document.execCommand("copy");
+    document.body.removeChild(ta);
+    return ok;
+  } catch (e) {
+    return false;
+  }
+}
+
+function renderShareImage(g) {
+  const canvas = document.getElementById("share-canvas");
+  const ctx = canvas.getContext("2d");
+  const W = 900, H = 1125;
+
+  ctx.fillStyle = "#171717";
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.fillStyle = "#fffdf7";
+  ctx.fillRect(48, 48, W - 96, H - 96);
+
+  ctx.strokeStyle = "#171717";
+  ctx.lineWidth = 4;
+  ctx.strokeRect(48, 48, W - 96, H - 96);
+
+  ctx.fillStyle = "#ff3b30";
+  const headText = `2026 밈·신조어 능력고사 · ${currentLevel.name}`;
+  let headSize = 28;
+  ctx.font = `bold ${headSize}px sans-serif`;
+  while (ctx.measureText(headText).width > W - 184 && headSize > 16) {
+    headSize -= 2;
+    ctx.font = `bold ${headSize}px sans-serif`;
+  }
+  ctx.fillText(headText, 92, 130);
+
+  ctx.fillStyle = "#171717";
+  ctx.font = "bold 70px sans-serif";
+  ctx.fillText(g.grade, 92, 235);
+
+  ctx.font = "bold 46px sans-serif";
+  ctx.fillText(g.title, 92, 315);
+
+  ctx.fillStyle = "#555";
+  ctx.font = "30px sans-serif";
+  wrapText(ctx, g.desc, 92, 390, W - 184, 44);
+
+  ctx.fillStyle = "#f2eee2";
+  ctx.fillRect(92, 540, W - 184, 150);
+  ctx.fillStyle = "#171717";
+  ctx.font = "bold 36px sans-serif";
+  ctx.fillText(`총점 ${score.toLocaleString()}점`, 130, 605);
+  ctx.fillText(`정답 ${correctCount}/${currentLevel.questions.length}   ·   최대 ${maxCombo}콤보`, 130, 658);
+
+  const cellW = (W - 184 - 9 * 8) / 10;
+  results.forEach((r, i) => {
+    const x = 92 + i * (cellW + 8);
+    ctx.fillStyle = r.ok ? "#12804a" : "#ff3b30";
+    ctx.fillRect(x, 735, cellW, 64);
+    ctx.fillStyle = "#fff";
+    ctx.font = "bold 30px sans-serif";
+    ctx.fillText(r.ok ? "O" : "X", x + cellW / 2 - 11, 778);
+  });
+
+  ctx.fillStyle = "#777";
+  ctx.font = "26px sans-serif";
+  wrapText(ctx, g.shareLine, 92, 955, W - 184, 38);
+
+  document.getElementById("btn-save-img").href = canvas.toDataURL("image/png");
+}
+
+function wrapText(ctx, text, x, y, maxW, lineH) {
+  let line = "";
+  for (let i = 0; i < text.length; i++) {
+    const test = line + text[i];
+    if (ctx.measureText(test).width > maxW) {
+      ctx.fillText(line, x, y);
+      line = text[i];
+      y += lineH;
+    } else {
+      line = test;
+    }
+  }
+  ctx.fillText(line, x, y);
+}
+</script>
+</body>
+</html>
