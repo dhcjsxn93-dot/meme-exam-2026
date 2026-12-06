@@ -124,6 +124,7 @@
     background: var(--bg);
     margin: 0 -18px 14px; padding: 10px 18px 9px;
     border-bottom: 1px solid var(--line);
+    box-shadow: 0 8px 12px -10px rgba(23, 23, 23, 0.45);
   }
   .search { position: relative; }
   .search svg {
@@ -137,6 +138,7 @@
     outline: none; -webkit-appearance: none;
   }
   #q::placeholder { color: var(--muted); }
+  #q::-webkit-search-cancel-button, #q::-webkit-search-decoration { -webkit-appearance: none; display: none; }
   #q:focus { border-color: var(--ink); box-shadow: 0 0 0 3px var(--accent-soft); }
   #clear {
     position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
@@ -266,7 +268,7 @@
     h1 { font-size: 24px; }
     .hero p { font-size: 12px; }
     .toolbar { margin: 0 -16px 13px; padding: 9px 16px 8px; }
-    .chip { font-size: 12px; padding: 7px 10px 6px; }
+    .chip { font-size: 11.5px; padding: 7px 9px 6px; gap: 4px; }
     .meme { padding: 13px 14px 14px; }
     .meme-title { font-size: 17.5px; }
     .mean { font-size: 14px; }
@@ -932,7 +934,7 @@
 
   <div class="empty" id="empty" hidden>
     <b>찾는 밈이 없네요</b>
-    <p>이름 일부만 넣어도 찾을 수 있어요. 다른 말로 다시 검색하거나 전체 목록으로 돌아가 보세요.</p>
+    <p id="empty-msg">이름 일부만 넣어도 찾을 수 있어요. 다른 말로 다시 검색하거나 전체 목록으로 돌아가 보세요.</p>
     <button type="button" id="reset">전체 보기</button>
   </div>
 
@@ -978,6 +980,9 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll('.meme'));
   var countEl = document.getElementById('count');
   var emptyEl = document.getElementById('empty');
+  var emptyMsg = document.getElementById('empty-msg');
+  var resetBtn = document.getElementById('reset');
+  var resetKeepsQuery = false;
   var listEl = document.getElementById('list');
   var current = 'all';
 
@@ -996,8 +1001,28 @@
       else { c.setAttribute('hidden', ''); }
     }
     countEl.textContent = shown;
-    if (shown === 0) { emptyEl.removeAttribute('hidden'); }
-    else { emptyEl.setAttribute('hidden', ''); }
+    if (shown === 0) {
+      var other = 0;
+      if (q) {
+        for (var j = 0; j < cards.length; j++) {
+          if (norm(cards[j].getAttribute('data-text')).indexOf(q) !== -1) { other++; }
+        }
+      }
+      if (q && current !== 'all' && other > 0) {
+        emptyMsg.textContent = '지금 고른 카테고리에는 없지만, 다른 카테고리에 ' + other + '개 있어요.';
+        resetBtn.textContent = '전체 카테고리에서 찾기';
+        resetKeepsQuery = true;
+      } else if (q) {
+        emptyMsg.textContent = '이름 일부만 넣어도 찾을 수 있어요. 다른 말로 다시 검색해 보세요.';
+        resetBtn.textContent = '전체 보기';
+        resetKeepsQuery = false;
+      } else {
+        emptyMsg.textContent = '이 카테고리에는 아직 수록된 밈이 없어요.';
+        resetBtn.textContent = '전체 보기';
+        resetKeepsQuery = false;
+      }
+      emptyEl.removeAttribute('hidden');
+    } else { emptyEl.setAttribute('hidden', ''); }
     if (input.value) { clearBtn.removeAttribute('hidden'); }
     else { clearBtn.setAttribute('hidden', ''); }
   }
@@ -1020,7 +1045,7 @@
     apply();
   });
   document.getElementById('reset').addEventListener('click', function () {
-    input.value = '';
+    if (!resetKeepsQuery) { input.value = ''; }
     selectChip('all');
     window.scrollTo({ top: listEl.offsetTop - 130, behavior: 'smooth' });
   });
