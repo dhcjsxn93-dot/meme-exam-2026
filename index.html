@@ -545,6 +545,155 @@
     background: var(--bg);
   }
   .review-item .rw-head { font-weight: 800; margin-bottom: 3px; }
+  /* 결과: 고양이 소장님 팩폭 진단서 */
+  .diag {
+    position: relative;
+    border: 1.5px solid var(--ink);
+    border-radius: 14px;
+    background: var(--bg);
+    padding: 12px 13px 11px;
+    margin-bottom: 14px;
+  }
+  .diag::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    pointer-events: none;
+  }
+  .diag-head {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  .diag-kicker {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.01em;
+    line-height: 1.3;
+    word-break: keep-all;
+  }
+  .diag-kicker span {
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    margin-left: 4px;
+  }
+  .diag-stamp {
+    flex: none;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-size: 10.5px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    padding: 2px 7px;
+    border-radius: 4px;
+    transform: rotate(-5deg);
+    white-space: nowrap;
+  }
+  .diag-body {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0;
+  }
+  .diag-cat {
+    width: 86px;
+    height: 86px;
+    flex: none;
+    object-fit: contain;
+    display: block;
+  }
+  .diag-talk {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-left: 8px;
+  }
+  .diag-verdict {
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+    word-break: keep-all;
+  }
+  .diag-comment {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.62;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+  .diag-badges {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .diag-chip {
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .diag-chip b { font-family: "JetBrains Mono", monospace; font-weight: 800; }
+  @media (max-width: 380px) {
+    .diag-cat { width: 74px; height: 74px; }
+    .diag-verdict { font-size: 14px; }
+    .diag-comment { font-size: 11.8px; line-height: 1.58; }
+    .diag-chip { font-size: 10.5px; padding: 3px 7px; }
+    .diag-kicker { font-size: 11.5px; }
+  }
+  @media (max-height: 720px) {
+    .diag-cat { width: 76px; height: 76px; }
+  }
+
+  /* 결과: 다음 레벨 떡밥 */
+  .bait {
+    border: 1.5px dashed var(--accent);
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 11px 12px 12px;
+    margin: 0 0 9px;
+  }
+  .bait-kicker {
+    font-size: 10.5px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .bait-title {
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    margin: 3px 0 4px;
+    word-break: keep-all;
+  }
+  .bait-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin: 0 0 10px;
+    word-break: keep-all;
+  }
+  .bait .btn { width: 100%; }
+  .bait.gold { border-color: var(--gold); background: rgba(217, 130, 0, 0.11); }
+  .bait.gold .bait-kicker { color: var(--gold); }
+
   .ad-slot {
     margin-top: 14px;
     border: 1.5px dashed var(--line);
@@ -610,6 +759,22 @@
 
   <!-- RESULT -->
   <section id="screen-result" class="card hidden">
+    <!-- 고양이 소장님 팩폭 진단서 -->
+    <div class="diag" id="diag">
+      <div class="diag-head">
+        <div class="diag-kicker">🐱 고양이 소장님 팩폭 진단서<span>밈밈 연구소</span></div>
+        <div class="diag-stamp" id="diag-stamp">판정</div>
+      </div>
+      <div class="diag-body">
+        <img class="diag-cat" id="diag-cat" src="poses/base.webp" data-png="poses/base.png" width="86" height="86" alt="고양이 소장님 진단 포즈" />
+        <div class="diag-talk">
+          <div class="diag-verdict" id="diag-verdict"></div>
+          <p class="diag-comment" id="diag-comment"></p>
+        </div>
+      </div>
+      <div class="diag-badges" id="diag-badges"></div>
+    </div>
+
     <div class="grade-stamp" id="res-grade">LV.1 · 1등급</div>
     <h2 class="res-title" id="res-title"></h2>
     <p class="res-desc" id="res-desc"></p>
@@ -622,6 +787,14 @@
 
     <div class="ox-strip" id="ox-strip"></div>
 
+    <!-- 다음 레벨 떡밥 (LV.1~4 승급 / 실패 모두) -->
+    <div id="next-bait" class="bait">
+      <div class="bait-kicker" id="bait-kicker"></div>
+      <div class="bait-title" id="bait-title"></div>
+      <p class="bait-sub" id="bait-sub"></p>
+      <button id="btn-next-lvl" class="btn btn-primary">다음 레벨 도전</button>
+    </div>
+
     <pre id="share-text-box" class="feedback-box" style="white-space:pre-wrap;user-select:text;-webkit-user-select:text;margin-top:0;margin-bottom:10px;font-family:inherit;"></pre>
 
     <div class="action-row">
@@ -631,12 +804,11 @@
     <div class="toast" id="toast"></div>
 
     <div class="action-row">
-      <button id="btn-next-lvl" class="btn btn-primary">다음 레벨 도전</button>
       <button id="btn-retry" class="btn btn-ghost">이 레벨 다시</button>
+      <button id="btn-toggle-review" class="btn btn-ghost">오답·해설</button>
     </div>
     <div class="action-row" style="margin-bottom:0;">
-      <button id="btn-toggle-review" class="btn btn-ghost">오답·해설</button>
-      <button id="btn-home" class="btn btn-ghost">레벨 목록</button>
+      <button id="btn-home" class="btn btn-ghost" style="grid-column:1 / -1;">레벨 목록</button>
     </div>
 
     <div id="review-list" class="review-list hidden"></div>
@@ -774,6 +946,43 @@ const LEVELS = [
 ];
 
 const TIME_LIMIT = 5.0;
+const PASS_COUNT = 7;
+
+/* 결과 화면 '고양이 소장님 팩폭 진단서'
+   5레벨 × 4성적구간(perfect 10문제 / high 8~9 / edge 7(턱걸이) / fail 6이하) = 20종
+   {c}는 실제 정답 개수로 치환된다. */
+const DIAGNOSES = {
+  1: {
+    perfect: { pose: "cheer", stamp: "합격", verdict: "석기 탈출, 그 이상", comment: "10개 다 맞혔습니다. 동굴에서 나온 지 하루 만에 이 정도라니, 솔직히 좀 무섭네요. 다음 단계에서도 그 손가락, 녹슬지 않게 하세요." },
+    high: { pose: "cool", stamp: "통과", verdict: "석기인 맞아? 싶은 정도", comment: "석기시대 치고는 감이 꽤 좋습니다. 틀린 건 아마 손가락이 먼저 나간 탓이겠죠. 다음 단계는 그렇게 안 봐줍니다." },
+    edge: { pose: "schedule", stamp: "턱걸이", verdict: "한 발은 아직 동굴 안", comment: "7개. 딱 한 문제 차이로 동굴로 돌아갈 뻔했습니다. 문은 열어드리지만, 다음 단계는 여기보다 춥습니다." },
+    fail: { pose: "sleepy", stamp: "재수강", verdict: "동굴 재입장", comment: "{c}개. 폰은 알람이랑 전화만 하는 편이죠? 뭐, 처음엔 다 그렇습니다. 한 번만 더 오면 소장님이 다시 봐드립니다." }
+  },
+  2: {
+    perfect: { pose: "cool", stamp: "합격", verdict: "해동 즉시 만렙", comment: "10개 전부. 2016년에 얼렸다가 방금 녹았는데 이걸 다 맞힙니다? 반칙이네요. 영포티 의심자, 각오하세요." },
+    high: { pose: "think", stamp: "통과", verdict: "얼음은 다 녹음", comment: "냉동인간 주제에 요즘 감각이 반쯤 살아있습니다. 나머지 반쪽은 다음 단계에서 들통납니다. 미리 말해뒀습니다." },
+    edge: { pose: "cafe", stamp: "턱걸이", verdict: "몸은 아직 굳음", comment: "7개. 얼음이 겨우 녹았는데 몸이 따라오질 않네요. 이 속도로 다음 단계 가면 소장님이 좀 혼냅니다." },
+    fail: { pose: "shock", stamp: "재수강", verdict: "2016년에 눌러앉음", comment: "{c}개. 2016년에서 나올 생각이 없으시죠? 알겠습니다, 편하신 대로 하세요. 대신 다음 문은 안 열어드립니다." }
+  },
+  3: {
+    perfect: { pose: "mirror", stamp: "혐의 없음", verdict: "영포티 혐의 벗음", comment: "10개 다 맞히고 혐의를 스스로 벗었습니다. 요즘 애들 사이에 앉아 있어도 티 안 날 겁니다. 다음은 뇌 검사, 도파민 수액실입니다." },
+    high: { pose: "cool", stamp: "혐의 보류", verdict: "아재 티 살짝", comment: "8~9개. 아는 척하다가 한두 번 삐끗했네요. 뭐, 단톡방에서 아는 척 정도는 봐드립니다. 다음 단계에서 진짜 티가 납니다." },
+    edge: { pose: "think", stamp: "턱걸이", verdict: "판정 유예", comment: "7개. 아재 판정을 딱 한 문제 차이로 피했습니다. 다음 단계는 감별이 아니라 뇌 검사라, 이 정도로는 버티기 어렵습니다." },
+    fail: { pose: "shock", stamp: "영포티 확정", verdict: "영포티 판정", comment: "{c}개. 본인은 아직 젊다고 생각하시죠. 요즘 애들 말 들으면서 속으로 번역기 돌리는 거, 소장님은 다 봤습니다." }
+  },
+  4: {
+    perfect: { pose: "cheer", stamp: "합격", verdict: "알고리즘 조련사", comment: "10개. 이제 폰이 아니라 당신이 알고리즘을 부리고 있네요. 마지막 문 열렸습니다. 거기 있는 건 소장님이 아니라 괴물입니다." },
+    high: { pose: "think", stamp: "통과", verdict: "숏폼 고인물", comment: "8~9개. 릴스 하루 두 시간은 기본으로 깔고 사시죠? 두 개 틀린 건 잠깐 현생 산 탓으로 치겠습니다. 마지막 문이 열렸습니다." },
+    edge: { pose: "cafe", stamp: "턱걸이", verdict: "손은 기억, 뇌는 글쎄", comment: "7개. 손가락은 기억하는데 뇌가 따라오질 못하네요. 마지막 단계는 손가락만으로 못 넘습니다. 뇌도 좀 데려가세요." },
+    fail: { pose: "sleepy", stamp: "재수강", verdict: "디지털 디톡스 권장", comment: "{c}개. 숏폼을 안 봤거나, 봤는데 하나도 안 남았거나. 둘 중 하나입니다. 마지막 문은 아직 닫혀 있습니다." }
+  },
+  5: {
+    perfect: { pose: "cool", stamp: "최종 정복", verdict: "2026 도파민 최종 보스", comment: "10개. 이건 자랑이 아니라 신고감입니다. 하루에 릴스 몇 시간 보는지도 소장님한테 살짝 불어주세요. …농담이고, 진짜 최종 보스로 인정합니다." },
+    high: { pose: "cheer", stamp: "최종 통과", verdict: "걸어 다니는 밈 사전", comment: "최종 보스에서 8~9개. 이 정도면 집에 밈 사전 한 권은 두고 사시겠네요. 소장님도 이건 인정합니다. 다음은 없습니다, 여기가 끝입니다." },
+    edge: { pose: "think", stamp: "최종 턱걸이", verdict: "턱으로 보스 문 열음", comment: "7개로 최종 보스를 넘겼습니다. 아마 마지막에 틀린 그 문제, 평생 기억에 남을 겁니다. 통과는 통과니까 인정합니다." },
+    fail: { pose: "shock", stamp: "백기 투항", verdict: "최종 보스 고전", comment: "{c}개. 최종 보스는 원래 이렇습니다. 여기까지 올라온 것만으로도 충분히 수상한 사람입니다. 내일 다시 오세요, 소장님은 안 자고 기다립니다." }
+  }
+};
 const POSES = ["base", "shock", "cool", "workout", "cafe", "shopping", "eat", "think", "schedule", "cheer", "mirror", "sleepy"];
 
 function preloadPoses() {
@@ -790,9 +999,15 @@ document.getElementById("scene-cat").addEventListener("error", function () {
   const png = this.dataset.png;
   if (png && !this.src.endsWith(".png")) this.src = png;
 });
+document.getElementById("diag-cat").addEventListener("error", function () {
+  const png = this.dataset.png;
+  if (png && !this.src.endsWith(".png")) this.src = png;
+});
 let currentLevel = LEVELS[0];
 let idx = 0, score = 0, combo = 0, maxCombo = 0, correctCount = 0;
 let results = [];
+let answerLog = [];
+let nextLvlTarget = "next";
 let timerId = null, timeLeft = TIME_LIMIT, locked = false;
 
 const elStart = document.getElementById("screen-start");
@@ -863,8 +1078,9 @@ document.getElementById("btn-toggle-review").addEventListener("click", () => {
 });
 document.getElementById("btn-copy").addEventListener("click", copyResult);
 document.getElementById("btn-next-lvl").addEventListener("click", () => {
-  const nextId = currentLevel.id < LEVELS.length ? currentLevel.id + 1 : 1;
-  startLevel(nextId);
+  if (nextLvlTarget === "retry") startLevel(currentLevel.id);
+  else if (nextLvlTarget === "restart") startLevel(1);
+  else startLevel(currentLevel.id + 1);
 });
 
 function getShareUrl() {
@@ -884,7 +1100,7 @@ function goHome() {
 
 function startLevel(lvlId) {
   currentLevel = LEVELS.find(l => l.id === lvlId) || LEVELS[0];
-  idx = 0; score = 0; combo = 0; maxCombo = 0; correctCount = 0; results = [];
+  idx = 0; score = 0; combo = 0; maxCombo = 0; correctCount = 0; results = []; answerLog = [];
   closeFeedback();
   elStart.classList.add("hidden");
   elResult.classList.add("hidden");
@@ -1009,6 +1225,8 @@ function pickOption(choice) {
   }
 
   results.push({ q: item.q, ok: isCorrect, ansText: item.opts[item.ans], exp: item.exp });
+  const elapsed = choice === -1 ? TIME_LIMIT : Math.min(TIME_LIMIT, Math.max(0.1, TIME_LIMIT - timeLeft));
+  answerLog.push({ t: elapsed, ok: isCorrect });
   document.getElementById("score-live").textContent = `${score.toLocaleString()}점`;
 
   if (isCorrect) {
@@ -1036,13 +1254,102 @@ function getGradeObj(s) {
   return list.find(g => s >= g.min) || list[list.length - 1];
 }
 
+function speedLabel(avg) {
+  if (avg <= 1.5) return "손이 뇌보다 빠름";
+  if (avg <= 2.3) return "눈치 빠른 손가락";
+  if (avg <= 3.3) return "한 번 더 생각하는 타입";
+  return "5초를 꽉 채우는 타입";
+}
+
+function renderDiagnosis(tier) {
+  const set = DIAGNOSES[currentLevel.id] || DIAGNOSES[1];
+  const d = set[tier] || set.edge;
+  const c = String(correctCount);
+
+  const cat = document.getElementById("diag-cat");
+  const poseSrc = `poses/${d.pose}.webp`;
+  cat.dataset.png = `poses/${d.pose}.png`;
+  if (cat.getAttribute("src") !== poseSrc) cat.setAttribute("src", poseSrc);
+
+  document.getElementById("diag-stamp").textContent = d.stamp;
+  document.getElementById("diag-verdict").textContent = d.verdict.replace(/\{c\}/g, c);
+  document.getElementById("diag-comment").textContent = d.comment.replace(/\{c\}/g, c);
+
+  const chips = [];
+  if (answerLog.length) {
+    const avg = answerLog.reduce((sum, a) => sum + a.t, 0) / answerLog.length;
+    chips.push(`⏱ 평균 <b>${avg.toFixed(1)}초</b> · ${speedLabel(avg)}`);
+    const correctTimes = answerLog.filter(a => a.ok).map(a => a.t);
+    if (correctTimes.length) chips.push(`⚡ 최단 <b>${Math.min(...correctTimes).toFixed(1)}초</b>`);
+  }
+  chips.push(maxCombo >= 1 ? `🔥 최대 <b>${maxCombo}연속</b> 정답` : "🔥 연속 정답 없음");
+  document.getElementById("diag-badges").innerHTML = chips.map(t => `<span class="diag-chip">${t}</span>`).join("");
+}
+
+function renderBait(passed) {
+  const nextLvl = LEVELS.find(l => l.id === currentLevel.id + 1);
+  const gap = Math.max(0, PASS_COUNT - correctCount);
+  const box = document.getElementById("next-bait");
+  const kicker = document.getElementById("bait-kicker");
+  const title = document.getElementById("bait-title");
+  const sub = document.getElementById("bait-sub");
+  const btn = document.getElementById("btn-next-lvl");
+
+  box.classList.remove("hidden");
+  box.classList.toggle("gold", !nextLvl && passed);
+
+  if (nextLvl) {
+    if (passed) {
+      kicker.textContent = `NEXT · LV.${nextLvl.id}`;
+      title.textContent = `다음 단계: ${nextLvl.name}`;
+      sub.textContent = currentLevel.id === 4
+        ? "마지막 보스가 기다립니다. 여기서 멈추면 아깝잖아요."
+        : "문은 열렸습니다. 소장님은 다음 단계에서 더 매운 말로 기다리는 중이에요.";
+      btn.textContent = "다음 단계 바로 도전 🔥";
+      nextLvlTarget = "next";
+    } else {
+      kicker.textContent = `LOCKED · LV.${nextLvl.id}`;
+      title.textContent = `7문제까지 딱 ${gap}문제 차이!`;
+      sub.textContent = "넘겨야 다음 단계 소장님 판정을 볼 수 있어요 🔒";
+      btn.textContent = "이 레벨 다시 도전";
+      nextLvlTarget = "retry";
+    }
+  } else if (passed) {
+    kicker.textContent = "ALL CLEAR · 5단계 정복";
+    title.textContent = "정복자 전용 소장님 판정";
+    sub.textContent = "5단계 전부 통과했습니다. 더 높은 점수로 다시 오면 소장님 판정도 달라집니다.";
+    btn.textContent = "처음부터 다시 도전";
+    nextLvlTarget = "restart";
+  } else {
+    kicker.textContent = "FINAL BOSS · LV.5";
+    title.textContent = `마지막 관문에서 ${gap}문제 차이`;
+    sub.textContent = "여기서 멈추면 소장님의 최종 판정은 못 봅니다 🔒";
+    btn.textContent = "최종 보스 재도전";
+    nextLvlTarget = "retry";
+  }
+  btn.disabled = false;
+  btn.style.opacity = "1";
+  btn.className = "btn btn-primary";
+}
+
 function showResult() {
   closeFeedback();
   elQuiz.classList.add("hidden");
   elResult.classList.remove("hidden");
   document.getElementById("header-badge").textContent = `${currentLevel.name} · 성적표`;
 
-  const g = getGradeObj(score);
+  // 승급 여부(7문제)가 실제 관문이므로, 점수 구간과 승급 결과가 엇갈리는 예외를 바로잡는다.
+  const passed = correctCount >= PASS_COUNT;
+  let g = getGradeObj(score);
+  const gi = currentLevel.grades.indexOf(g);
+  if (passed && gi >= 2) {
+    g = currentLevel.grades[1];
+  } else if (!passed && gi <= 1) {
+    g = score >= currentLevel.grades[2].min ? currentLevel.grades[2] : currentLevel.grades[3];
+  }
+  const tier = !passed ? "fail" : correctCount === currentLevel.questions.length ? "perfect" : correctCount >= 8 ? "high" : "edge";
+  renderDiagnosis(tier);
+
   document.getElementById("res-grade").textContent = g.grade;
   document.getElementById("res-title").textContent = g.title;
   document.getElementById("res-desc").textContent = g.desc;
@@ -1050,28 +1357,11 @@ function showResult() {
   document.getElementById("res-correct").textContent = `${correctCount}/${currentLevel.questions.length}`;
   document.getElementById("res-combo").textContent = `${maxCombo}`;
 
-  const passed = correctCount >= 7;
   const prevBest = Number(localStorage.getItem(getBestKey(currentLevel.id)) || "0");
   if (score > prevBest) localStorage.setItem(getBestKey(currentLevel.id), String(score));
   if (passed) localStorage.setItem(getClearKey(currentLevel.id), "1");
 
-  const nextLvl = LEVELS.find(l => l.id === currentLevel.id + 1);
-  const nextLvlBtn = document.getElementById("btn-next-lvl");
-  if (nextLvl) {
-    if (isUnlocked(nextLvl.id)) {
-      nextLvlBtn.textContent = `${nextLvl.name} 도전`;
-      nextLvlBtn.disabled = false;
-      nextLvlBtn.style.opacity = "1";
-    } else {
-      nextLvlBtn.textContent = `7개 이상 맞추면 다음 단계 오픈 (${correctCount}/7)`;
-      nextLvlBtn.disabled = true;
-      nextLvlBtn.style.opacity = "0.5";
-    }
-  } else {
-    nextLvlBtn.textContent = "처음부터 다시";
-    nextLvlBtn.disabled = false;
-    nextLvlBtn.style.opacity = "1";
-  }
+  renderBait(passed);
 
   const strip = document.getElementById("ox-strip");
   strip.innerHTML = "";
