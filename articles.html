@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ko" id="top">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>2026 밈·트렌드 아카이브 - 밈밈 연구소 (mimmimlab.com)</title>
+<meta name="description" content="숏폼 알고리즘이 신조어 수명을 바꾼 방식, 추구미·느좋·분좋카로 옮겨간 감성 어휘, 영포티와 세대 밈의 변천사, 밈 능력고사 출제 후기까지. 2026년 인터넷 말투를 읽는 칼럼 4편." />
+<link rel="canonical" href="https://www.mimmimlab.com/articles.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="밈밈 연구소" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="2026 밈·트렌드 아카이브 - 밈밈 연구소" />
+<meta property="og:description" content="숏폼과 신조어, 무드 어휘, 세대 밈, 출제 후기. 2026년 인터넷 말투를 읽는 칼럼 4편." />
+<meta property="og:url" content="https://www.mimmimlab.com/articles.html" />
+<style>
+  :root {
+    --bg: #f6f3ea;
+    --paper: #fffdf7;
+    --ink: #171717;
+    --muted: #66635b;
+    --line: #d9d3c3;
+    --accent: #ff3b30;
+    --accent-soft: #ffe8e6;
+    --ok: #12804a;
+    --ok-soft: #e3f6ec;
+    --gold: #d98200;
+    --shadow: 0 10px 28px rgba(23, 23, 23, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --paper: #1e1e1c;
+      --ink: #f3f1ea;
+      --muted: #a39f93;
+      --line: #33322d;
+      --accent: #ff5a4f;
+      --accent-soft: rgba(255, 90, 79, 0.16);
+      --ok: #30c47a;
+      --ok-soft: rgba(48, 196, 122, 0.16);
+      --gold: #ffb020;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  body { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 16px 18px 0; }
+  a { color: inherit; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
+    padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+  }
+  .top .brand { flex-shrink: 0; }
+  .top nav { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
+  .top nav a { text-decoration: none; color: var(--muted); }
+  .top nav a:hover { color: var(--ink); }
+  .top nav a.here { color: var(--accent); }
+  .kick { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; margin: 20px 0 6px; }
+  h1 {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 28px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; word-break: keep-all;
+  }
+  .sub { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0 0 16px; word-break: keep-all; }
+
+  .toc {
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px;
+    padding: 6px 16px; box-shadow: var(--shadow); margin-bottom: 22px;
+  }
+  .toc .toc-head { font-size: 11.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.06em; padding: 10px 0 6px; }
+  .toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+  .toc li { counter-increment: toc; border-top: 1px dashed var(--line); }
+  .toc li:first-of-type { border-top: 0; }
+  .toc a {
+    display: flex; align-items: baseline; gap: 9px; text-decoration: none;
+    padding: 11px 0; font-size: 14px; font-weight: 700; line-height: 1.45; word-break: keep-all;
+  }
+  .toc a::before {
+    content: counter(toc, decimal-leading-zero);
+    flex-shrink: 0; font-family: "JetBrains Mono", monospace;
+    font-size: 11.5px; font-weight: 800; color: var(--accent);
+  }
+
+  article.col {
+    background: var(--paper); border: 1.5px solid var(--ink); border-radius: 16px;
+    padding: 20px 18px 16px; box-shadow: var(--shadow);
+    margin-bottom: 22px; scroll-margin-top: 12px;
+  }
+  .col-label {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.05em;
+    color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 3px 8px; margin-bottom: 9px;
+  }
+  h2.col-title {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 21px; line-height: 1.32; margin: 0 0 7px; letter-spacing: -0.01em; word-break: keep-all;
+  }
+  .col-meta { font-size: 12px; color: var(--muted); margin: 0 0 14px; }
+  .col-meta b { color: var(--ink); font-weight: 700; }
+  article.col p { font-size: 14.5px; line-height: 1.8; margin: 0 0 13px; word-break: keep-all; }
+  article.col p b { font-weight: 800; }
+  .lead { font-size: 15px !important; font-weight: 700; line-height: 1.7 !important; }
+  .quote {
+    margin: 4px 0 15px; padding: 13px 15px; border-left: 4px solid var(--accent);
+    background: var(--bg); border-radius: 0 10px 10px 0;
+    font-size: 14px; line-height: 1.7; font-weight: 700; word-break: keep-all;
+  }
+  .sub-h {
+    font-size: 14.5px; font-weight: 800; margin: 18px 0 8px;
+    display: flex; align-items: center; gap: 7px; word-break: keep-all;
+  }
+  .sub-h::before { content: ""; width: 7px; height: 7px; background: var(--accent); border-radius: 2px; flex-shrink: 0; }
+  ul.points { list-style: none; margin: 0 0 14px; padding: 0; }
+  ul.points li {
+    position: relative; padding: 8px 0 8px 22px; font-size: 14px; line-height: 1.65;
+    border-bottom: 1px dashed var(--line); word-break: keep-all;
+  }
+  ul.points li:last-child { border-bottom: 0; }
+  ul.points li::before { content: "›"; position: absolute; left: 4px; top: 7px; color: var(--accent); font-weight: 900; }
+  ol.rank { list-style: none; margin: 0 0 14px; padding: 0; counter-reset: r; }
+  ol.rank li {
+    counter-increment: r; position: relative; padding: 11px 0 11px 38px;
+    border-bottom: 1px dashed var(--line); font-size: 14px; line-height: 1.7; word-break: keep-all;
+  }
+  ol.rank li:last-child { border-bottom: 0; }
+  ol.rank li::before {
+    content: counter(r); position: absolute; left: 0; top: 12px;
+    width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--paper);
+    font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+  }
+  ol.rank li b.word { display: block; font-size: 15px; margin-bottom: 3px; }
+  ol.rank li b.word em { font-style: normal; font-size: 11px; font-weight: 800; color: var(--ok); background: var(--ok-soft); border-radius: 5px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; }
+  .cta {
+    display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; padding-top: 13px; border-top: 1px solid var(--line);
+  }
+  .cta a {
+    flex: 1 1 46%; text-decoration: none; text-align: center;
+    border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 8px;
+    font-size: 12.5px; font-weight: 800; line-height: 1.35; background: var(--bg);
+  }
+  .cta a.main { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  footer {
+    margin-top: 8px; padding-top: 14px; border-top: 1px solid var(--line);
+    text-align: center; font-size: 12px; color: var(--muted); line-height: 1.8;
+  }
+  footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; margin-bottom: 6px; }
+  footer a { text-decoration: none; }
+  .backtop { text-align: center; margin: 4px 0 16px; font-size: 12.5px; }
+  @media (max-width: 400px) {
+    .top { font-size: 11px; }
+    .top nav { gap: 7px; }
+    h1 { font-size: 25px; }
+    h2.col-title { font-size: 19.5px; }
+    article.col { padding: 18px 15px 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="brand">밈밈 연구소</span>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">소개</a>
+      <a href="articles.html" class="here">칼럼</a>
+      <a href="guide.html">해설집</a>
+      <a href="privacy.html">개인정보</a>
+    </nav>
+  </div>
+
+  <div class="kick">ARCHIVE · 2026 밈·트렌드</div>
+  <h1>2026 밈·트렌드 아카이브</h1>
+  <p class="sub">
+    신조어는 왜 이렇게 빨리 생겼다가 사라질까요. 능력고사의 50문항 뒤에 있는 이야기를 네 편의 글로 정리했습니다.
+    유행어 목록이 아니라, 말이 생겨난 구조와 쓰임이 바뀐 흐름을 읽는 글입니다.
+  </p>
+
+  <div class="toc">
+    <div class="toc-head">이번 호 목차 · 4편</div>
+    <ol>
+      <li><a href="#c1">2026년 숏폼 알고리즘과 신조어 탄생 속도</a></li>
+      <li><a href="#c2">‘추구미·느좋·분좋카’ — 평가에서 무드로 바뀐 감성 어휘</a></li>
+      <li><a href="#c3">‘영포티’와 세대 밈의 변천사</a></li>
+      <li><a href="#c4">밈 능력고사 출제 후기: 헷갈리기 쉬운 신조어 TOP 5</a></li>
+    </ol>
+  </div>
+
+  <!-- ① -->
+  <article class="col" id="c1">
+    <span class="col-label">트렌드 · 숏폼</span>
+    <h2 class="col-title">2026년 숏폼 알고리즘과 신조어 탄생 속도</h2>
+    <p class="col-meta"><b>김찬희</b> · 2026.12.06 · 읽는 시간 4분</p>
+
+    <p class="lead">유행어가 퍼지는 경로가 뒤집혔다. 예전에는 방송과 커뮤니티가 만들고 SNS가 따라왔지만, 지금은 짧은 영상 한 편이 만들고 커뮤니티가 번역한다.</p>
+
+    <p>
+      2010년대 초반까지 신조어는 비교적 느리게 움직였습니다. 게시판에서 한 번 놀림조로 쓰이고, 그 말이 단톡방으로 옮겨가고,
+      어느 방송에서 누군가 입에 올리면 그때서야 전국구가 되는 식이었습니다. 석 달에서 반년은 걸렸습니다.
+      2026년에는 이 순서가 거의 사라졌습니다. 릴스나 틱톡에서 한 장면이 터지면 사흘 안에 수백 개의 패러디가 복제되고,
+      복제본이 원본보다 먼저 기억되는 일도 흔합니다.
+    </p>
+
+    <div class="sub-h">한 개의 밈이 커지는 세 단계</div>
+    <ul class="points">
+      <li><b>씨앗</b> — 한 줄 댓글, 짧은 영상의 한 장면, 또는 알아듣기 힘든 음성 하나. 이 단계에서는 뜻이 정해지지 않았습니다.</li>
+      <li><b>증폭</b> — 사운드가 밈의 단위가 됩니다. 같은 오디오를 쓴 영상이 잇따라 추천되면서, 말보다 먼저 소리가 기억됩니다.</li>
+      <li><b>변형</b> — 참여 비용이 낮은 포맷만 살아남습니다. 말끝에 한 글자 붙이기(대박삐·선배삐), 댓글에 단어 하나 남기기(냐냐냥), 표정만 따라 하기(앙탈 챌린지)가 대표적입니다.</li>
+    </ul>
+
+    <p>
+      이 구조의 결과는 두 가지입니다. 하나는 <b>수명이 짧아진 것</b>. 다른 하나는 <b>완전히 사라지지 않는 것</b>입니다.
+      한때 유행한 말은 없어지는 대신 쓰는 사람의 범위가 좁아집니다. 처음에는 모두가 쓰고, 다음에는 특정 플랫폼에서만 쓰이고,
+      마지막에는 그 상황을 겪어 본 사람들의 어휘로 남습니다. 그래서 몇 해째 쓰이는 말은 대개 ‘딱 그 상황’을 대신할 표현이 없는 경우입니다.
+      갓생이나 중꺾마가 아직도 인용되는 이유도 비슷합니다.
+    </p>
+
+    <div class="quote">
+      시험 문제를 고를 때 “얼마나 최신인가”보다 “지금 실제로 쓰이는가”를 먼저 봅니다.
+      1년 전에 뜬 말이라도 여전히 쓰이면 남기고, 지난달에 뜬 말이라도 이미 사라졌으면 뺍니다.
+    </div>
+
+    <p>
+      밈을 만드는 쪽도 이 구조를 알고 있습니다. 영상을 올릴 때 “궁금하면 댓글에 ○○”을 붙이거나,
+      말끝에 같은 글자를 반복해 따라 하기 쉽게 만드는 식입니다. 정답을 숨기고 댓글을 유도하는 포맷이 퍼진 것도,
+      참여가 곧 노출이 되는 알고리즘의 규칙을 이용한 결과입니다. 다만 이런 장치가 남발되면
+      말의 뜻보다 ‘참여하는 방법’이 먼저 기억되는 부작용도 생깁니다.
+    </p>
+
+    <p>
+      유행을 재는 지표도 바뀌었습니다. 검색량 하나로 판단하기 어려워서, 대신 <b>어디에서 쓰이는지</b>를 봅니다.
+      예능 자막에 붙으면 대중화 단계, 커뮤니티 게시글 제목에만 보이면 아직 좁은 단계,
+      광고 문구에 들어가면 이미 한물간 단계로 읽습니다. 이 사이트가 문제를 고를 때도 같은 순서를 따릅니다.
+    </p>
+
+    <p>
+      모르는 말을 만났을 때 뜻만 검색해서 외우면 금방 잊힙니다. 그 말이 어떤 영상, 어떤 상황에서 시작됐는지 한 번만 따라가 보면
+      다음에 비슷한 말이 나올 때 훨씬 빨리 감이 옵니다. 능력고사의 4·5단계가 어렵게 느껴지는 이유도 어휘량이 아니라
+      이 ‘시작점’을 모르기 때문인 경우가 많습니다.
+    </p>
+
+    <div class="cta">
+      <a class="main" href="index.html">숏폼 밈 문제 풀어보기 →</a>
+      <a href="guide.html#lv4">해설집 LV.4 정답 보기</a>
+    </div>
+  </article>
+
+  <!-- ② -->
+  <article class="col" id="c2">
+    <span class="col-label">어휘 · 감성</span>
+    <h2 class="col-title">‘추구미·느좋·분좋카’ — 평가에서 무드로 바뀐 감성 어휘</h2>
+    <p class="col-meta"><b>김찬희</b> · 2026.12.06 · 읽는 시간 4분</p>
+
+    <p class="lead">“예쁘다”는 대상에 대한 평가지만, “느좋”은 그 장면에 대한 감각이다. 좋아하는 방식이 설명에서 분위기로 옮겨간 자리에 이 세 단어가 있다.</p>
+
+    <p>
+      예전에 카페를 고를 때 기준은 커피였다면, 지금은 조명과 소리와 창가 자리까지 함께 봅니다. 그 변화를 압축한 말이
+      <b>분좋카(분위기 좋은 카페)</b>입니다. 사진을 찍었을 때 화면 전체가 어떻게 보이는지가 장소 선택의 기준이 되면서,
+      ‘맛있는 카페’보다 ‘분위기 좋은 카페’를 먼저 찾게 됐습니다.
+    </p>
+
+    <div class="sub-h">세 단어가 각각 맡은 자리</div>
+    <ul class="points">
+      <li><b>추구미</b> — 내가 닮고 싶은 이미지. 취향을 “나는 이런 사람”이라고 규정하는 말로, 좋아하는 이유를 설명하는 대신 자기 쪽에 붙입니다.</li>
+      <li><b>느좋</b> — 느낌 좋다. 무엇이 좋은지 말하지 않고도 통하는 감탄. 대상의 속성보다 화면의 인상이 남을 때 씁니다.</li>
+      <li><b>분좋카</b> — 분위기 좋은 카페. 장소를 고르는 기준이 상품에서 공간으로 옮겨간 것을 그대로 보여줍니다.</li>
+    </ul>
+
+    <p>
+      이렇게 말이 짧아진 데는 이유가 있습니다. 첫째, 사진과 영상으로 소비하는 시간이 길어지면서 대상보다 프레임이 기억에 남습니다.
+      둘째, 긴 문장을 쓰는 자리가 줄었습니다. “여기 조명이 좋고 음악이 좋아서 마음에 들어” 대신 “여기 느좋”이면 대화가 끝납니다.
+      셋째, 브랜드가 ‘분위기’를 파는 방식과 맞물립니다. 공간을 파는 광고가 늘면, 소비자도 공간을 평가하는 어휘를 갖게 됩니다.
+    </p>
+
+    <p>
+      대가는 분명합니다. 무드 어휘는 편리하지만 설명을 생략하게 만듭니다. “느좋”이라고만 하면 무엇이 좋은지 말하지 않은 셈이고,
+      취향이 비슷한 사람끼리만 통하는 말이 되면 대화의 범위도 좁아집니다. 그래서 해설집에서는 이 세 단어를 각각
+      “무엇을 가리키는 말인지” 문장으로 풀어 적었습니다. 두 글자 안에 든 판단을 다시 문장으로 늘리는 연습입니다.
+    </p>
+
+    <p>
+      이 어휘는 소비 현장으로도 옮겨갔습니다. 카페와 편집숍이 공간 소개에 ‘무드’를 붙이고,
+      브랜드가 계절 캠페인에서 분위기를 앞세웁니다. 소비자가 분위기 좋은 곳을 찾으니 파는 쪽도 분위기를 상품처럼 포장합니다.
+      언어가 먼저 바뀌고 시장이 따라온 셈입니다.
+    </p>
+
+    <p>
+      세대별 차이도 있습니다. 무드 어휘를 자연스럽게 쓰는 사람은 장소를 고를 때 화면을 먼저 상상하고,
+      “맛있다·좋다” 같은 단정형을 선호하는 사람에게 “느좋”은 어색하게 들립니다.
+      어느 쪽이 더 정확한 게 아니라, 무엇을 기준으로 판단하는지가 다를 뿐입니다.
+      그래서 같은 카페를 두고도 누군가는 “커피가 좋다”, 누군가는 “분위기가 좋다”고 말합니다.
+    </p>
+
+    <div class="cta">
+      <a class="main" href="index.html">1단계 기초 문제 풀기 →</a>
+      <a href="guide.html#lv1">해설집 LV.1 정답 보기</a>
+    </div>
+  </article>
+
+  <!-- ③ -->
+  <article class="col" id="c3">
+    <span class="col-label">세대 · 밈</span>
+    <h2 class="col-title">‘영포티’와 세대 밈의 변천사 — 밈이 세대를 가르는 기준이 된 이유</h2>
+    <p class="col-meta"><b>김찬희</b> · 2026.12.06 · 읽는 시간 4분</p>
+
+    <p class="lead">영포티는 원래 칭찬이었다. 젊게 사는 40대를 가리키던 말이, 지금은 나잇값을 못 한다고 꼬집는 말이 됐다. 이 이동이 세대 담론의 축을 보여준다.</p>
+
+    <p>
+      영포티(Young Forty)는 이름 그대로 ‘젊은 40대’입니다. 처음에는 나이에 비해 활동적이고 새로운 문화를 즐기는 40대를
+      중립적으로, 때로는 부러운 시선으로 부르는 말이었습니다. 전환점은 ‘나잇값’ 논쟁이었습니다.
+      젊은 층의 놀이와 말투를 따라 하는 40대를 두고 “저건 젊은 게 아니라 젊은 척”이라는 지적이 붙으면서,
+      같은 단어가 조롱 쪽으로 기울었습니다. 2026년에는 40대에 국한되지 않고, 유행을 따라가려 하지만 결이 다른 말투와 취향을
+      통칭하는 쪽으로 쓰임이 넓어졌습니다.
+    </p>
+
+    <div class="sub-h">나이 대신 말투가 세대 표지가 된 이유</div>
+    <p>
+      옷과 차와 직장처럼 세대를 구분하던 표지는 흐려졌습니다. 대신 <b>어떤 영상을 보고, 어떤 말을 아는지</b>가 표지가 됐습니다.
+      추천 피드가 사람마다 다른 언어를 공급하기 때문에, 같은 나이에도 서로 다른 어휘를 쓰는 일이 흔해졌습니다.
+      세대 차이가 경험의 차이에서 <b>피드의 차이</b>로 옮겨간 셈입니다.
+    </p>
+
+    <p>
+      이 흐름은 복고 유행으로도 나타납니다. 2026년에 “2016년 감성으로 돌아가자”는 밈이 돈 것은,
+      정교해진 AI 영상과 과하게 다듬어진 피드에 지친 사람들이 일부러 저화질과 필터를 다시 찾았기 때문입니다.
+      유행을 앞서가는 대신 한 세대 뒤로 물러나는 방식으로 자기 자리를 만드는 것입니다.
+    </p>
+
+    <p>
+      세대 이름은 계속 새로 만들어집니다. X세대, 86세대, MZ, 영포티, 그리고 ‘영포티 의심자’ 같은 파생어까지.
+      이름이 늘어나는 이유는 세대가 실제로 그만큼 갈라지기 때문이라기보다,
+      하나의 이름으로 설명할 수 있는 집단을 미디어가 계속 찾기 때문입니다.
+      이름이 붙으면 그 이름에 맞춰 행동하는 사람도 생깁니다. 유행을 따라가는 사람과 따라가지 않는 사람 사이에
+      ‘나는 어느 쪽인가’라는 질문이 생기고, 그 질문이 다시 밈의 재료가 됩니다.
+    </p>
+
+    <div class="quote">
+      능력고사의 단계 이름은 계급이 아니라 놀이입니다. 낮은 단계가 낮은 사람이라는 뜻이 아니라,
+      지금 어떤 피드를 보고 사는지가 다르다는 뜻입니다.
+    </div>
+
+    <p>
+      세대론은 편하지만 개인차를 뭉갭니다. 같은 40대에도 그런 말을 한 번도 쓴 적 없는 사람이 있고,
+      같은 20대에도 모르는 말투가 훨씬 많습니다. 그래서 이 사이트의 시험은 “당신은 몇 세대입니까”를 묻지 않고,
+      “이 말을 어디까지 알아듣습니까”를 묻습니다. 답이 낮게 나와도 실망할 일은 아니고, 높게 나와도 자랑할 일은 아닙니다.
+      다만 어디서 갈리는지는 알 수 있습니다.
+    </p>
+
+    <div class="cta">
+      <a class="main" href="index.html">3단계 도전해 보기 →</a>
+      <a href="guide.html#lv3">해설집 LV.3 정답 보기</a>
+    </div>
+  </article>
+
+  <!-- ④ -->
+  <article class="col" id="c4">
+    <span class="col-label">출제 후기</span>
+    <h2 class="col-title">밈 능력고사 출제 후기: 헷갈리기 쉬운 신조어 TOP 5와 유래</h2>
+    <p class="col-meta"><b>김찬희</b> · 2026.12.06 · 읽는 시간 5분</p>
+
+    <p class="lead">50문항을 만들면서 “이건 반드시 틀린다”고 의견이 모인 순서다. 응답 통계가 아니라 출제 검토에서 나온 판단이니, 가볍게 읽어 주세요.</p>
+
+    <p>
+      문제를 만들 때 가장 오래 고민한 것은 난이도가 아니라 <b>오답의 그럴듯함</b>이었습니다.
+      정답을 모르는 사람도 소거법으로 맞힐 수 있으면 시험이 아니고, 아는 사람도 헷갈리게 만들면 함정이 됩니다.
+      아래 다섯 개는 그 경계에서 계속 논쟁이 붙은 항목들입니다. 공통점이 하나 있습니다.
+      <b>유래를 모르면 문장 안에서 뜻을 추론할 수 없다</b>는 것. 그래서 해설집에는 유래를 함께 적었습니다.
+    </p>
+
+    <p>
+      50문항은 후보 120여 개에서 골랐습니다. 기준은 세 가지였습니다. 첫째, 2026년에 실제로 쓰이는 말일 것.
+      둘째, 한 문장으로 뜻을 설명할 수 있을 것. 셋째, 오답을 만들었을 때 “아, 그럴듯한데” 싶을 것.
+      세 가지를 다 만족하는 후보는 생각보다 많지 않았습니다.
+    </p>
+
+    <ol class="rank">
+      <li>
+        <b class="word">딜룰루 <em>Delulu</em></b>
+        망상적(delusional)을 줄인 영어권 밈입니다. 뜻은 ‘현실성 없는 망상’인데, 실제 쓰임은 훨씬 다정합니다.
+        “나 딜룰루야”는 자기를 비하하면서도 그 망상을 즐기겠다는 선언에 가깝습니다. 부정적인 단어로만 외우면 쓰임을 놓칩니다.
+      </li>
+      <li>
+        <b class="word">식스 세븐 <em>6 7</em></b>
+        뜻이 없는 숫자 밈입니다. 랩 가사에서 시작된 손동작과 함께 감탄사처럼 쓰이기 때문에, “무슨 뜻이냐”는 질문 자체가 성립하지 않습니다.
+        숫자를 뜻으로 바꾸려는 순간 헷갈리기 시작합니다.
+      </li>
+      <li>
+        <b class="word">프로 눈치캥 <em>캥거루족 파생</em></b>
+        부모 집에 얹혀사는 캥거루족에서 파생한 3단 변형입니다. 생활비를 내는 유료캥, 용돈을 받는 블루투스캥,
+        눈치만 보며 지내는 프로 눈치캥으로 갈립니다. 원형을 모르면 어느 단계인지 복원할 수 없습니다.
+      </li>
+      <li>
+        <b class="word">필코노미 <em>Feel + Economy</em></b>
+        감정과 경제를 합친 소비 트렌드 용어입니다. “가성비보다 내 기분이 중요하다”는 태도를 가리키죠.
+        비슷한 표현인 ‘기분파 소비’와 자주 헷갈리는데, 전자는 트렌드의 이름이고 후자는 개인의 소비 태도 설명입니다.
+      </li>
+      <li>
+        <b class="word">알잘딱깔센 <em>여섯 단어 축약</em></b>
+        “알아서 잘 딱 깔끔하고 센스있게”의 앞 글자만 딴 말입니다. 실제로는 띄어쓰기 없이 붙여 씁니다.
+        뜻을 대충 아는 사람도 원문을 복원하라고 하면 중간의 ‘딱’과 ‘깔끔하고’에서 무너집니다. 출제자들 사이에서도 가장 잔인한 문제로 꼽혔습니다.
+      </li>
+    </ol>
+
+    <p>
+      좋은 문제와 나쁜 문제를 가르는 기준도 이 과정에서 분명해졌습니다. 좋은 문제는 틀렸을 때 배울 것이 남습니다.
+      나쁜 문제는 맞혀도 왜 맞았는지 모릅니다. 그래서 마지막 단계의 어려운 문제일수록 정답보다 해설을 길게 쓰려고 했습니다.
+      점수는 한 번의 결과지만, 해설은 다음에 그 말을 만났을 때를 위한 것이니까요.
+    </p>
+
+    <p>
+      다섯 개를 관통하는 규칙이 하나 더 있습니다. <b>줄임말은 원문을 알아야 안전합니다.</b>
+      두 글자짜리 말은 문장 안에서 아무렇게나 쓰여도 티가 나지 않지만, 원문을 모르면 정확히 쓸 수는 없습니다.
+      시험에서 틀려도 괜찮은 이유도 여기 있습니다. 틀린 문제의 해설을 한 번 읽으면, 그 말이 나중에 실제 대화에서 나왔을 때
+      최소한 ‘아까 그거’라고 알아보게 되니까요.
+    </p>
+
+    <div class="cta">
+      <a class="main" href="index.html">50문항 전체 풀어보기 →</a>
+      <a href="guide.html">해설집에서 유래 확인</a>
+    </div>
+  </article>
+
+  <p class="backtop"><a href="#top">↑ 맨 위로</a></p>
+
+  <footer>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="about.html">소개</a>
+      <a href="articles.html">밈 트렌드 칼럼</a>
+      <a href="guide.html">밈 해설집</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    밈밈 연구소 · mimmimlab.com · 2026
+  </footer>
+</div>
+</body>
+</html>
