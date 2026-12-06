@@ -1078,6 +1078,7 @@
   var emptyMsg = document.getElementById('empty-msg');
   var resetBtn = document.getElementById('reset');
   var listEl = document.getElementById('list');
+  var tallyEl = document.querySelector('.tally');
   var toolbarEl = document.querySelector('.toolbar');
   var scrollRow = Array.prototype.slice.call(document.querySelectorAll('.chiprow'));
   var currentCat = 'all';
@@ -1165,7 +1166,8 @@
   }
   function keepListInView() {
     requestAnimationFrame(function () {
-      var top = listEl.getBoundingClientRect().top + window.scrollY - toolbarEl.offsetHeight - 10;
+      var anchor = tallyEl || listEl;
+      var top = anchor.getBoundingClientRect().top + window.scrollY - toolbarEl.offsetHeight - 8;
       if (window.scrollY > top + 4) {
         window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
       }
