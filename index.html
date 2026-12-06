@@ -612,6 +612,8 @@ let currentLevel = LEVELS[0];
 let idx = 0, score = 0, combo = 0, maxCombo = 0, correctCount = 0;
 let results = [];
 let timerId = null, timeLeft = TIME_LIMIT, locked = false;
+let nextBtnTimer = null;
+const NEXT_BTN_DELAY = 1500;
 
 const elStart = document.getElementById("screen-start");
 const elQuiz = document.getElementById("screen-quiz");
@@ -671,6 +673,7 @@ function getShareUrl() {
 
 function goHome() {
   clearInterval(timerId);
+  clearTimeout(nextBtnTimer);
   renderLevelList();
   elQuiz.classList.add("hidden");
   elResult.classList.add("hidden");
@@ -690,6 +693,7 @@ function startLevel(lvlId) {
 
 function renderQuestion() {
   locked = false;
+  clearTimeout(nextBtnTimer);
   const qs = currentLevel.questions;
   const item = qs[idx];
   document.getElementById("q-count").textContent = `${String(idx + 1).padStart(2, "0")} / ${qs.length}`;
@@ -810,7 +814,9 @@ function pickOption(choice) {
 
   const nextBtn = document.getElementById("btn-next");
   nextBtn.textContent = idx === qs.length - 1 ? "성적표 확인하기" : "다음 문제";
-  nextBtn.classList.remove("hidden");
+  nextBtn.classList.add("hidden");
+  clearTimeout(nextBtnTimer);
+  nextBtnTimer = setTimeout(() => nextBtn.classList.remove("hidden"), NEXT_BTN_DELAY);
 }
 
 function nextQuestion() {
