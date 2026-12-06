@@ -70,6 +70,7 @@
       --c-life-bg: rgba(88, 214, 155, 0.15);
       --c-comm: #f0b95e;
       --c-comm-bg: rgba(240, 185, 94, 0.15);
+      --fig-bg: #efe9da;
     }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -231,6 +232,14 @@
   .badge.cat.life { color: var(--c-life); background: var(--c-life-bg); }
   .badge.cat.comm { color: var(--c-comm); background: var(--c-comm-bg); }
   .badge.era { color: var(--muted); background: transparent; border: 1px solid var(--line); padding: 2px 6px; }
+  .meme-fig {
+    display: flex; align-items: center; justify-content: center;
+    height: 176px; margin: 0 0 12px; overflow: hidden;
+    background: var(--fig-bg, var(--bg)); border: 1.5px solid var(--line); border-radius: 12px;
+  }
+  .meme-fig img {
+    height: calc(100% - 10px); width: auto; max-width: 100%; display: block;
+  }
   .lab {
     display: inline-block; font-size: 10.5px; font-weight: 900; letter-spacing: 0.04em;
     color: var(--muted); margin-right: 6px; vertical-align: 1px;
@@ -311,6 +320,7 @@
     .ysum { font-size: 11px; }
     .meme { padding: 13px 14px 14px; }
     .meme-title { font-size: 17.5px; }
+    .meme-fig { height: 152px; margin-bottom: 11px; }
     .mean { font-size: 14px; }
     .eg, .org { font-size: 13px; }
   }
@@ -400,6 +410,9 @@
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/yunjeonga.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘윤정아 챌린지’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>“윤정아 윤정아 / 왜요 쌤 왜요 쌤”으로 주고받은 뒤 “○○하지 말랬지”를 붙이는 상황극 챌린지.</p>
         <p class="eg"><span class="lab">예문</span>“회의 중에 졸지 말랬지 / 죄송해요 쌤.”</p>
         <p class="org"><span class="lab">유래</span>2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다.</p>
@@ -413,6 +426,9 @@
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/namu.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘나무 챌린지’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>카더가든의 ‘나무’에 맞춰 나무처럼 서서 팔을 흔드는 춤. 정해진 안무가 없어 못 출수록 재미있다.</p>
         <p class="eg"><span class="lab">예문</span>“나무 챌린지 찍었는데 나무가 바람에 꺾인 것 같대.”</p>
@@ -428,6 +444,9 @@
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2023 · 2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/nyanyanyang.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘냐냐냥’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>정보를 반만 보여주고 “궁금하면 냐냐냥 입력하세요”로 댓글을 유도하는 참여형 밈.</p>
         <p class="eg"><span class="lab">예문</span>“이 카페 이름은… 궁금하면 냐냐냥 입력!”</p>
         <p class="org"><span class="lab">유래</span>2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다.</p>
@@ -441,6 +460,9 @@
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/sheikansyang.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘쉐이칸샹 (谁敢想)’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘누가 감히 상상했겠어’. 믿기지 않는 결과나 반전 앞에서 던지는 말.</p>
         <p class="eg"><span class="lab">예문</span>“3년 만에 그 팀이 우승? 쉐이칸샹.”</p>
@@ -456,6 +478,9 @@
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/sbti.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘SBTI’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>‘사망자’, ‘가난뱅이’처럼 웃픈 유형 이름으로 결과를 내는 성격 테스트.</p>
         <p class="eg"><span class="lab">예문</span>“내 결과가 ‘평생 야근형 사망자’래. 이거 맞는데?”</p>
         <p class="org"><span class="lab">유래</span>2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다.</p>
@@ -469,6 +494,9 @@
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/pokemon.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘내 운명의 포켓몬’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>생년월일의 오행을 계산해 닮은 포켓몬과 궁합을 뽑아주는 테스트.</p>
         <p class="eg"><span class="lab">예문</span>“내 운명의 포켓몬이 잠만보라는데, 인정한다.”</p>
@@ -484,6 +512,9 @@
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/birthdaymap.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘생일 귀인 지도’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>생일로 나와 잘 맞는 ‘귀인’을 찾아주는 테스트. 결과를 인스타 스토리에 올려 친구에게 궁합을 확인시킨다.</p>
         <p class="eg"><span class="lab">예문</span>“내 귀인이라길래 스토리에 올렸더니 바로 답장 왔어.”</p>
         <p class="org"><span class="lab">유래</span>2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다.</p>
@@ -497,6 +528,9 @@
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/janghangjun.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘장항준적 사고’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>남의 시선에 흔들리지 않고 내가 하고 싶은 대로 사는 태도.</p>
         <p class="eg"><span class="lab">예문</span>“다이어트는 내일부터. 이게 장항준적 사고지.”</p>
@@ -512,6 +546,9 @@
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/seatpick.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘비행기 옆자리 고르기’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>장시간 비행 좌석 배치도에 캐릭터를 앉혀 두고 “너라면 어디 앉음?”이라고 묻는 밸런스 게임.</p>
         <p class="eg"><span class="lab">예문</span>“옆자리가 최악 캐릭터인데 10시간… 너라면 어디 앉아?”</p>
         <p class="org"><span class="lab">유래</span>캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다.</p>
@@ -525,6 +562,9 @@
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025 · 2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/dujjonku.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘두쫀쿠’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키.</p>
         <p class="eg"><span class="lab">예문</span>“오픈런해서 겨우 두쫀쿠 샀어.”</p>
@@ -540,6 +580,9 @@
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/feeleconomy.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘필코노미’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>Feel과 Economy를 합친 말. 가성비보다 내 기분을 먼저 보는 소비 태도.</p>
         <p class="eg"><span class="lab">예문</span>“오늘은 기분이 우선. 필코노미 소비 중.”</p>
         <p class="org"><span class="lab">유래</span>2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다.</p>
@@ -553,6 +596,9 @@
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/shortsoc.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘숏셜링’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>다음 약속 없이 한 가지 경험만 같이 하고 가볍게 흩어지는 모임.</p>
         <p class="eg"><span class="lab">예문</span>“전시 보고 커피 한 잔. 오늘은 숏셜링으로 끝.”</p>
@@ -568,6 +614,9 @@
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/towercake.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘수건 케이크 (마오진젠)’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>수건처럼 둘둘 만 크림을 채운 디저트. 중국에서 건너와 숏폼 먹방을 채웠다.</p>
         <p class="eg"><span class="lab">예문</span>“수건 케이크 하나가 이렇게 무겁다니.”</p>
         <p class="org"><span class="lab">유래</span>중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다.</p>
@@ -581,6 +630,9 @@
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/hoepicnic.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘회크닉’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>회를 포장해 공원이나 강변에서 먹는 나들이.</p>
         <p class="eg"><span class="lab">예문</span>“주말에 회 포장해서 한강에서 회크닉 어때?”</p>
@@ -596,6 +648,9 @@
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/setlog.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘셋로그 3일팅’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅.</p>
         <p class="eg"><span class="lab">예문</span>“3일 동안 2초 영상만 봤는데 이미 다 아는 사이 같아.”</p>
         <p class="org"><span class="lab">유래</span>2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다.</p>
@@ -609,6 +664,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/illegaljob.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘내 직업 불법적으로 설명하기’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>멀쩡한 직업을 범죄 조직의 일처럼 수상하게 포장해 소개하는 밈.</p>
         <p class="eg"><span class="lab">예문</span>“밤마다 남의 서버에 몰래 코드를 심습니다. (개발자)”</p>
@@ -624,6 +682,9 @@
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/selfintro.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘나 ○○년생 ○○인데’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>출생연도와 직업을 먼저 밝힌 뒤 엉뚱한 반전 한 줄로 끝내는 자기소개 형식.</p>
         <p class="eg"><span class="lab">예문</span>“나 98년생 개발자인데, 오늘도 커피는 못 끊겠더라.”</p>
         <p class="org"><span class="lab">유래</span>짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다.</p>
@@ -637,6 +698,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/ppibappi.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘삐바삐’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다.</p>
         <p class="eg"><span class="lab">예문</span>“오늘 회식 끝! 대박삐 🎉”</p>
@@ -662,6 +726,9 @@
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/angtal.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘앙탈 챌린지’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지.</p>
         <p class="eg"><span class="lab">예문</span>“퇴근하고 앙탈 챌린지 세 번 찍었다.”</p>
         <p class="org"><span class="lab">유래</span>귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다.</p>
@@ -675,6 +742,9 @@
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/sixseven.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘6 7 (식스 세븐)’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다.</p>
         <p class="eg"><span class="lab">예문</span>“뭐가 그렇게 신나? 식스 세븐!”</p>
@@ -690,6 +760,9 @@
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/brainrot.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘이탈리안 브레인롯’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열.</p>
         <p class="eg"><span class="lab">예문</span>“조카가 트랄랄레로 트랄랄라만 하루 종일 불러.”</p>
         <p class="org"><span class="lab">유래</span>운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다.</p>
@@ -703,6 +776,9 @@
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/otsukare.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘오츠카레 섬머’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증.</p>
         <p class="eg"><span class="lab">예문</span>“8월 정산. 오츠카레 섬머 🌊”</p>
@@ -718,6 +794,9 @@
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/egenteto.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘에겐남 · 테토녀’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류.</p>
         <p class="eg"><span class="lab">예문</span>“나는 계획 세우는 테토녀, 쟤는 감성 에겐남.”</p>
         <p class="org"><span class="lab">유래</span>MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다.</p>
@@ -731,6 +810,9 @@
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/dopamine.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘도파민 쇼핑’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비.</p>
         <p class="eg"><span class="lab">예문</span>“스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어.”</p>
@@ -746,6 +828,9 @@
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/jeosongnohwa.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘저속노화’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드.</p>
         <p class="eg"><span class="lab">예문</span>“밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작.”</p>
         <p class="org"><span class="lab">유래</span>2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다.</p>
@@ -759,6 +844,9 @@
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/texthip.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘텍스트힙’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다.</p>
         <p class="eg"><span class="lab">예문</span>“요즘 가방에 항상 책. 텍스트힙이라 불러도 되나.”</p>
@@ -774,6 +862,9 @@
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/youngforty.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘영포티’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다.</p>
         <p class="eg"><span class="lab">예문</span>“그 모자에 그 후드티는 좀 영포티 같은데.”</p>
         <p class="org"><span class="lab">유래</span>2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다.</p>
@@ -787,6 +878,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/nunchikaeng.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘프로 눈치캥’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나.</p>
         <p class="eg"><span class="lab">예문</span>“월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥.”</p>
@@ -802,6 +896,9 @@
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/giveup.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘포기하겠습니다 → 역시 하겠습니다’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>고민 끝에 “포기하겠습니다”라고 보냈다가 1분 만에 “역시 하겠습니다”로 번복하는 밈.</p>
         <p class="eg"><span class="lab">예문</span>“면접 포기하겠습니다… 아니 역시 보겠습니다.”</p>
         <p class="org"><span class="lab">유래</span>취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다.</p>
@@ -815,6 +912,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/aislop.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘AI 슬롭’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>AI가 인터넷에 무분별하게 찍어낸 저품질 콘텐츠.</p>
         <p class="eg"><span class="lab">예문</span>“이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네.”</p>
@@ -840,6 +940,9 @@
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2024</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/luckyvicky.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘럭키비키 (원영적 사고)’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?”</p>
         <p class="eg"><span class="lab">예문</span>“버스 놓쳤는데 노을 봤어. 럭키비키.”</p>
         <p class="org"><span class="lab">유래</span>아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다.</p>
@@ -853,6 +956,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2024</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/chillguy.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘칠가이’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈.</p>
         <p class="eg"><span class="lab">예문</span>“마감이 내일인데 나는 칠가이 모드.”</p>
@@ -878,6 +984,9 @@
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2023~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/neujot.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘느좋’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다.</p>
         <p class="eg"><span class="lab">예문</span>“이 카페 조명이랑 음악 조합 완전 느좋이야.”</p>
         <p class="org"><span class="lab">유래</span>긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다.</p>
@@ -891,6 +1000,9 @@
         <div class="badges">
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/ounwan.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘오운완’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다.</p>
         <p class="eg"><span class="lab">예문</span>“새벽 러닝 5km 끝. 오운완 ✅”</p>
@@ -906,6 +1018,9 @@
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2019~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/jeommecu.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘점메추’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말.</p>
         <p class="eg"><span class="lab">예문</span>“12시인데 다들 점메추 좀.”</p>
         <p class="org"><span class="lab">유래</span>급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다.</p>
@@ -919,6 +1034,9 @@
         <div class="badges">
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/kaelbak.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘캘박’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻.</p>
         <p class="eg"><span class="lab">예문</span>“다음 주 토요일 2시, 방금 캘박했어.”</p>
@@ -934,6 +1052,9 @@
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/gatsaeng.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘갓생’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다.</p>
         <p class="eg"><span class="lab">예문</span>“6시 기상, 운동, 독서까지. 오늘도 갓생 살았다.”</p>
         <p class="org"><span class="lab">유래</span>자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다.</p>
@@ -947,6 +1068,9 @@
         <div class="badges">
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2022~</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/chugumi.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘추구미’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다.</p>
         <p class="eg"><span class="lab">예문</span>“깔끔한 셔츠에 슬랙스, 요즘 내 추구미야.”</p>
@@ -962,6 +1086,9 @@
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2022~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/bunjotka.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘분좋카’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳.</p>
         <p class="eg"><span class="lab">예문</span>“오늘은 조용한 분좋카에서 책 읽으려고.”</p>
         <p class="org"><span class="lab">유래</span>공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다.</p>
@@ -975,6 +1102,9 @@
         <div class="badges">
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2019~</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/wannaeseu.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘완내스’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다.</p>
         <p class="eg"><span class="lab">예문</span>“이 바지 핏 완내스인데?”</p>
@@ -990,6 +1120,9 @@
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2023~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/dillulu.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘딜룰루’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다.</p>
         <p class="eg"><span class="lab">예문</span>“그 사람이 나한테 인사했다? 딜룰루 가동한다.”</p>
         <p class="org"><span class="lab">유래</span>영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다.</p>
@@ -1004,6 +1137,9 @@
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2020~</span>
         </div>
+        <div class="meme-fig">
+          <img src="memes_img/seubuljae.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘스불재’을 패러디한 고양이 소장님 일러스트" />
+        </div>
         <p class="mean"><span class="lab">뜻</span>‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학.</p>
         <p class="eg"><span class="lab">예문</span>“새벽 3시까지 정리하다니. 이게 바로 스불재.”</p>
         <p class="org"><span class="lab">유래</span>게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다.</p>
@@ -1017,6 +1153,9 @@
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2023~</span>
+        </div>
+        <div class="meme-fig">
+          <img src="memes_img/maeknungwang.webp" width="400" height="400" loading="lazy" decoding="async" alt="‘맑눈광’을 패러디한 고양이 소장님 일러스트" />
         </div>
         <p class="mean"><span class="lab">뜻</span>‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람.</p>
         <p class="eg"><span class="lab">예문</span>“맑은 눈으로 12시간 코딩하네. 완전 맑눈광.”</p>
