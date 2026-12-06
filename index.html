@@ -157,6 +157,8 @@
     .lvl-desc { font-size: 12px; }
     .lvl-right { font-size: 11px; }
     .lvl-badge { font-size: 10.5px; padding: 2px 6px; }
+    /* 잠긴 단계는 아래 설명에 이미 안내가 있어 오른쪽 '7개 이상 필요'를 숨겨 별명 폭을 넓힘 */
+    .lvl-card.locked .lvl-right div { display: none; }
   }
   @media (max-width: 360px) {
     .lvl-card { padding: 10px 11px; gap: 6px; }
