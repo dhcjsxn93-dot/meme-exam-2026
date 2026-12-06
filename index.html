@@ -752,8 +752,8 @@ function pickOption(choice) {
   const buttons = document.querySelectorAll(".opt-btn");
   buttons.forEach((b, i) => {
     b.disabled = true;
-    if (i === item.ans) b.classList.add("correct");
-    else if (i === choice) b.classList.add("wrong");
+    if (isCorrect && i === item.ans) b.classList.add("correct");
+    else if (!isCorrect && i === choice) b.classList.add("wrong");
   });
 
   let gained = 0;
@@ -775,7 +775,7 @@ function pickOption(choice) {
   const fb = document.getElementById("feedback-box");
   fb.innerHTML = isCorrect
     ? `<strong>⭕ 정답! (+${gained}점)</strong>${item.exp}`
-    : `<strong>❌ ${choice === -1 ? "시간 초과!" : "아쉬워요!"} 정답: ${item.ans + 1}번</strong>${item.exp}`;
+    : `<strong>❌ ${choice === -1 ? "시간 초과!" : "아쉬워요!"}</strong>정답과 해설은 결과 화면의 '틀린 문제 다시 보기'에서 확인할 수 있어요.`;
   fb.classList.remove("hidden");
 
   const nextBtn = document.getElementById("btn-next");
