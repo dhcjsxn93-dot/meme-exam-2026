@@ -8,19 +8,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<title>최신 밈 도감 - 2025~2026 밈·신조어 아카이브 | 밈밈 연구소</title>
-<meta name="description" content="2025~2026년에 실제로 쓰인 밈과 신조어 43개를 뜻·예문·유래로 정리한 밈 도감. 느좋·두쫀쿠·윤정아 챌린지·SBTI·영포티까지 카테고리와 검색으로 바로 찾아보세요." />
+<title>최신 밈 도감 - 연도별 밈·신조어 43개 | 밈밈 연구소</title>
+<meta name="description" content="2019년부터 2026년까지 실제로 쓰인 밈과 신조어 43개를 연도별로 정리한 밈 도감. 느좋·두쫀쿠·윤정아 챌린지·SBTI·영포티까지 뜻·예문·유래와 연도 필터로 바로 찾아보세요." />
 <link rel="canonical" href="https://www.mimmimlab.com/memes.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="밈밈 연구소" />
 <meta property="og:locale" content="ko_KR" />
-<meta property="og:title" content="최신 밈 도감 - 2025~2026 밈·신조어 아카이브" />
-<meta property="og:description" content="뜻·예문·유래로 읽는 최신 밈 43개. 검색과 카테고리로 바로 찾는 밈 도감." />
+<meta property="og:title" content="최신 밈 도감 - 연도별 밈·신조어 아카이브" />
+<meta property="og:description" content="뜻·예문·유래로 읽는 최신 밈 43개. 2026·2025·2024·~2023 연도별 정리와 검색으로 바로 찾는 밈 도감." />
 <meta property="og:url" content="https://www.mimmimlab.com/memes.html" />
 <meta property="og:image" content="https://www.mimmimlab.com/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="최신 밈 도감 - 2025~2026 밈·신조어 아카이브, 밈밈 연구소" />
+<meta property="og:image:alt" content="최신 밈 도감 - 연도별 밈·신조어 아카이브, 밈밈 연구소" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://www.mimmimlab.com/og-image.png" />
 <style>
@@ -90,7 +90,10 @@
     border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
     padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
   }
-  .top .brand { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; }
+  .top .brand {
+    flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px;
+    text-decoration: none; color: inherit; cursor: pointer;
+  }
   .brand-ico { width: 28px; height: 28px; object-fit: contain; display: block; flex: none; }
   .top nav { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
   .top nav a { text-decoration: none; color: var(--muted); }
@@ -122,19 +125,19 @@
   .toolbar {
     position: sticky; top: 0; z-index: 20;
     background: var(--bg);
-    margin: 0 -18px 14px; padding: 10px 18px 9px;
+    margin: 0 -18px 11px; padding: 9px 18px 8px;
     border-bottom: 1px solid var(--line);
     box-shadow: 0 8px 12px -10px rgba(23, 23, 23, 0.45);
   }
   .search { position: relative; }
   .search svg {
-    position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
-    width: 17px; height: 17px; stroke: var(--muted); fill: none; stroke-width: 2; pointer-events: none;
+    position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+    width: 16px; height: 16px; stroke: var(--muted); fill: none; stroke-width: 2; pointer-events: none;
   }
   #q {
-    width: 100%; height: 44px; padding: 0 42px 0 37px;
-    font-family: inherit; font-size: 14px; color: var(--ink);
-    background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px;
+    width: 100%; height: 40px; padding: 0 38px 0 34px;
+    font-family: inherit; font-size: 13.5px; color: var(--ink);
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 11px;
     outline: none; -webkit-appearance: none;
   }
   #q::placeholder { color: var(--muted); }
@@ -142,35 +145,66 @@
   #q:focus { border-color: var(--ink); box-shadow: 0 0 0 3px var(--accent-soft); }
   #clear {
     position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
-    width: 30px; height: 30px; border: 0; border-radius: 50%;
-    background: var(--line); color: var(--ink); font-size: 14px; font-weight: 800;
+    width: 26px; height: 26px; border: 0; border-radius: 50%;
+    background: var(--line); color: var(--ink); font-size: 12px; font-weight: 800;
     line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center;
   }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+  .chiprow { position: relative; display: flex; align-items: center; gap: 7px; margin-top: 7px; }
+  .chiprow::after {
+    content: ""; position: absolute; right: -2px; top: -2px; bottom: -2px; width: 34px;
+    pointer-events: none; opacity: 0; transition: opacity 0.15s ease;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, var(--bg) 72%);
+  }
+  .chiprow.can-scroll::after { opacity: 1; }
+  .chiprow.at-end::after { opacity: 0; }
+  .rowlab {
+    flex: none; font-size: 9.5px; font-weight: 800; letter-spacing: 0.09em;
+    color: var(--muted); opacity: 0.8;
+  }
+  .chips {
+    display: flex; flex: 1 1 auto; min-width: 0; gap: 5px;
+    overflow-x: auto; overflow-y: hidden; padding: 1px 0;
+    scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
+  }
+  .chips::-webkit-scrollbar { display: none; }
   .chip {
-    font-family: inherit; font-size: 12.5px; font-weight: 700; line-height: 1;
+    font-family: inherit; font-size: 12px; font-weight: 700; line-height: 1;
     color: var(--muted); background: var(--paper);
     border: 1.5px solid var(--line); border-radius: 999px;
-    padding: 8px 11px 7px; cursor: pointer; white-space: nowrap;
-    display: inline-flex; align-items: center; gap: 5px;
+    padding: 7px 10px 6px; cursor: pointer; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 4px; flex: none;
     transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
   }
-  .chip .n { font-size: 10.5px; font-weight: 800; opacity: 0.55; }
+  .chip .n { font-size: 10px; font-weight: 800; opacity: 0.55; }
   .chip:hover { border-color: var(--muted); color: var(--ink); }
   .chip.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
   .chip.on .n { opacity: 0.7; }
+  .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   .tally {
     display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
-    font-size: 12px; color: var(--muted); margin: 0 2px 10px;
+    font-size: 12px; color: var(--muted); margin: 0 2px 2px;
   }
   .tally b { color: var(--ink); font-size: 13px; }
 
   .list { display: block; }
+  .ygroup { display: block; }
+  .yhead {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    margin: 18px 2px 10px; padding-bottom: 8px; border-bottom: 2px solid var(--ink);
+  }
+  .ygroup:first-of-type .yhead { margin-top: 6px; }
+  .ytitle {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    font-size: 25px; line-height: 1; margin: 0 0 6px; letter-spacing: -0.02em;
+  }
+  .ysum { font-size: 11.5px; line-height: 1.55; color: var(--muted); margin: 0; word-break: keep-all; }
+  .ycount { flex: none; font-size: 11px; font-weight: 800; color: var(--muted); padding-top: 4px; white-space: nowrap; }
+
   .meme {
     background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px;
     padding: 14px 16px 15px; box-shadow: var(--shadow); margin-bottom: 11px;
-    scroll-margin-top: 120px;
+    scroll-margin-top: 130px;
   }
   .meme-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
   .meme-title {
@@ -267,8 +301,14 @@
     .hero img { width: 78px; height: 78px; }
     h1 { font-size: 24px; }
     .hero p { font-size: 12px; }
-    .toolbar { margin: 0 -16px 13px; padding: 9px 16px 8px; }
-    .chip { font-size: 11.5px; padding: 7px 9px 6px; gap: 4px; }
+    .toolbar { margin: 0 -16px 10px; padding: 8px 16px 7px; }
+    #q { height: 38px; font-size: 13px; padding: 0 36px 0 32px; border-radius: 10px; }
+    .search svg { left: 10px; width: 15px; height: 15px; }
+    .chiprow { gap: 6px; margin-top: 6px; }
+    .chip { font-size: 11.5px; padding: 6px 9px 5px; gap: 4px; }
+    .chip .n { font-size: 9.5px; }
+    .ytitle { font-size: 22px; }
+    .ysum { font-size: 11px; }
     .meme { padding: 13px 14px 14px; }
     .meme-title { font-size: 17.5px; }
     .mean { font-size: 14px; }
@@ -279,7 +319,7 @@
 <body>
 <div class="wrap">
   <div class="top">
-    <span class="brand"><img class="brand-ico" src="mascot-head.png" width="28" height="28" alt="" />밈밈 연구소</span>
+    <a class="brand" href="index.html"><img class="brand-ico" src="mascot-head.png" width="28" height="28" alt="" />밈밈 연구소</a>
     <nav>
       <a href="index.html">홈</a>
       <a href="about.html">소개</a>
@@ -293,16 +333,16 @@
   <div class="hero">
     <img src="mascot.png" width="96" height="96" alt="돋보기를 든 밈밈 연구소 고양이 소장님" />
     <div>
-      <div class="kick">MEME DEX · 2025—2026</div>
+      <div class="kick">MEME DEX · 2019—2026</div>
       <h1>최신 밈 도감</h1>
-      <p>릴스·틱톡·스레드·커뮤니티에서 <b>지금 실제로 쓰이는 말</b>을 뜻·예문·유래로 정리했습니다. 모르는 말이 나오면 여기서 찾아보세요.</p>
+      <p>릴스·틱톡·스레드·커뮤니티에서 <b>지금 실제로 쓰이는 말</b>을 뜻·예문·유래로 정리했습니다. 연도별로 묶어 두었으니, 그때 그 말이 궁금하면 연도를 눌러 보세요.</p>
     </div>
   </div>
 
   <p class="intro">
     유행어는 사전에 오르기 전에 이미 쓰이고, 사전에 오를 때쯤이면 쓰임이 바뀌어 있습니다.
     그래서 이 도감은 단어의 정의 대신 <b>어떤 상황에서, 어떤 문장으로 쓰는지</b>를 먼저 적었습니다.
-    능력고사 50문항에 나온 말과, 일상·숏폼·커뮤니티에서 따로 자주 보이는 말을 함께 모았습니다.
+    능력고사 50문항에 나온 말과, 일상·숏폼·커뮤니티에서 따로 자주 보이는 말을 함께 모아 <b>유행한 해별로</b> 정리했습니다.
   </p>
   <div class="legend">
     <span><b>뜻</b>한 줄 정리</span>
@@ -316,163 +356,45 @@
       <input id="q" type="search" autocomplete="off" placeholder="밈 이름, 뜻, 예문으로 검색..." aria-label="밈 검색" />
       <button id="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
     </div>
-    <div class="chips" role="group" aria-label="카테고리 필터">
-      <button type="button" class="chip on" data-cat="all" aria-pressed="true">전체 <span class="n">43</span></button>
-      <button type="button" class="chip" data-cat="daily" aria-pressed="false">일상·줄임말 <span class="n">9</span></button>
-      <button type="button" class="chip" data-cat="short" aria-pressed="false">숏폼·챌린지 <span class="n">8</span></button>
-      <button type="button" class="chip" data-cat="test" aria-pressed="false">성향·테스트 <span class="n">7</span></button>
-      <button type="button" class="chip" data-cat="life" aria-pressed="false">소비·라이프 <span class="n">9</span></button>
-      <button type="button" class="chip" data-cat="comm" aria-pressed="false">커뮤니티·X <span class="n">10</span></button>
+    <div class="chiprow">
+      <span class="rowlab" aria-hidden="true">연도</span>
+      <div class="chips" role="group" aria-label="연도 필터">
+        <button type="button" class="chip ychip on" data-year="all" aria-pressed="true">전체 <span class="n">43</span></button>
+        <button type="button" class="chip ychip" data-year="2026" aria-pressed="false">2026 <span class="n">18</span></button>
+        <button type="button" class="chip ychip" data-year="2025" aria-pressed="false">2025 <span class="n">12</span></button>
+        <button type="button" class="chip ychip" data-year="2024" aria-pressed="false">2024 <span class="n">2</span></button>
+        <button type="button" class="chip ychip" data-year="old" aria-pressed="false">~2023 <span class="n">11</span></button>
+      </div>
+    </div>
+    <div class="chiprow">
+      <span class="rowlab" aria-hidden="true">분류</span>
+      <div class="chips" role="group" aria-label="카테고리 필터">
+        <button type="button" class="chip on" data-cat="all" data-label="전체" aria-pressed="true">전체 <span class="n">43</span></button>
+        <button type="button" class="chip" data-cat="daily" data-label="일상·줄임말" aria-pressed="false">일상·줄임말 <span class="n">9</span></button>
+        <button type="button" class="chip" data-cat="short" data-label="숏폼·챌린지" aria-pressed="false">숏폼·챌린지 <span class="n">8</span></button>
+        <button type="button" class="chip" data-cat="test" data-label="성향·테스트" aria-pressed="false">성향·테스트 <span class="n">7</span></button>
+        <button type="button" class="chip" data-cat="life" data-label="소비·라이프" aria-pressed="false">소비·라이프 <span class="n">9</span></button>
+        <button type="button" class="chip" data-cat="comm" data-label="커뮤니티·X" aria-pressed="false">커뮤니티·X <span class="n">10</span></button>
+      </div>
     </div>
   </div>
 
   <p class="tally" aria-live="polite"><span><b id="count">43</b>개 보이는 중</span><span>전체 43개 수록</span></p>
 
   <div class="list" id="list">
-      <article class="meme" data-cat="daily" data-text="느좋 NEU-JOT 2023~ ‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다. 이 카페 조명이랑 음악 조합 완전 느좋이야. 긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">느좋 <span class="rom">NEU-JOT</span></h3>
-          <span class="no">01</span>
+    <section class="ygroup" data-year="2026" aria-labelledby="y-2026">
+      <div class="yhead">
+        <div>
+          <h2 class="ytitle" id="y-2026">2026</h2>
+          <p class="ysum">숏폼 챌린지·성격 테스트·생활 신조어가 한꺼번에 터진, 지금 진행 중인 해</p>
         </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2023~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다.</p>
-        <p class="eg"><span class="lab">예문</span>“이 카페 조명이랑 음악 조합 완전 느좋이야.”</p>
-        <p class="org"><span class="lab">유래</span>긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다.</p>
-      </article>
+        <span class="ycount">18개</span>
+      </div>
 
-      <article class="meme" data-cat="daily" data-text="오운완 O-UN-WAN 2021~ ‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다. 새벽 러닝 5km 끝. 오운완 ✅ 운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">오운완 <span class="rom">O-UN-WAN</span></h3>
-          <span class="no">02</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2021~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다.</p>
-        <p class="eg"><span class="lab">예문</span>“새벽 러닝 5km 끝. 오운완 ✅”</p>
-        <p class="org"><span class="lab">유래</span>운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="점메추 JEOM-ME-CHU 2019~ ‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말. 12시인데 다들 점메추 좀. 급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">점메추 <span class="rom">JEOM-ME-CHU</span></h3>
-          <span class="no">03</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2019~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말.</p>
-        <p class="eg"><span class="lab">예문</span>“12시인데 다들 점메추 좀.”</p>
-        <p class="org"><span class="lab">유래</span>급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="캘박 KAEL-BAK 2021~ ‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻. 다음 주 토요일 2시, 방금 캘박했어. ‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">캘박 <span class="rom">KAEL-BAK</span></h3>
-          <span class="no">04</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2021~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻.</p>
-        <p class="eg"><span class="lab">예문</span>“다음 주 토요일 2시, 방금 캘박했어.”</p>
-        <p class="org"><span class="lab">유래</span>‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="갓생 GAT-SAENG 2021~ God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다. 6시 기상, 운동, 독서까지. 오늘도 갓생 살았다. 자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">갓생 <span class="rom">GAT-SAENG</span></h3>
-          <span class="no">05</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2021~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다.</p>
-        <p class="eg"><span class="lab">예문</span>“6시 기상, 운동, 독서까지. 오늘도 갓생 살았다.”</p>
-        <p class="org"><span class="lab">유래</span>자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="추구미 CHU-GU-MI 2022~ ‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다. 깔끔한 셔츠에 슬랙스, 요즘 내 추구미야. ‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">추구미 <span class="rom">CHU-GU-MI</span></h3>
-          <span class="no">06</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2022~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다.</p>
-        <p class="eg"><span class="lab">예문</span>“깔끔한 셔츠에 슬랙스, 요즘 내 추구미야.”</p>
-        <p class="org"><span class="lab">유래</span>‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="분좋카 BUN-JOT-KA 2022~ ‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳. 오늘은 조용한 분좋카에서 책 읽으려고. 공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">분좋카 <span class="rom">BUN-JOT-KA</span></h3>
-          <span class="no">07</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2022~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳.</p>
-        <p class="eg"><span class="lab">예문</span>“오늘은 조용한 분좋카에서 책 읽으려고.”</p>
-        <p class="org"><span class="lab">유래</span>공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="완내스 WAN-NAE-SE 2019~ ‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다. 이 바지 핏 완내스인데? ‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">완내스 <span class="rom">WAN-NAE-SE</span></h3>
-          <span class="no">08</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2019~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다.</p>
-        <p class="eg"><span class="lab">예문</span>“이 바지 핏 완내스인데?”</p>
-        <p class="org"><span class="lab">유래</span>‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다.</p>
-      </article>
-
-      <article class="meme" data-cat="daily" data-text="딜룰루 DIL-LUL-LU 2023~ 영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다. 그 사람이 나한테 인사했다? 딜룰루 가동한다. 영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다. 일상·줄임말">
-        <div class="meme-head">
-          <h3 class="meme-title">딜룰루 <span class="rom">DIL-LUL-LU</span></h3>
-          <span class="no">09</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat daily">일상·줄임말</span>
-          <span class="badge era">2023~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다.</p>
-        <p class="eg"><span class="lab">예문</span>“그 사람이 나한테 인사했다? 딜룰루 가동한다.”</p>
-        <p class="org"><span class="lab">유래</span>영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다.</p>
-      </article>
-
-      <article class="meme" data-cat="short" data-text="앙탈 챌린지 ANG-TAL 2025 노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지. 퇴근하고 앙탈 챌린지 세 번 찍었다. 귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다. 숏폼·챌린지">
-        <div class="meme-head">
-          <h3 class="meme-title">앙탈 챌린지 <span class="rom">ANG-TAL</span></h3>
-          <span class="no">10</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat short">숏폼·챌린지</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지.</p>
-        <p class="eg"><span class="lab">예문</span>“퇴근하고 앙탈 챌린지 세 번 찍었다.”</p>
-        <p class="org"><span class="lab">유래</span>귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다.</p>
-      </article>
-
-      <article class="meme" data-cat="short" data-text="윤정아 챌린지 YUN-JEONG-A 2026 “윤정아 윤정아 / 왜요 쌤 왜요 쌤”으로 주고받은 뒤 “○○하지 말랬지”를 붙이는 상황극 챌린지. 회의 중에 졸지 말랬지 / 죄송해요 쌤. 2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="윤정아 챌린지 YUN-JEONG-A “윤정아 윤정아 / 왜요 쌤 왜요 쌤”으로 주고받은 뒤 “○○하지 말랬지”를 붙이는 상황극 챌린지. 회의 중에 졸지 말랬지 / 죄송해요 쌤. 2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다. 숏폼·챌린지">
         <div class="meme-head">
           <h3 class="meme-title">윤정아 챌린지 <span class="rom">YUN-JEONG-A</span></h3>
-          <span class="no">11</span>
+          <span class="no">01</span>
         </div>
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
@@ -483,10 +405,10 @@
         <p class="org"><span class="lab">유래</span>2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-text="나무 챌린지 NA-MU 2026 카더가든의 ‘나무’에 맞춰 나무처럼 서서 팔을 흔드는 춤. 정해진 안무가 없어 못 출수록 재미있다. 나무 챌린지 찍었는데 나무가 바람에 꺾인 것 같대. 2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="나무 챌린지 NA-MU 카더가든의 ‘나무’에 맞춰 나무처럼 서서 팔을 흔드는 춤. 정해진 안무가 없어 못 출수록 재미있다. 나무 챌린지 찍었는데 나무가 바람에 꺾인 것 같대. 2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다. 숏폼·챌린지">
         <div class="meme-head">
           <h3 class="meme-title">나무 챌린지 <span class="rom">NA-MU</span></h3>
-          <span class="no">12</span>
+          <span class="no">02</span>
         </div>
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
@@ -497,52 +419,10 @@
         <p class="org"><span class="lab">유래</span>2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-text="6 7 (식스 세븐) SIX SEVEN 2025 뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다. 뭐가 그렇게 신나? 식스 세븐! 래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다. 숏폼·챌린지">
-        <div class="meme-head">
-          <h3 class="meme-title">6 7 (식스 세븐) <span class="rom">SIX SEVEN</span></h3>
-          <span class="no">13</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat short">숏폼·챌린지</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다.</p>
-        <p class="eg"><span class="lab">예문</span>“뭐가 그렇게 신나? 식스 세븐!”</p>
-        <p class="org"><span class="lab">유래</span>래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다.</p>
-      </article>
-
-      <article class="meme" data-cat="short" data-text="이탈리안 브레인롯 ITALIAN BRAINROT 2025 AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열. 조카가 트랄랄레로 트랄랄라만 하루 종일 불러. 운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다. 숏폼·챌린지">
-        <div class="meme-head">
-          <h3 class="meme-title">이탈리안 브레인롯 <span class="rom">ITALIAN BRAINROT</span></h3>
-          <span class="no">14</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat short">숏폼·챌린지</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열.</p>
-        <p class="eg"><span class="lab">예문</span>“조카가 트랄랄레로 트랄랄라만 하루 종일 불러.”</p>
-        <p class="org"><span class="lab">유래</span>운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다.</p>
-      </article>
-
-      <article class="meme" data-cat="short" data-text="오츠카레 섬머 OTSUKARE SUMMER 2025 여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증. 8월 정산. 오츠카레 섬머 🌊 일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다. 숏폼·챌린지">
-        <div class="meme-head">
-          <h3 class="meme-title">오츠카레 섬머 <span class="rom">OTSUKARE SUMMER</span></h3>
-          <span class="no">15</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat short">숏폼·챌린지</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증.</p>
-        <p class="eg"><span class="lab">예문</span>“8월 정산. 오츠카레 섬머 🌊”</p>
-        <p class="org"><span class="lab">유래</span>일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다.</p>
-      </article>
-
-      <article class="meme" data-cat="short" data-text="냐냐냥 NYA-NYA-NYANG 2023 · 2026 정보를 반만 보여주고 “궁금하면 냐냐냥 입력하세요”로 댓글을 유도하는 참여형 밈. 이 카페 이름은… 궁금하면 냐냐냥 입력! 2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="냐냐냥 NYA-NYA-NYANG 정보를 반만 보여주고 “궁금하면 냐냐냥 입력하세요”로 댓글을 유도하는 참여형 밈. 이 카페 이름은… 궁금하면 냐냐냥 입력! 2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다. 숏폼·챌린지">
         <div class="meme-head">
           <h3 class="meme-title">냐냐냥 <span class="rom">NYA-NYA-NYANG</span></h3>
-          <span class="no">16</span>
+          <span class="no">03</span>
         </div>
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
@@ -553,10 +433,10 @@
         <p class="org"><span class="lab">유래</span>2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-text="쉐이칸샹 (谁敢想) SHEI-KAN-XIANG 2026 ‘누가 감히 상상했겠어’. 믿기지 않는 결과나 반전 앞에서 던지는 말. 3년 만에 그 팀이 우승? 쉐이칸샹. 중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="쉐이칸샹 (谁敢想) SHEI-KAN-XIANG ‘누가 감히 상상했겠어’. 믿기지 않는 결과나 반전 앞에서 던지는 말. 3년 만에 그 팀이 우승? 쉐이칸샹. 중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다. 숏폼·챌린지">
         <div class="meme-head">
           <h3 class="meme-title">쉐이칸샹 (谁敢想) <span class="rom">SHEI-KAN-XIANG</span></h3>
-          <span class="no">17</span>
+          <span class="no">04</span>
         </div>
         <div class="badges">
           <span class="badge cat short">숏폼·챌린지</span>
@@ -567,24 +447,10 @@
         <p class="org"><span class="lab">유래</span>중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-text="에겐남 · 테토녀 EGEN · TETO 2025 에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류. 나는 계획 세우는 테토녀, 쟤는 감성 에겐남. MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다. 성향·테스트">
-        <div class="meme-head">
-          <h3 class="meme-title">에겐남 · 테토녀 <span class="rom">EGEN · TETO</span></h3>
-          <span class="no">18</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat test">성향·테스트</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류.</p>
-        <p class="eg"><span class="lab">예문</span>“나는 계획 세우는 테토녀, 쟤는 감성 에겐남.”</p>
-        <p class="org"><span class="lab">유래</span>MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다.</p>
-      </article>
-
-      <article class="meme" data-cat="test" data-text="SBTI SILLY BIG PERSONALITY TEST 2026 ‘사망자’, ‘가난뱅이’처럼 웃픈 유형 이름으로 결과를 내는 성격 테스트. 내 결과가 ‘평생 야근형 사망자’래. 이거 맞는데? 2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="SBTI SILLY BIG PERSONALITY TEST ‘사망자’, ‘가난뱅이’처럼 웃픈 유형 이름으로 결과를 내는 성격 테스트. 내 결과가 ‘평생 야근형 사망자’래. 이거 맞는데? 2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다. 성향·테스트">
         <div class="meme-head">
           <h3 class="meme-title">SBTI <span class="rom">SILLY BIG PERSONALITY TEST</span></h3>
-          <span class="no">19</span>
+          <span class="no">05</span>
         </div>
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
@@ -595,10 +461,10 @@
         <p class="org"><span class="lab">유래</span>2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-text="내 운명의 포켓몬 POKEMON TEST 2026 생년월일의 오행을 계산해 닮은 포켓몬과 궁합을 뽑아주는 테스트. 내 운명의 포켓몬이 잠만보라는데, 인정한다. 2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="내 운명의 포켓몬 POKEMON TEST 생년월일의 오행을 계산해 닮은 포켓몬과 궁합을 뽑아주는 테스트. 내 운명의 포켓몬이 잠만보라는데, 인정한다. 2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다. 성향·테스트">
         <div class="meme-head">
           <h3 class="meme-title">내 운명의 포켓몬 <span class="rom">POKEMON TEST</span></h3>
-          <span class="no">20</span>
+          <span class="no">06</span>
         </div>
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
@@ -609,10 +475,10 @@
         <p class="org"><span class="lab">유래</span>2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-text="생일 귀인 지도 BIRTHDAY MAP 2026 생일로 나와 잘 맞는 ‘귀인’을 찾아주는 테스트. 결과를 인스타 스토리에 올려 친구에게 궁합을 확인시킨다. 내 귀인이라길래 스토리에 올렸더니 바로 답장 왔어. 2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="생일 귀인 지도 BIRTHDAY MAP 생일로 나와 잘 맞는 ‘귀인’을 찾아주는 테스트. 결과를 인스타 스토리에 올려 친구에게 궁합을 확인시킨다. 내 귀인이라길래 스토리에 올렸더니 바로 답장 왔어. 2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다. 성향·테스트">
         <div class="meme-head">
           <h3 class="meme-title">생일 귀인 지도 <span class="rom">BIRTHDAY MAP</span></h3>
-          <span class="no">21</span>
+          <span class="no">07</span>
         </div>
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
@@ -623,24 +489,10 @@
         <p class="org"><span class="lab">유래</span>2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-text="럭키비키 (원영적 사고) LUCKY VICKY 2024 어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?” 버스 놓쳤는데 노을 봤어. 럭키비키. 아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다. 성향·테스트">
-        <div class="meme-head">
-          <h3 class="meme-title">럭키비키 (원영적 사고) <span class="rom">LUCKY VICKY</span></h3>
-          <span class="no">22</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat test">성향·테스트</span>
-          <span class="badge era">2024</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?”</p>
-        <p class="eg"><span class="lab">예문</span>“버스 놓쳤는데 노을 봤어. 럭키비키.”</p>
-        <p class="org"><span class="lab">유래</span>아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다.</p>
-      </article>
-
-      <article class="meme" data-cat="test" data-text="장항준적 사고 JANG HANG-JUN 2026 남의 시선에 흔들리지 않고 내가 하고 싶은 대로 사는 태도. 다이어트는 내일부터. 이게 장항준적 사고지. 영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="장항준적 사고 JANG HANG-JUN 남의 시선에 흔들리지 않고 내가 하고 싶은 대로 사는 태도. 다이어트는 내일부터. 이게 장항준적 사고지. 영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다. 성향·테스트">
         <div class="meme-head">
           <h3 class="meme-title">장항준적 사고 <span class="rom">JANG HANG-JUN</span></h3>
-          <span class="no">23</span>
+          <span class="no">08</span>
         </div>
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
@@ -651,10 +503,10 @@
         <p class="org"><span class="lab">유래</span>영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-text="비행기 옆자리 고르기 SEAT PICK 2026 장시간 비행 좌석 배치도에 캐릭터를 앉혀 두고 “너라면 어디 앉음?”이라고 묻는 밸런스 게임. 옆자리가 최악 캐릭터인데 10시간… 너라면 어디 앉아? 캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="비행기 옆자리 고르기 SEAT PICK 장시간 비행 좌석 배치도에 캐릭터를 앉혀 두고 “너라면 어디 앉음?”이라고 묻는 밸런스 게임. 옆자리가 최악 캐릭터인데 10시간… 너라면 어디 앉아? 캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다. 성향·테스트">
         <div class="meme-head">
           <h3 class="meme-title">비행기 옆자리 고르기 <span class="rom">SEAT PICK</span></h3>
-          <span class="no">24</span>
+          <span class="no">09</span>
         </div>
         <div class="badges">
           <span class="badge cat test">성향·테스트</span>
@@ -665,24 +517,24 @@
         <p class="org"><span class="lab">유래</span>캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="두쫀쿠 DU-JJON-KU 2025 ‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키. 오픈런해서 겨우 두쫀쿠 샀어. 2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="두쫀쿠 DU-JJON-KU ‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키. 오픈런해서 겨우 두쫀쿠 샀어. 2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">두쫀쿠 <span class="rom">DU-JJON-KU</span></h3>
-          <span class="no">25</span>
+          <span class="no">10</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
-          <span class="badge era">2025</span>
+          <span class="badge era">2025 · 2026</span>
         </div>
         <p class="mean"><span class="lab">뜻</span>‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키.</p>
         <p class="eg"><span class="lab">예문</span>“오픈런해서 겨우 두쫀쿠 샀어.”</p>
         <p class="org"><span class="lab">유래</span>2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="필코노미 FEEL-ECONOMY 2026 Feel과 Economy를 합친 말. 가성비보다 내 기분을 먼저 보는 소비 태도. 오늘은 기분이 우선. 필코노미 소비 중. 2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="필코노미 FEEL-ECONOMY Feel과 Economy를 합친 말. 가성비보다 내 기분을 먼저 보는 소비 태도. 오늘은 기분이 우선. 필코노미 소비 중. 2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">필코노미 <span class="rom">FEEL-ECONOMY</span></h3>
-          <span class="no">26</span>
+          <span class="no">11</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
@@ -693,38 +545,10 @@
         <p class="org"><span class="lab">유래</span>2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="도파민 쇼핑 DOPAMINE SHOPPING 2025 필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비. 스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어. 숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다. 소비·라이프">
-        <div class="meme-head">
-          <h3 class="meme-title">도파민 쇼핑 <span class="rom">DOPAMINE SHOPPING</span></h3>
-          <span class="no">27</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat life">소비·라이프</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비.</p>
-        <p class="eg"><span class="lab">예문</span>“스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어.”</p>
-        <p class="org"><span class="lab">유래</span>숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다.</p>
-      </article>
-
-      <article class="meme" data-cat="life" data-text="저속노화 SLOW AGING 2025 혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드. 밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작. 2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다. 소비·라이프">
-        <div class="meme-head">
-          <h3 class="meme-title">저속노화 <span class="rom">SLOW AGING</span></h3>
-          <span class="no">28</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat life">소비·라이프</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드.</p>
-        <p class="eg"><span class="lab">예문</span>“밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작.”</p>
-        <p class="org"><span class="lab">유래</span>2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다.</p>
-      </article>
-
-      <article class="meme" data-cat="life" data-text="숏셜링 SHORT-SOCIALING 2026 다음 약속 없이 한 가지 경험만 같이 하고 가볍게 흩어지는 모임. 전시 보고 커피 한 잔. 오늘은 숏셜링으로 끝. 모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="숏셜링 SHORT-SOCIALING 다음 약속 없이 한 가지 경험만 같이 하고 가볍게 흩어지는 모임. 전시 보고 커피 한 잔. 오늘은 숏셜링으로 끝. 모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">숏셜링 <span class="rom">SHORT-SOCIALING</span></h3>
-          <span class="no">29</span>
+          <span class="no">12</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
@@ -735,10 +559,10 @@
         <p class="org"><span class="lab">유래</span>모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="수건 케이크 (마오진젠) TOWEL CAKE 2026 수건처럼 둘둘 만 크림을 채운 디저트. 중국에서 건너와 숏폼 먹방을 채웠다. 수건 케이크 하나가 이렇게 무겁다니. 중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="수건 케이크 (마오진젠) TOWEL CAKE 수건처럼 둘둘 만 크림을 채운 디저트. 중국에서 건너와 숏폼 먹방을 채웠다. 수건 케이크 하나가 이렇게 무겁다니. 중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">수건 케이크 (마오진젠) <span class="rom">TOWEL CAKE</span></h3>
-          <span class="no">30</span>
+          <span class="no">13</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
@@ -749,10 +573,10 @@
         <p class="org"><span class="lab">유래</span>중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="회크닉 HOE-PICNIC 2026 회를 포장해 공원이나 강변에서 먹는 나들이. 주말에 회 포장해서 한강에서 회크닉 어때? 2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="회크닉 HOE-PICNIC 회를 포장해 공원이나 강변에서 먹는 나들이. 주말에 회 포장해서 한강에서 회크닉 어때? 2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">회크닉 <span class="rom">HOE-PICNIC</span></h3>
-          <span class="no">31</span>
+          <span class="no">14</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
@@ -763,24 +587,10 @@
         <p class="org"><span class="lab">유래</span>2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-text="텍스트힙 TEXT HIP 2025 책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다. 요즘 가방에 항상 책. 텍스트힙이라 불러도 되나. 독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다. 소비·라이프">
-        <div class="meme-head">
-          <h3 class="meme-title">텍스트힙 <span class="rom">TEXT HIP</span></h3>
-          <span class="no">32</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat life">소비·라이프</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다.</p>
-        <p class="eg"><span class="lab">예문</span>“요즘 가방에 항상 책. 텍스트힙이라 불러도 되나.”</p>
-        <p class="org"><span class="lab">유래</span>독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다.</p>
-      </article>
-
-      <article class="meme" data-cat="life" data-text="셋로그 3일팅 SETLOG 3-DAY 2026 프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅. 3일 동안 2초 영상만 봤는데 이미 다 아는 사이 같아. 2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="셋로그 3일팅 SETLOG 3-DAY 프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅. 3일 동안 2초 영상만 봤는데 이미 다 아는 사이 같아. 2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다. 소비·라이프">
         <div class="meme-head">
           <h3 class="meme-title">셋로그 3일팅 <span class="rom">SETLOG 3-DAY</span></h3>
-          <span class="no">33</span>
+          <span class="no">15</span>
         </div>
         <div class="badges">
           <span class="badge cat life">소비·라이프</span>
@@ -791,80 +601,10 @@
         <p class="org"><span class="lab">유래</span>2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-text="스불재 SEU-BUL-JAE 2020~ ‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학. 새벽 3시까지 정리하다니. 이게 바로 스불재. 게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">스불재 <span class="rom">SEU-BUL-JAE</span></h3>
-          <span class="no">34</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2020~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학.</p>
-        <p class="eg"><span class="lab">예문</span>“새벽 3시까지 정리하다니. 이게 바로 스불재.”</p>
-        <p class="org"><span class="lab">유래</span>게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="맑눈광 MAEK-NUN-GWANG 2023~ ‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람. 맑은 눈으로 12시간 코딩하네. 완전 맑눈광. 커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">맑눈광 <span class="rom">MAEK-NUN-GWANG</span></h3>
-          <span class="no">35</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2023~</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람.</p>
-        <p class="eg"><span class="lab">예문</span>“맑은 눈으로 12시간 코딩하네. 완전 맑눈광.”</p>
-        <p class="org"><span class="lab">유래</span>커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="영포티 YOUNG FORTY 2025 원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다. 그 모자에 그 후드티는 좀 영포티 같은데. 2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">영포티 <span class="rom">YOUNG FORTY</span></h3>
-          <span class="no">36</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다.</p>
-        <p class="eg"><span class="lab">예문</span>“그 모자에 그 후드티는 좀 영포티 같은데.”</p>
-        <p class="org"><span class="lab">유래</span>2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="프로 눈치캥 PRO-NUNCHI-KAENG 2025 부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나. 월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥. 생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">프로 눈치캥 <span class="rom">PRO-NUNCHI-KAENG</span></h3>
-          <span class="no">37</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2025</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나.</p>
-        <p class="eg"><span class="lab">예문</span>“월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥.”</p>
-        <p class="org"><span class="lab">유래</span>생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="칠가이 CHILL GUY 2024 선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈. 마감이 내일인데 나는 칠가이 모드. 미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">칠가이 <span class="rom">CHILL GUY</span></h3>
-          <span class="no">38</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2024</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈.</p>
-        <p class="eg"><span class="lab">예문</span>“마감이 내일인데 나는 칠가이 모드.”</p>
-        <p class="org"><span class="lab">유래</span>미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="내 직업 불법적으로 설명하기 ILLEGAL JOB 2026 멀쩡한 직업을 범죄 조직의 일처럼 수상하게 포장해 소개하는 밈. 밤마다 남의 서버에 몰래 코드를 심습니다. (개발자) 직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="내 직업 불법적으로 설명하기 ILLEGAL JOB 멀쩡한 직업을 범죄 조직의 일처럼 수상하게 포장해 소개하는 밈. 밤마다 남의 서버에 몰래 코드를 심습니다. (개발자) 직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다. 커뮤니티·X">
         <div class="meme-head">
           <h3 class="meme-title">내 직업 불법적으로 설명하기 <span class="rom">ILLEGAL JOB</span></h3>
-          <span class="no">39</span>
+          <span class="no">16</span>
         </div>
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
@@ -875,10 +615,10 @@
         <p class="org"><span class="lab">유래</span>직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-text="나 ○○년생 ○○인데 SELF-INTRO 2026 출생연도와 직업을 먼저 밝힌 뒤 엉뚱한 반전 한 줄로 끝내는 자기소개 형식. 나 98년생 개발자인데, 오늘도 커피는 못 끊겠더라. 짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="나 ○○년생 ○○인데 SELF-INTRO 출생연도와 직업을 먼저 밝힌 뒤 엉뚱한 반전 한 줄로 끝내는 자기소개 형식. 나 98년생 개발자인데, 오늘도 커피는 못 끊겠더라. 짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다. 커뮤니티·X">
         <div class="meme-head">
           <h3 class="meme-title">나 ○○년생 ○○인데 <span class="rom">SELF-INTRO</span></h3>
-          <span class="no">40</span>
+          <span class="no">17</span>
         </div>
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
@@ -889,10 +629,174 @@
         <p class="org"><span class="lab">유래</span>짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-text="포기하겠습니다 → 역시 하겠습니다 GIVE UP 2025 고민 끝에 “포기하겠습니다”라고 보냈다가 1분 만에 “역시 하겠습니다”로 번복하는 밈. 면접 포기하겠습니다… 아니 역시 보겠습니다. 취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="삐바삐 PPI-BA-PPI 말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다. 오늘 회식 끝! 대박삐 🎉 2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">삐바삐 <span class="rom">PPI-BA-PPI</span></h3>
+          <span class="no">18</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2026</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다.</p>
+        <p class="eg"><span class="lab">예문</span>“오늘 회식 끝! 대박삐 🎉”</p>
+        <p class="org"><span class="lab">유래</span>2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다.</p>
+      </article>
+    </section>
+
+    <section class="ygroup" data-year="2025" aria-labelledby="y-2025">
+      <div class="yhead">
+        <div>
+          <h2 class="ytitle" id="y-2025">2025</h2>
+          <p class="ysum">숏폼 챌린지와 소비·라이프 키워드가 자리를 잡고 사전에도 오른 해</p>
+        </div>
+        <span class="ycount">12개</span>
+      </div>
+
+      <article class="meme" data-cat="short" data-year="2025" data-text="앙탈 챌린지 ANG-TAL 노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지. 퇴근하고 앙탈 챌린지 세 번 찍었다. 귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다. 숏폼·챌린지">
+        <div class="meme-head">
+          <h3 class="meme-title">앙탈 챌린지 <span class="rom">ANG-TAL</span></h3>
+          <span class="no">19</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat short">숏폼·챌린지</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지.</p>
+        <p class="eg"><span class="lab">예문</span>“퇴근하고 앙탈 챌린지 세 번 찍었다.”</p>
+        <p class="org"><span class="lab">유래</span>귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다.</p>
+      </article>
+
+      <article class="meme" data-cat="short" data-year="2025" data-text="6 7 (식스 세븐) SIX SEVEN 뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다. 뭐가 그렇게 신나? 식스 세븐! 래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다. 숏폼·챌린지">
+        <div class="meme-head">
+          <h3 class="meme-title">6 7 (식스 세븐) <span class="rom">SIX SEVEN</span></h3>
+          <span class="no">20</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat short">숏폼·챌린지</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다.</p>
+        <p class="eg"><span class="lab">예문</span>“뭐가 그렇게 신나? 식스 세븐!”</p>
+        <p class="org"><span class="lab">유래</span>래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다.</p>
+      </article>
+
+      <article class="meme" data-cat="short" data-year="2025" data-text="이탈리안 브레인롯 ITALIAN BRAINROT AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열. 조카가 트랄랄레로 트랄랄라만 하루 종일 불러. 운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다. 숏폼·챌린지">
+        <div class="meme-head">
+          <h3 class="meme-title">이탈리안 브레인롯 <span class="rom">ITALIAN BRAINROT</span></h3>
+          <span class="no">21</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat short">숏폼·챌린지</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열.</p>
+        <p class="eg"><span class="lab">예문</span>“조카가 트랄랄레로 트랄랄라만 하루 종일 불러.”</p>
+        <p class="org"><span class="lab">유래</span>운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다.</p>
+      </article>
+
+      <article class="meme" data-cat="short" data-year="2025" data-text="오츠카레 섬머 OTSUKARE SUMMER 여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증. 8월 정산. 오츠카레 섬머 🌊 일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다. 숏폼·챌린지">
+        <div class="meme-head">
+          <h3 class="meme-title">오츠카레 섬머 <span class="rom">OTSUKARE SUMMER</span></h3>
+          <span class="no">22</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat short">숏폼·챌린지</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증.</p>
+        <p class="eg"><span class="lab">예문</span>“8월 정산. 오츠카레 섬머 🌊”</p>
+        <p class="org"><span class="lab">유래</span>일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다.</p>
+      </article>
+
+      <article class="meme" data-cat="test" data-year="2025" data-text="에겐남 · 테토녀 EGEN · TETO 에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류. 나는 계획 세우는 테토녀, 쟤는 감성 에겐남. MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다. 성향·테스트">
+        <div class="meme-head">
+          <h3 class="meme-title">에겐남 · 테토녀 <span class="rom">EGEN · TETO</span></h3>
+          <span class="no">23</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat test">성향·테스트</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류.</p>
+        <p class="eg"><span class="lab">예문</span>“나는 계획 세우는 테토녀, 쟤는 감성 에겐남.”</p>
+        <p class="org"><span class="lab">유래</span>MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다.</p>
+      </article>
+
+      <article class="meme" data-cat="life" data-year="2025" data-text="도파민 쇼핑 DOPAMINE SHOPPING 필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비. 스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어. 숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다. 소비·라이프">
+        <div class="meme-head">
+          <h3 class="meme-title">도파민 쇼핑 <span class="rom">DOPAMINE SHOPPING</span></h3>
+          <span class="no">24</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat life">소비·라이프</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비.</p>
+        <p class="eg"><span class="lab">예문</span>“스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어.”</p>
+        <p class="org"><span class="lab">유래</span>숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다.</p>
+      </article>
+
+      <article class="meme" data-cat="life" data-year="2025" data-text="저속노화 SLOW AGING 혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드. 밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작. 2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다. 소비·라이프">
+        <div class="meme-head">
+          <h3 class="meme-title">저속노화 <span class="rom">SLOW AGING</span></h3>
+          <span class="no">25</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat life">소비·라이프</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드.</p>
+        <p class="eg"><span class="lab">예문</span>“밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작.”</p>
+        <p class="org"><span class="lab">유래</span>2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다.</p>
+      </article>
+
+      <article class="meme" data-cat="life" data-year="2025" data-text="텍스트힙 TEXT HIP 책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다. 요즘 가방에 항상 책. 텍스트힙이라 불러도 되나. 독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다. 소비·라이프">
+        <div class="meme-head">
+          <h3 class="meme-title">텍스트힙 <span class="rom">TEXT HIP</span></h3>
+          <span class="no">26</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat life">소비·라이프</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다.</p>
+        <p class="eg"><span class="lab">예문</span>“요즘 가방에 항상 책. 텍스트힙이라 불러도 되나.”</p>
+        <p class="org"><span class="lab">유래</span>독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="2025" data-text="영포티 YOUNG FORTY 원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다. 그 모자에 그 후드티는 좀 영포티 같은데. 2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">영포티 <span class="rom">YOUNG FORTY</span></h3>
+          <span class="no">27</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다.</p>
+        <p class="eg"><span class="lab">예문</span>“그 모자에 그 후드티는 좀 영포티 같은데.”</p>
+        <p class="org"><span class="lab">유래</span>2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="2025" data-text="프로 눈치캥 PRO-NUNCHI-KAENG 부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나. 월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥. 생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">프로 눈치캥 <span class="rom">PRO-NUNCHI-KAENG</span></h3>
+          <span class="no">28</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2025</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나.</p>
+        <p class="eg"><span class="lab">예문</span>“월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥.”</p>
+        <p class="org"><span class="lab">유래</span>생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="2025" data-text="포기하겠습니다 → 역시 하겠습니다 GIVE UP 고민 끝에 “포기하겠습니다”라고 보냈다가 1분 만에 “역시 하겠습니다”로 번복하는 밈. 면접 포기하겠습니다… 아니 역시 보겠습니다. 취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다. 커뮤니티·X">
         <div class="meme-head">
           <h3 class="meme-title">포기하겠습니다 → 역시 하겠습니다 <span class="rom">GIVE UP</span></h3>
-          <span class="no">41</span>
+          <span class="no">29</span>
         </div>
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
@@ -903,24 +807,10 @@
         <p class="org"><span class="lab">유래</span>취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-text="삐바삐 PPI-BA-PPI 2026 말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다. 오늘 회식 끝! 대박삐 🎉 2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다. 커뮤니티·X">
-        <div class="meme-head">
-          <h3 class="meme-title">삐바삐 <span class="rom">PPI-BA-PPI</span></h3>
-          <span class="no">42</span>
-        </div>
-        <div class="badges">
-          <span class="badge cat comm">커뮤니티·X</span>
-          <span class="badge era">2026</span>
-        </div>
-        <p class="mean"><span class="lab">뜻</span>말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다.</p>
-        <p class="eg"><span class="lab">예문</span>“오늘 회식 끝! 대박삐 🎉”</p>
-        <p class="org"><span class="lab">유래</span>2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다.</p>
-      </article>
-
-      <article class="meme" data-cat="comm" data-text="AI 슬롭 AI SLOP 2025 AI가 인터넷에 무분별하게 찍어낸 저품질 콘텐츠. 이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네. 음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="AI 슬롭 AI SLOP AI가 인터넷에 무분별하게 찍어낸 저품질 콘텐츠. 이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네. 음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다. 커뮤니티·X">
         <div class="meme-head">
           <h3 class="meme-title">AI 슬롭 <span class="rom">AI SLOP</span></h3>
-          <span class="no">43</span>
+          <span class="no">30</span>
         </div>
         <div class="badges">
           <span class="badge cat comm">커뮤니티·X</span>
@@ -930,6 +820,209 @@
         <p class="eg"><span class="lab">예문</span>“이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네.”</p>
         <p class="org"><span class="lab">유래</span>음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다.</p>
       </article>
+    </section>
+
+    <section class="ygroup" data-year="2024" aria-labelledby="y-2024">
+      <div class="yhead">
+        <div>
+          <h2 class="ytitle" id="y-2024">2024</h2>
+          <p class="ysum">긍정 사고와 캐릭터 짤이 유행하고 지금도 회자되는 해</p>
+        </div>
+        <span class="ycount">2개</span>
+      </div>
+
+      <article class="meme" data-cat="test" data-year="2024" data-text="럭키비키 (원영적 사고) LUCKY VICKY 어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?” 버스 놓쳤는데 노을 봤어. 럭키비키. 아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다. 성향·테스트">
+        <div class="meme-head">
+          <h3 class="meme-title">럭키비키 (원영적 사고) <span class="rom">LUCKY VICKY</span></h3>
+          <span class="no">31</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat test">성향·테스트</span>
+          <span class="badge era">2024</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?”</p>
+        <p class="eg"><span class="lab">예문</span>“버스 놓쳤는데 노을 봤어. 럭키비키.”</p>
+        <p class="org"><span class="lab">유래</span>아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="2024" data-text="칠가이 CHILL GUY 선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈. 마감이 내일인데 나는 칠가이 모드. 미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">칠가이 <span class="rom">CHILL GUY</span></h3>
+          <span class="no">32</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2024</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈.</p>
+        <p class="eg"><span class="lab">예문</span>“마감이 내일인데 나는 칠가이 모드.”</p>
+        <p class="org"><span class="lab">유래</span>미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다.</p>
+      </article>
+    </section>
+
+    <section class="ygroup" data-year="old" aria-labelledby="y-old">
+      <div class="yhead">
+        <div>
+          <h2 class="ytitle" id="y-old">~2023</h2>
+          <p class="ysum">2023년 이전에 시작해 지금도 그대로 쓰이는 줄임말·커뮤니티 말</p>
+        </div>
+        <span class="ycount">11개</span>
+      </div>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="느좋 NEU-JOT ‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다. 이 카페 조명이랑 음악 조합 완전 느좋이야. 긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">느좋 <span class="rom">NEU-JOT</span></h3>
+          <span class="no">33</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2023~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다.</p>
+        <p class="eg"><span class="lab">예문</span>“이 카페 조명이랑 음악 조합 완전 느좋이야.”</p>
+        <p class="org"><span class="lab">유래</span>긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="오운완 O-UN-WAN ‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다. 새벽 러닝 5km 끝. 오운완 ✅ 운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">오운완 <span class="rom">O-UN-WAN</span></h3>
+          <span class="no">34</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2021~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다.</p>
+        <p class="eg"><span class="lab">예문</span>“새벽 러닝 5km 끝. 오운완 ✅”</p>
+        <p class="org"><span class="lab">유래</span>운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="점메추 JEOM-ME-CHU ‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말. 12시인데 다들 점메추 좀. 급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">점메추 <span class="rom">JEOM-ME-CHU</span></h3>
+          <span class="no">35</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2019~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말.</p>
+        <p class="eg"><span class="lab">예문</span>“12시인데 다들 점메추 좀.”</p>
+        <p class="org"><span class="lab">유래</span>급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="캘박 KAEL-BAK ‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻. 다음 주 토요일 2시, 방금 캘박했어. ‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">캘박 <span class="rom">KAEL-BAK</span></h3>
+          <span class="no">36</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2021~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻.</p>
+        <p class="eg"><span class="lab">예문</span>“다음 주 토요일 2시, 방금 캘박했어.”</p>
+        <p class="org"><span class="lab">유래</span>‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="갓생 GAT-SAENG God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다. 6시 기상, 운동, 독서까지. 오늘도 갓생 살았다. 자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">갓생 <span class="rom">GAT-SAENG</span></h3>
+          <span class="no">37</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2021~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다.</p>
+        <p class="eg"><span class="lab">예문</span>“6시 기상, 운동, 독서까지. 오늘도 갓생 살았다.”</p>
+        <p class="org"><span class="lab">유래</span>자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="추구미 CHU-GU-MI ‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다. 깔끔한 셔츠에 슬랙스, 요즘 내 추구미야. ‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">추구미 <span class="rom">CHU-GU-MI</span></h3>
+          <span class="no">38</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2022~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다.</p>
+        <p class="eg"><span class="lab">예문</span>“깔끔한 셔츠에 슬랙스, 요즘 내 추구미야.”</p>
+        <p class="org"><span class="lab">유래</span>‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="분좋카 BUN-JOT-KA ‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳. 오늘은 조용한 분좋카에서 책 읽으려고. 공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">분좋카 <span class="rom">BUN-JOT-KA</span></h3>
+          <span class="no">39</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2022~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳.</p>
+        <p class="eg"><span class="lab">예문</span>“오늘은 조용한 분좋카에서 책 읽으려고.”</p>
+        <p class="org"><span class="lab">유래</span>공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="완내스 WAN-NAE-SE ‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다. 이 바지 핏 완내스인데? ‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">완내스 <span class="rom">WAN-NAE-SE</span></h3>
+          <span class="no">40</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2019~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다.</p>
+        <p class="eg"><span class="lab">예문</span>“이 바지 핏 완내스인데?”</p>
+        <p class="org"><span class="lab">유래</span>‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다.</p>
+      </article>
+
+      <article class="meme" data-cat="daily" data-year="old" data-text="딜룰루 DIL-LUL-LU 영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다. 그 사람이 나한테 인사했다? 딜룰루 가동한다. 영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다. 일상·줄임말">
+        <div class="meme-head">
+          <h3 class="meme-title">딜룰루 <span class="rom">DIL-LUL-LU</span></h3>
+          <span class="no">41</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat daily">일상·줄임말</span>
+          <span class="badge era">2023~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다.</p>
+        <p class="eg"><span class="lab">예문</span>“그 사람이 나한테 인사했다? 딜룰루 가동한다.”</p>
+        <p class="org"><span class="lab">유래</span>영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="old" data-text="스불재 SEU-BUL-JAE ‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학. 새벽 3시까지 정리하다니. 이게 바로 스불재. 게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">스불재 <span class="rom">SEU-BUL-JAE</span></h3>
+          <span class="no">42</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2020~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학.</p>
+        <p class="eg"><span class="lab">예문</span>“새벽 3시까지 정리하다니. 이게 바로 스불재.”</p>
+        <p class="org"><span class="lab">유래</span>게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다.</p>
+      </article>
+
+      <article class="meme" data-cat="comm" data-year="old" data-text="맑눈광 MAEK-NUN-GWANG ‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람. 맑은 눈으로 12시간 코딩하네. 완전 맑눈광. 커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다. 커뮤니티·X">
+        <div class="meme-head">
+          <h3 class="meme-title">맑눈광 <span class="rom">MAEK-NUN-GWANG</span></h3>
+          <span class="no">43</span>
+        </div>
+        <div class="badges">
+          <span class="badge cat comm">커뮤니티·X</span>
+          <span class="badge era">2023~</span>
+        </div>
+        <p class="mean"><span class="lab">뜻</span>‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람.</p>
+        <p class="eg"><span class="lab">예문</span>“맑은 눈으로 12시간 코딩하네. 완전 맑눈광.”</p>
+        <p class="org"><span class="lab">유래</span>커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다.</p>
+      </article>
+    </section>
   </div>
 
   <div class="empty" id="empty" hidden>
@@ -946,8 +1039,8 @@
       <li><b>틀린 말을 봤을 때</b> — 이 도감은 완성본이 아니라 계속 고치는 목록입니다. 뜻이나 유래가 다르면 알려 주세요.</li>
     </ul>
     <p style="font-size:12.5px;color:var(--muted);margin-bottom:0;">
-      수록 기준은 ‘2025~2026년에 실제로 쓰였는가’입니다. 한 해 전에 뜬 말이라도 여전히 쓰이면 남기고,
-      지난달에 뜬 말이라도 이미 사라졌으면 넣지 않았습니다. 마지막 정리일은 2026년 12월 6일입니다.
+      수록 기준은 ‘지금도 실제로 쓰이는가’입니다. 몇 해 전에 뜬 말이라도 여전히 쓰이면 유행한 해를 표시해 남기고,
+      최근에 뜬 말이라도 이미 사라졌으면 넣지 않았습니다. 마지막 정리일은 2026년 12월 6일입니다.
     </p>
     <div class="cta">
       <a class="main" href="index.html">밈 능력고사 풀어보기 →</a>
@@ -976,29 +1069,58 @@
 (function () {
   var input = document.getElementById('q');
   var clearBtn = document.getElementById('clear');
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var yearChips = Array.prototype.slice.call(document.querySelectorAll('.ychip'));
+  var catChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-cat]'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.meme'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.ygroup'));
   var countEl = document.getElementById('count');
   var emptyEl = document.getElementById('empty');
   var emptyMsg = document.getElementById('empty-msg');
   var resetBtn = document.getElementById('reset');
-  var resetKeepsQuery = false;
   var listEl = document.getElementById('list');
-  var current = 'all';
+  var toolbarEl = document.querySelector('.toolbar');
+  var scrollRow = Array.prototype.slice.call(document.querySelectorAll('.chiprow'));
+  var currentCat = 'all';
+  var currentYear = 'all';
+  var resetMode = 'all';
 
   function norm(s) {
     return String(s).toLowerCase().replace(/\s+/g, '');
+  }
+  function yearName(y) {
+    return y === 'old' ? '~2023년' : y + '년';
+  }
+  function catLabel() {
+    for (var i = 0; i < catChips.length; i++) {
+      if (catChips[i].getAttribute('data-cat') === currentCat) {
+        return catChips[i].getAttribute('data-label') || currentCat;
+      }
+    }
+    return currentCat;
+  }
+  function scopeName() {
+    if (currentYear !== 'all' && currentCat !== 'all') return '연도·분류';
+    if (currentYear !== 'all') return '연도';
+    return '분류';
   }
   function apply() {
     var q = norm(input.value);
     var shown = 0;
     for (var i = 0; i < cards.length; i++) {
       var c = cards[i];
-      var okCat = current === 'all' || c.getAttribute('data-cat') === current;
+      var okCat = currentCat === 'all' || c.getAttribute('data-cat') === currentCat;
+      var okYear = currentYear === 'all' || c.getAttribute('data-year') === currentYear;
       var okQ = !q || norm(c.getAttribute('data-text')).indexOf(q) !== -1;
-      var show = okCat && okQ;
-      if (show) { c.removeAttribute('hidden'); shown++; }
+      if (okCat && okYear && okQ) { c.removeAttribute('hidden'); shown++; }
       else { c.setAttribute('hidden', ''); }
+    }
+    for (var g = 0; g < groups.length; g++) {
+      var grp = groups[g];
+      var n = grp.querySelectorAll('.meme:not([hidden])').length;
+      if (n === 0) { grp.setAttribute('hidden', ''); }
+      else { grp.removeAttribute('hidden'); }
+      var cnt = grp.querySelector('.ycount');
+      if (cnt) { cnt.textContent = n + '개'; }
     }
     countEl.textContent = shown;
     if (shown === 0) {
@@ -1008,47 +1130,99 @@
           if (norm(cards[j].getAttribute('data-text')).indexOf(q) !== -1) { other++; }
         }
       }
-      if (q && current !== 'all' && other > 0) {
-        emptyMsg.textContent = '지금 고른 카테고리에는 없지만, 다른 카테고리에 ' + other + '개 있어요.';
-        resetBtn.textContent = '전체 카테고리에서 찾기';
-        resetKeepsQuery = true;
+      if (q && other > 0) {
+        emptyMsg.textContent = '지금 고른 ' + scopeName() + '에는 없지만, 조건을 풀면 ' + other + '개가 있어요.';
+        resetBtn.textContent = '조건 풀고 ' + other + '개 보기';
+        resetMode = 'keepQ';
+      } else if (!q && currentYear !== 'all' && currentCat !== 'all') {
+        emptyMsg.textContent = yearName(currentYear) + '에는 ‘' + catLabel() + '’ 밈이 아직 없어요. 연도를 넓혀 보세요.';
+        resetBtn.textContent = '연도 전체로 보기';
+        resetMode = 'yearAll';
       } else if (q) {
         emptyMsg.textContent = '이름 일부만 넣어도 찾을 수 있어요. 다른 말로 다시 검색해 보세요.';
         resetBtn.textContent = '전체 보기';
-        resetKeepsQuery = false;
+        resetMode = 'all';
       } else {
-        emptyMsg.textContent = '이 카테고리에는 아직 수록된 밈이 없어요.';
+        emptyMsg.textContent = '이 조건에는 아직 수록된 밈이 없어요. 다른 조건으로 찾아보세요.';
         resetBtn.textContent = '전체 보기';
-        resetKeepsQuery = false;
+        resetMode = 'all';
       }
       emptyEl.removeAttribute('hidden');
-    } else { emptyEl.setAttribute('hidden', ''); }
+    } else {
+      emptyEl.setAttribute('hidden', '');
+    }
     if (input.value) { clearBtn.removeAttribute('hidden'); }
     else { clearBtn.setAttribute('hidden', ''); }
   }
-  function selectChip(cat) {
-    current = cat;
-    chips.forEach(function (ch) {
-      var on = ch.getAttribute('data-cat') === cat;
+  function syncScrollHint() {
+    scrollRow.forEach(function (row) {
+      var box = row.querySelector('.chips');
+      if (!box) { return; }
+      var more = box.scrollWidth - box.clientWidth > 2;
+      row.classList.toggle('can-scroll', more);
+      row.classList.toggle('at-end', more && box.scrollLeft + box.clientWidth >= box.scrollWidth - 2);
+    });
+  }
+  function keepListInView() {
+    requestAnimationFrame(function () {
+      var top = listEl.getBoundingClientRect().top + window.scrollY - toolbarEl.offsetHeight - 10;
+      if (window.scrollY > top + 4) {
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+    });
+  }
+  function setYear(v) {
+    currentYear = v;
+    yearChips.forEach(function (ch) {
+      var on = ch.getAttribute('data-year') === v;
       ch.classList.toggle('on', on);
       ch.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
-    apply();
   }
-  chips.forEach(function (ch) {
-    ch.addEventListener('click', function () { selectChip(ch.getAttribute('data-cat')); });
+  function setCat(v) {
+    currentCat = v;
+    catChips.forEach(function (ch) {
+      var on = ch.getAttribute('data-cat') === v;
+      ch.classList.toggle('on', on);
+      ch.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  yearChips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      setYear(ch.getAttribute('data-year'));
+      apply();
+      keepListInView();
+      syncScrollHint();
+    });
   });
+  catChips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      setCat(ch.getAttribute('data-cat'));
+      apply();
+      keepListInView();
+      syncScrollHint();
+    });
+  });
+  scrollRow.forEach(function (row) {
+    var box = row.querySelector('.chips');
+    if (box) { box.addEventListener('scroll', syncScrollHint, { passive: true }); }
+  });
+  window.addEventListener('resize', syncScrollHint);
   input.addEventListener('input', apply);
   clearBtn.addEventListener('click', function () {
     input.value = '';
     input.focus();
     apply();
   });
-  document.getElementById('reset').addEventListener('click', function () {
-    if (!resetKeepsQuery) { input.value = ''; }
-    selectChip('all');
-    window.scrollTo({ top: listEl.offsetTop - 130, behavior: 'smooth' });
+  resetBtn.addEventListener('click', function () {
+    if (resetMode !== 'keepQ') { input.value = ''; }
+    setYear('all');
+    if (resetMode !== 'yearAll') { setCat('all'); }
+    apply();
+    keepListInView();
+    syncScrollHint();
   });
+  syncScrollHint();
 })();
 </script>
 </body>

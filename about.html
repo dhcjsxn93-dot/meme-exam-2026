@@ -67,7 +67,7 @@
     border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
     padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
   }
-  .top .brand { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; }
+  .top .brand { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: inherit; cursor: pointer; }
   .brand-ico { width: 28px; height: 28px; object-fit: contain; display: block; flex: none; }
   .top nav { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
   .top nav a { text-decoration: none; color: var(--muted); }
@@ -151,7 +151,7 @@
 <body>
 <div class="wrap">
   <div class="top">
-    <span class="brand"><img class="brand-ico" src="mascot-head.png" width="28" height="28" alt="" />밈밈 연구소</span>
+    <a class="brand" href="index.html"><img class="brand-ico" src="mascot-head.png" width="28" height="28" alt="" />밈밈 연구소</a>
     <nav>
       <a href="index.html">홈</a>
       <a href="about.html" class="here">소개</a>
