@@ -6,6 +6,8 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5411865740645835"
      crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <title>2026 밈·신조어 능력고사</title>
 <meta name="description" content="5초 타임어택 2026 밈·신조어 능력고사! 5단계 승급전에서 내 계급을 확인하고 친구들과 점수를 겨뤄보세요." />
 <meta property="og:type" content="website" />
@@ -90,6 +92,26 @@
     border-radius: 16px;
     padding: 20px 18px;
     box-shadow: var(--shadow);
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: -2px 0 12px;
+  }
+  .brand-mascot {
+    width: 72px;
+    height: 72px;
+    flex: none;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 3px 6px rgba(23, 23, 23, 0.16));
+  }
+  .brand-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+  .brand-name { font-size: 13.5px; font-weight: 800; letter-spacing: 0.02em; }
+  .brand-line { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+  @media (max-width: 380px) {
+    .brand-mascot { width: 62px; height: 62px; }
   }
   .hidden { display: none !important; }
 
@@ -418,6 +440,13 @@
 
   <!-- START / LEVEL SELECT -->
   <section id="screen-start" class="card">
+    <div class="brand-row">
+      <img class="brand-mascot" src="mascot.png" width="72" height="72" alt="밈밈 연구소 고양이 소장님 캐릭터" />
+      <div class="brand-copy">
+        <span class="brand-name">밈밈 연구소</span>
+        <span class="brand-line">무표정 고양이 소장님이 직접 출제합니다</span>
+      </div>
+    </div>
     <div class="exam-kicker">승급전 챌린지 · 5단계</div>
     <h1 class="exam-title">2026 연말 밈·신조어<br>능력고사</h1>
     <p class="exam-sub">한 단계에 10문제, 제한시간은 딱 5초! <b>7문제 이상</b> 맞혀야 다음 별명 단계가 열려요.</p>

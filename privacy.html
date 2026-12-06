@@ -6,6 +6,8 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5411865740645835"
      crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <title>개인정보처리방침 - 밈밈 연구소 (mimmimlab.com)</title>
 <meta name="description" content="밈밈 연구소(mimmimlab.com)의 개인정보처리방침. 수집하는 정보, 쿠키와 제3자 광고, 문의 안내를 정리했습니다." />
 <link rel="canonical" href="https://www.mimmimlab.com/privacy.html" />
@@ -58,7 +60,8 @@
     border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
     padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
   }
-  .top .brand { flex-shrink: 0; }
+  .top .brand { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; }
+  .brand-ico { width: 26px; height: 26px; object-fit: contain; display: block; flex: none; }
   .top nav { display: flex; gap: 9px; flex-wrap: wrap; justify-content: flex-end; }
   .top nav a { text-decoration: none; color: var(--muted); }
   .top nav a.here { color: var(--accent); }
@@ -110,7 +113,7 @@
 <body>
 <div class="wrap">
   <div class="top">
-    <span class="brand">밈밈 연구소</span>
+    <span class="brand"><img class="brand-ico" src="mascot.png" width="26" height="26" alt="" />밈밈 연구소</span>
     <nav>
       <a href="index.html">홈</a>
       <a href="about.html">소개</a>
