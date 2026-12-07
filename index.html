@@ -1089,12 +1089,12 @@ function isUnlocked(lvlId) {
 function renderLevelList() {
   elLevelList.innerHTML = "";
   LEVELS.forEach(lvl => {
+    const unlocked = isUnlocked(lvl.id);
+    const cleared = localStorage.getItem(getClearKey(lvl.id)) === "1";
     const best = localStorage.getItem(getBestCorrectKey(lvl.id));
     const bestShow = best ? (() => { try { const b = JSON.parse(best); return `최고 ${b.c}/${b.t}`; } catch (e) { return ""; } })() : "";
     const prevScore = localStorage.getItem(getBestKey(lvl.id));
     const rightText = bestShow || (prevScore ? Number(prevScore).toLocaleString() + "점" : (unlocked ? "미도전" : "7개 이상 필요"));
-    const cleared = localStorage.getItem(getClearKey(lvl.id)) === "1";
-    const unlocked = isUnlocked(lvl.id);
     const btn = document.createElement("button");
     btn.className = `lvl-card ${cleared ? "cleared" : ""} ${!unlocked ? "locked" : ""}`;
     btn.innerHTML = `
