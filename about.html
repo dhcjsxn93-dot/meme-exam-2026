@@ -106,6 +106,13 @@
   }
   ul.rules li b { display: block; font-size: 14px; margin-bottom: 2px; }
   ul.rules li span { color: var(--muted); font-size: 13.5px; }
+  ul.points { list-style: none; margin: 0 0 14px; padding: 0; }
+  ul.points li {
+    position: relative; padding: 8px 0 8px 22px; font-size: 14px; line-height: 1.65;
+    border-bottom: 1px dashed var(--line); word-break: keep-all;
+  }
+  ul.points li:last-child { border-bottom: 0; }
+  ul.points li::before { content: "›"; position: absolute; left: 4px; top: 7px; color: var(--accent); font-weight: 900; }
   .notice {
     background: var(--accent-soft); border: 1.5px solid var(--accent);
     border-radius: 12px; padding: 13px 15px; font-size: 13.5px; line-height: 1.6;
@@ -184,10 +191,16 @@
     말이 생겨난 장면과 쓰이는 맥락을 함께 남기는 쪽을 택했습니다.
   </p>
   <p>
-    크게 네 가지를 만들고 있습니다. 첫째는 5단계·50문항으로 구성된 <b>밈·신조어 능력고사</b>,
-    둘째는 2020~2026년에 실제로 쓰인 말을 뜻·예문·유래로 모은 <b>최신 밈 도감</b>,
-    셋째는 유행의 흐름을 길게 읽는 <b>밈 트렌드 칼럼</b>, 넷째는 50문항의 정답과 유래를 한 번에 확인하는
-    <b>해설집</b>입니다. 넷은 서로 연결되어 있어서, 시험을 풀고 궁금한 말은 도감과 해설집에서 찾아보고,
+    크게 네 가지를 만들고 있습니다.
+  </p>
+  <ul class="points">
+    <li>5단계·50문항으로 구성된 <b>밈·신조어 능력고사</b></li>
+    <li>2020~2026년에 실제로 쓰인 말을 뜻·예문·유래로 모은 <b>최신 밈 도감</b></li>
+    <li>유행의 흐름을 길게 읽는 <b>밈 트렌드 칼럼</b></li>
+    <li>50문항의 정답과 유래를 한 번에 확인하는 <b>해설집</b></li>
+  </ul>
+  <p>
+    넷은 서로 연결되어 있어서, 시험을 풀고 궁금한 말은 도감과 해설집에서 찾아보고,
     왜 이런 말이 생겼는지는 칼럼에서 읽을 수 있습니다.
   </p>
 
@@ -202,7 +215,10 @@
   <h2>왜 이런 사이트를 만들었나요</h2>
   <p>
     신조어는 “요즘 애들 말”로만 소비되기 쉽습니다. 하지만 실제로는 세대가 갈리는 지점을 가장 잘 보여주는
-    자료이기도 합니다. 같은 ‘영포티’라는 말도 누군가에게는 젊게 사는 40대를 가리키는 칭찬이었고,
+    자료이기도 합니다.
+  </p>
+  <p>
+    같은 ‘영포티’라는 말도 누군가에게는 젊게 사는 40대를 가리키는 칭찬이었고,
     지금은 눈치 없이 젊어 보이려는 사람을 꼬집는 말로 쓰입니다. 뜻이 바뀐 기록이 남아 있어야
     그 말이 왜 지금 그렇게 쓰이는지 이해할 수 있습니다.
   </p>
