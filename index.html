@@ -716,6 +716,68 @@
     color: var(--muted);
   }
 
+  /* 오늘의 밈 (daily-picks.json) */
+  .daily { margin: 0 0 14px; }
+  .daily-head {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px; margin: 0 2px 8px;
+  }
+  .daily-title {
+    margin: 0; font-size: 15px; font-weight: 800; letter-spacing: -0.01em;
+    display: inline-flex; align-items: center; gap: 7px; word-break: keep-all;
+  }
+  .daily-title::before {
+    content: ""; width: 5px; height: 15px; border-radius: 2px;
+    background: var(--accent); display: inline-block; flex: none;
+  }
+  .daily-more { flex: none; font-size: 11.5px; font-weight: 700; color: var(--muted); text-decoration: none; }
+  .daily-more:hover { color: var(--ink); }
+  .daily-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .daily-card {
+    display: flex; align-items: flex-start; gap: 10px;
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px;
+    padding: 10px; text-decoration: none; color: inherit;
+    box-shadow: 0 2px 8px rgba(23, 23, 23, 0.05);
+  }
+  .daily-card:hover, .daily-card:focus-visible { border-color: var(--ink); }
+  .daily-thumb {
+    width: 84px; height: 84px; flex: none; display: block; object-fit: contain;
+    border-radius: 10px; background: var(--bg); border: 1px solid var(--line);
+  }
+  .daily-body { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+  .daily-badge {
+    align-self: flex-start; font-size: 10.5px; font-weight: 800; letter-spacing: 0.01em;
+    border-radius: 6px; padding: 2px 6px; line-height: 1.3; white-space: nowrap;
+  }
+  .daily-badge.b-slang { color: #1d4ed8; background: rgba(29, 78, 216, 0.10); }
+  .daily-badge.b-meme { color: #b0164f; background: rgba(176, 22, 79, 0.10); }
+  .daily-badge.b-chal { color: #6d28d9; background: rgba(109, 40, 217, 0.10); }
+  .daily-badge.b-test { color: #6d28d9; background: rgba(109, 40, 217, 0.10); }
+  .daily-badge.b-food { color: #a05c00; background: rgba(160, 92, 0, 0.12); }
+  .daily-name { font-size: 13.5px; font-weight: 800; line-height: 1.32; word-break: keep-all; }
+  .daily-note { font-size: 11.5px; line-height: 1.45; color: var(--muted); word-break: keep-all; }
+  .daily-when { font-size: 10.5px; font-weight: 700; color: var(--muted); opacity: 0.8; letter-spacing: 0.01em; }
+  .daily-meta { margin: 8px 2px 0; font-size: 11px; color: var(--muted); }
+  @media (max-width: 379px) {
+    .daily-thumb { width: 72px; height: 72px; }
+    .daily-name { font-size: 13px; }
+  }
+  @media (min-width: 480px) {
+    .daily-grid { grid-template-columns: repeat(auto-fit, minmax(126px, 1fr)); gap: 9px; }
+    .daily-card { flex-direction: column; gap: 7px; padding: 9px 9px 10px; }
+    .daily-thumb { width: 100%; height: auto; aspect-ratio: 1 / 1; }
+    .daily-name { font-size: 12.5px; }
+    .daily-note { font-size: 11px; line-height: 1.4; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .daily-card { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3); }
+    .daily-badge.b-slang { color: #9db8ff; background: rgba(157, 184, 255, 0.15); }
+    .daily-badge.b-meme { color: #ff88b0; background: rgba(255, 136, 176, 0.15); }
+    .daily-badge.b-chal { color: #cbb0ff; background: rgba(203, 176, 255, 0.15); }
+    .daily-badge.b-test { color: #cbb0ff; background: rgba(203, 176, 255, 0.15); }
+    .daily-badge.b-food { color: #ffc470; background: rgba(255, 196, 112, 0.15); }
+  }
+
   /* 하단 푸터: 브랜드 · 소개 · 개인정보처리방침 */
   .site-foot {
     margin-top: 22px;
@@ -745,6 +807,16 @@
       <a href="about.html">소개</a>
     </nav>
   </div>
+
+  <!-- 오늘의 밈: daily-picks.json을 읽어 오늘·어제 → 이번 주 → 지난 순서로 보여 준다 -->
+  <section id="daily-picks" class="daily hidden" aria-labelledby="daily-title">
+    <div class="daily-head">
+      <h2 class="daily-title" id="daily-title">오늘의 밈</h2>
+      <a class="daily-more" href="memes.html">밈 도감 전체 →</a>
+    </div>
+    <div class="daily-grid" id="daily-grid"></div>
+    <p class="daily-meta hidden" id="daily-meta"></p>
+  </section>
 
   <!-- START / LEVEL SELECT -->
   <section id="screen-start" class="card">
@@ -1566,6 +1638,164 @@ function wrapText(ctx, text, x, y, maxW, lineH) {
   }
   ctx.fillText(line, x, y);
 }
+</script>
+<script>
+/* ===== 오늘의 밈: daily-picks.json =====
+   규칙: 오늘·어제(date) → "오늘의 밈" / 최근 7일 → "이번 주의 밈" / 그 밖에는 "지난 밈" + 마지막 갱신일
+   fetch 실패·데이터 없음이면 섹션을 조용히 숨김 (홈은 그대로 동작) */
+(function () {
+  var section = document.getElementById("daily-picks");
+  var grid = document.getElementById("daily-grid");
+  var titleEl = document.getElementById("daily-title");
+  var metaEl = document.getElementById("daily-meta");
+  var startEl = document.getElementById("screen-start");
+  if (!section || !grid || !titleEl) return;
+
+  var TYPE_NAME = { "신조어": "신조어", "밈": "밈", "챌린지": "챌린지", "성향·테스트": "성향 테스트", "유행 음식": "유행 음식" };
+  var TYPE_CLASS = { "신조어": "b-slang", "밈": "b-meme", "챌린지": "b-chal", "성향·테스트": "b-test", "유행 음식": "b-food" };
+  var hasItems = false;
+
+  // Asia/Seoul 기준 오늘 (YYYY-MM-DD)
+  function kstToday() {
+    try {
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit"
+      }).format(new Date());
+    } catch (e) {
+      var d = new Date();
+      var k = new Date(d.getTime() + 9 * 3600 * 1000);
+      return k.getUTCFullYear() + "-" + String(k.getUTCMonth() + 1).padStart(2, "0") + "-" + String(k.getUTCDate()).padStart(2, "0");
+    }
+  }
+  function dayIndex(ymd) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymd || "");
+    if (!m) return null;
+    return Math.round(Date.UTC(+m[1], +m[2] - 1, +m[3]) / 86400000);
+  }
+  function shortDate(ymd) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymd || "");
+    return m ? (+m[2]) + "월 " + (+m[3]) + "일" : "";
+  }
+  function titleFor(prefix, items) {
+    var types = {};
+    items.forEach(function (p) { types[p.type] = 1; });
+    var keys = Object.keys(types);
+    if (keys.length === 1 && keys[0] !== "밈" && TYPE_NAME[keys[0]]) return prefix + " " + TYPE_NAME[keys[0]];
+    return prefix + " 밈";
+  }
+
+  function syncVisibility() {
+    var startVisible = !!startEl && !startEl.classList.contains("hidden");
+    section.classList.toggle("hidden", !(hasItems && startVisible));
+  }
+
+  function render(data) {
+    var picks = (data && Array.isArray(data.picks)) ? data.picks : [];
+    var todayYmd = kstToday();
+    var todayIdx = dayIndex(todayYmd);
+
+    var valid = picks.filter(function (p) {
+      return p && typeof p.title === "string" && p.title.trim() && typeof p.slug === "string" && /^[a-z0-9][a-z0-9-]*$/i.test(p.slug) && dayIndex(p.date) !== null;
+    }).map(function (p) {
+      return { date: p.date, type: p.type || "밈", title: p.title.trim(), note: (p.note || "").trim(), slug: p.slug };
+    });
+    if (!valid.length) { hasItems = false; syncVisibility(); return; }
+
+    // 오늘 이후 날짜(데이터 오류)는 화면에 올리지 않는다
+    valid = valid.filter(function (p) { return dayIndex(p.date) <= todayIdx; });
+    if (!valid.length) { hasItems = false; syncVisibility(); return; }
+
+    // 최신순 (같은 날짜면 파일에 적힌 순서 유지)
+    valid.forEach(function (p, i) { p._i = i; p._d = dayIndex(p.date); });
+    valid.sort(function (a, b) { return b._d - a._d || a._i - b._i; });
+
+    function within(days) {
+      return valid.filter(function (p) {
+        var diff = todayIdx - p._d;
+        return diff >= 0 && diff <= days;
+      });
+    }
+
+    var mode, prefix, items, meta = "";
+    var todayItems = within(1);           // 오늘 또는 어제
+    var weekItems = within(7);            // 최근 7일
+    if (todayItems.length) {
+      mode = "today"; prefix = "오늘의"; items = todayItems;
+    } else if (weekItems.length) {
+      mode = "week"; prefix = "이번 주의"; items = weekItems;
+    } else {
+      mode = "past"; prefix = "지난"; items = valid;
+      meta = "마지막 갱신 " + shortDate(data && typeof data.updated === "string" ? data.updated : "");
+    }
+    items = items.slice(0, 3);
+
+    titleEl.textContent = titleFor(prefix, items);
+    grid.textContent = "";
+    items.forEach(function (p) {
+      var a = document.createElement("a");
+      a.className = "daily-card";
+      a.href = "memes.html#meme-" + p.slug;
+
+      var img = document.createElement("img");
+      img.className = "daily-thumb";
+      img.src = "memes_img/" + p.slug + ".webp";
+      img.alt = "‘" + p.title + "’ 패러디 짤";
+      img.width = 84; img.height = 84;
+      img.loading = "lazy"; img.decoding = "async";
+
+      var body = document.createElement("span");
+      body.className = "daily-body";
+
+      var badge = document.createElement("span");
+      badge.className = "daily-badge " + (TYPE_CLASS[p.type] || "b-meme");
+      badge.textContent = TYPE_NAME[p.type] || p.type;
+      body.appendChild(badge);
+
+      var name = document.createElement("span");
+      name.className = "daily-name";
+      name.textContent = p.title;
+      body.appendChild(name);
+
+      if (p.note) {
+        var note = document.createElement("span");
+        note.className = "daily-note";
+        note.textContent = p.note;
+        body.appendChild(note);
+      }
+      if (mode !== "today" && p.date !== todayYmd) {
+        var when = document.createElement("span");
+        when.className = "daily-when";
+        when.textContent = shortDate(p.date);
+        body.appendChild(when);
+      }
+
+      a.appendChild(img);
+      a.appendChild(body);
+      grid.appendChild(a);
+    });
+
+    if (meta) {
+      metaEl.textContent = meta;
+      metaEl.classList.remove("hidden");
+    } else {
+      metaEl.textContent = "";
+      metaEl.classList.add("hidden");
+    }
+
+    hasItems = items.length > 0;
+    syncVisibility();
+  }
+
+  // 능력고사 화면에서는 오늘의 밈을 잠시 감춘다
+  if (window.MutationObserver && startEl) {
+    new MutationObserver(syncVisibility).observe(startEl, { attributes: true, attributeFilter: ["class"] });
+  }
+
+  fetch("daily-picks.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) { if (data) render(data); })
+    .catch(function () { /* 실패하면 섹션 없이 홈 그대로 */ });
+})();
 </script>
 </body>
 </html>
