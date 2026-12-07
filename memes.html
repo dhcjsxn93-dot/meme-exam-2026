@@ -46,6 +46,14 @@
     --c-life-bg: rgba(15, 122, 70, 0.11);
     --c-comm: #a05c00;
     --c-comm-bg: rgba(160, 92, 0, 0.12);
+    --k-slang: #4338ca;
+    --k-slang-bg: rgba(67, 56, 202, 0.09);
+    --k-meme: #b01c68;
+    --k-meme-bg: rgba(176, 28, 104, 0.09);
+    --k-food: #b45309;
+    --k-food-bg: rgba(180, 83, 9, 0.10);
+    --k-item: #0f766e;
+    --k-item-bg: rgba(15, 118, 110, 0.10);
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -70,6 +78,14 @@
       --c-life-bg: rgba(88, 214, 155, 0.15);
       --c-comm: #f0b95e;
       --c-comm-bg: rgba(240, 185, 94, 0.15);
+      --k-slang: #a5b4fc;
+      --k-slang-bg: rgba(165, 180, 252, 0.14);
+      --k-meme: #f9a8d4;
+      --k-meme-bg: rgba(249, 168, 212, 0.14);
+      --k-food: #fcd34d;
+      --k-food-bg: rgba(252, 211, 77, 0.14);
+      --k-item: #5eead4;
+      --k-item-bg: rgba(94, 234, 212, 0.14);
       --fig-bg: #efe9da;
     }
   }
@@ -232,6 +248,17 @@
   .badge.cat.life { color: var(--c-life); background: var(--c-life-bg); }
   .badge.cat.comm { color: var(--c-comm); background: var(--c-comm-bg); }
   .badge.era { color: var(--muted); background: transparent; border: 1px solid var(--line); padding: 2px 6px; }
+  .badge.kind {
+    display: inline-flex; align-items: center; gap: 4px;
+    background: transparent; border: 1px solid currentColor; padding: 2px 7px 2px 6px;
+  }
+  .badge.kind::before {
+    content: ""; width: 4px; height: 4px; border-radius: 50%; background: currentColor; flex: none;
+  }
+  .badge.kind.k-slang { color: var(--k-slang); background: var(--k-slang-bg); }
+  .badge.kind.k-meme { color: var(--k-meme); background: var(--k-meme-bg); }
+  .badge.kind.k-food { color: var(--k-food); background: var(--k-food-bg); }
+  .badge.kind.k-item { color: var(--k-item); background: var(--k-item-bg); }
   .meme-fig {
     display: flex; align-items: center; justify-content: center;
     height: 176px; margin: 0 0 12px; overflow: hidden;
@@ -357,6 +384,7 @@
     능력고사 60문항에 나온 말과, 일상·숏폼·커뮤니티에서 따로 자주 보이는 말을 함께 모아 <b>유행한 해별로</b> 정리했습니다.
   </p>
   <div class="legend">
+    <span><b>유형</b>신조어·밈·유행 음식·유행 물건</span>
     <span><b>뜻</b>한 줄 정리</span>
     <span><b>예문</b>실제로 쓰는 문장</span>
     <span><b>유래</b>어디서 시작됐는지</span>
@@ -403,12 +431,13 @@
         <span class="ycount">37개</span>
       </div>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="윤정아 챌린지 YUN-JEONG-A “윤정아 윤정아 / 왜요 쌤 왜요 쌤”으로 주고받은 뒤 “○○하지 말랬지”를 붙이는 상황극 챌린지. 회의 중에 졸지 말랬지 / 죄송해요 쌤. 2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="윤정아 챌린지 YUN-JEONG-A “윤정아 윤정아 / 왜요 쌤 왜요 쌤”으로 주고받은 뒤 “○○하지 말랬지”를 붙이는 상황극 챌린지. 회의 중에 졸지 말랬지 / 죄송해요 쌤. 2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">윤정아 챌린지 <span class="rom">YUN-JEONG-A</span></h3>
           <span class="no">01</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -420,12 +449,13 @@
         <p class="org"><span class="lab">유래</span>2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐다. 이후 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐다. 대사 구조가 단순해 상황만 바꿔 넣으면 된다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="나무 챌린지 NA-MU 카더가든의 ‘나무’에 맞춰 나무처럼 서서 팔을 흔드는 춤. 정해진 안무가 없어 못 출수록 재미있다. 나무 챌린지 찍었는데 나무가 바람에 꺾인 것 같대. 2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="나무 챌린지 NA-MU 카더가든의 ‘나무’에 맞춰 나무처럼 서서 팔을 흔드는 춤. 정해진 안무가 없어 못 출수록 재미있다. 나무 챌린지 찍었는데 나무가 바람에 꺾인 것 같대. 2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">나무 챌린지 <span class="rom">NA-MU</span></h3>
           <span class="no">02</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -437,12 +467,13 @@
         <p class="org"><span class="lab">유래</span>2026년 2월 쇼츠에서 시작해 틱톡으로 번졌다. 어려운 동작을 정확히 해내는 것을 겨루는 아이돌 안무 챌린지와 반대로, 진입 장벽을 0에 가깝게 낮춘 쪽이 살아남은 사례다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="냐냐냥 NYA-NYA-NYANG 정보를 반만 보여주고 “궁금하면 냐냐냥 입력하세요”로 댓글을 유도하는 참여형 밈. 이 카페 이름은… 궁금하면 냐냐냥 입력! 2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="냐냐냥 NYA-NYA-NYANG 정보를 반만 보여주고 “궁금하면 냐냐냥 입력하세요”로 댓글을 유도하는 참여형 밈. 이 카페 이름은… 궁금하면 냐냐냥 입력! 2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">냐냐냥 <span class="rom">NYA-NYA-NYANG</span></h3>
           <span class="no">03</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2023 · 2026</span>
         </div>
@@ -454,12 +485,13 @@
         <p class="org"><span class="lab">유래</span>2023년 메신저·커뮤니티의 카톡 캡처에서 시작됐고, 2026년 X와 인스타, 브랜드 계정이 다시 꺼내 쓰면서 재유행했다. 알면서도 입력하게 되는 구조가 핵심이다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="쉐이칸샹 (谁敢想) SHEI-KAN-XIANG ‘누가 감히 상상했겠어’. 믿기지 않는 결과나 반전 앞에서 던지는 말. 3년 만에 그 팀이 우승? 쉐이칸샹. 중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="쉐이칸샹 (谁敢想) SHEI-KAN-XIANG ‘누가 감히 상상했겠어’. 믿기지 않는 결과나 반전 앞에서 던지는 말. 3년 만에 그 팀이 우승? 쉐이칸샹. 중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">쉐이칸샹 (谁敢想) <span class="rom">SHEI-KAN-XIANG</span></h3>
           <span class="no">04</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -471,12 +503,13 @@
         <p class="org"><span class="lab">유래</span>중국 애니메이션 캐릭터가 노려보는 장면에 ‘谁敢想’ 음성을 붙인 영상이 숏폼에서 퍼졌다. 뜻보다 억양과 표정이 먼저 기억되는 유형이다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="SBTI SILLY BIG PERSONALITY TEST ‘사망자’, ‘가난뱅이’처럼 웃픈 유형 이름으로 결과를 내는 성격 테스트. 내 결과가 ‘평생 야근형 사망자’래. 이거 맞는데? 2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="SBTI SILLY BIG PERSONALITY TEST ‘사망자’, ‘가난뱅이’처럼 웃픈 유형 이름으로 결과를 내는 성격 테스트. 내 결과가 ‘평생 야근형 사망자’래. 이거 맞는데? 2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다. 성향·테스트 밈">
         <div class="meme-head">
           <h3 class="meme-title">SBTI <span class="rom">SILLY BIG PERSONALITY TEST</span></h3>
           <span class="no">05</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -488,12 +521,13 @@
         <p class="org"><span class="lab">유래</span>2026년 SNS에서 자학형 결과 문구가 공유되며 퍼졌다. MBTI처럼 진지하게 쓰기보다, 결과를 웃자고 돌리는 놀이에 가깝다. 유형 이름이 세게 붙을수록 캡처가 잘 된다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="내 운명의 포켓몬 POKEMON TEST 생년월일의 오행을 계산해 닮은 포켓몬과 궁합을 뽑아주는 테스트. 내 운명의 포켓몬이 잠만보라는데, 인정한다. 2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="내 운명의 포켓몬 POKEMON TEST 생년월일의 오행을 계산해 닮은 포켓몬과 궁합을 뽑아주는 테스트. 내 운명의 포켓몬이 잠만보라는데, 인정한다. 2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다. 성향·테스트 밈">
         <div class="meme-head">
           <h3 class="meme-title">내 운명의 포켓몬 <span class="rom">POKEMON TEST</span></h3>
           <span class="no">06</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -505,12 +539,13 @@
         <p class="org"><span class="lab">유래</span>2026년 8월 X와 스레드에서 링크가 돌며 퍼졌다. 결과를 캡처해 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼진다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="생일 귀인 지도 BIRTHDAY MAP 생일로 나와 잘 맞는 ‘귀인’을 찾아주는 테스트. 결과를 인스타 스토리에 올려 친구에게 궁합을 확인시킨다. 내 귀인이라길래 스토리에 올렸더니 바로 답장 왔어. 2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="생일 귀인 지도 BIRTHDAY MAP 생일로 나와 잘 맞는 ‘귀인’을 찾아주는 테스트. 결과를 인스타 스토리에 올려 친구에게 궁합을 확인시킨다. 내 귀인이라길래 스토리에 올렸더니 바로 답장 왔어. 2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다. 성향·테스트 밈">
         <div class="meme-head">
           <h3 class="meme-title">생일 귀인 지도 <span class="rom">BIRTHDAY MAP</span></h3>
           <span class="no">07</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -522,12 +557,13 @@
         <p class="org"><span class="lab">유래</span>2026년 9월 인스타 스토리 링크 공유로 크게 돌았다. 친구에게 직접 물어보기 어려운 것을 링크 하나로 대신 묻는 방식이다. 스토리 특성상 하루가 지나면 사라지는 것도 확산에 한몫했다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="장항준적 사고 JANG HANG-JUN 남의 시선에 흔들리지 않고 내가 하고 싶은 대로 사는 태도. 다이어트는 내일부터. 이게 장항준적 사고지. 영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="장항준적 사고 JANG HANG-JUN 남의 시선에 흔들리지 않고 내가 하고 싶은 대로 사는 태도. 다이어트는 내일부터. 이게 장항준적 사고지. 영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다. 성향·테스트 신조어">
         <div class="meme-head">
           <h3 class="meme-title">장항준적 사고 <span class="rom">JANG HANG-JUN</span></h3>
           <span class="no">08</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -539,12 +575,13 @@
         <p class="org"><span class="lab">유래</span>영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐다. ‘원영적 사고’가 긍정으로 돌리는 쪽이라면, 이쪽은 신경 끄기와 여유에 가깝다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="비행기 옆자리 고르기 SEAT PICK 장시간 비행 좌석 배치도에 캐릭터를 앉혀 두고 “너라면 어디 앉음?”이라고 묻는 밸런스 게임. 옆자리가 최악 캐릭터인데 10시간… 너라면 어디 앉아? 캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="비행기 옆자리 고르기 SEAT PICK 장시간 비행 좌석 배치도에 캐릭터를 앉혀 두고 “너라면 어디 앉음?”이라고 묻는 밸런스 게임. 옆자리가 최악 캐릭터인데 10시간… 너라면 어디 앉아? 캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다. 성향·테스트 밈">
         <div class="meme-head">
           <h3 class="meme-title">비행기 옆자리 고르기 <span class="rom">SEAT PICK</span></h3>
           <span class="no">09</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -556,12 +593,13 @@
         <p class="org"><span class="lab">유래</span>캐릭터를 배치한 좌석 배치도 그림이 X에서 퍼졌다. 정답이 없는 질문이라 댓글 싸움이 붙기 쉽고, 그래서 더 퍼졌다. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙이다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="두쫀쿠 DU-JJON-KU ‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키. 오픈런해서 겨우 두쫀쿠 샀어. 2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="두쫀쿠 DU-JJON-KU ‘두바이 쫀득쿠키’의 줄임말. 피스타치오 크림과 카다이프를 넣은 쫀득한 쿠키. 오픈런해서 겨우 두쫀쿠 샀어. 2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다. 소비·라이프 유행 음식 음식">
         <div class="meme-head">
           <h3 class="meme-title">두쫀쿠 <span class="rom">DU-JJON-KU</span></h3>
           <span class="no">10</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-food">유행 음식</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025 · 2026</span>
         </div>
@@ -573,12 +611,13 @@
         <p class="org"><span class="lab">유래</span>2025년 말 디저트 카페에서 입소문이 나 2026년 초 오픈런과 품절 대란으로 번졌다. 재료인 피스타치오와 카다이프가 동나는 일까지 생기자 편의점 제품으로도 나왔다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="필코노미 FEEL-ECONOMY Feel과 Economy를 합친 말. 가성비보다 내 기분을 먼저 보는 소비 태도. 오늘은 기분이 우선. 필코노미 소비 중. 2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="필코노미 FEEL-ECONOMY Feel과 Economy를 합친 말. 가성비보다 내 기분을 먼저 보는 소비 태도. 오늘은 기분이 우선. 필코노미 소비 중. 2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">필코노미 <span class="rom">FEEL-ECONOMY</span></h3>
           <span class="no">11</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -590,12 +629,13 @@
         <p class="org"><span class="lab">유래</span>2026년 소비 트렌드 키워드로 제시되며 퍼졌다. 값을 따져 아끼는 대신, 그 소비가 나를 얼마나 기분 좋게 하는지를 기준으로 삼는다. ‘미코노미’가 나를 위한 소비라면, 이쪽은 감정이 기준이다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="숏셜링 SHORT-SOCIALING 다음 약속 없이 한 가지 경험만 같이 하고 가볍게 흩어지는 모임. 전시 보고 커피 한 잔. 오늘은 숏셜링으로 끝. 모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="숏셜링 SHORT-SOCIALING 다음 약속 없이 한 가지 경험만 같이 하고 가볍게 흩어지는 모임. 전시 보고 커피 한 잔. 오늘은 숏셜링으로 끝. 모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">숏셜링 <span class="rom">SHORT-SOCIALING</span></h3>
           <span class="no">12</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -607,12 +647,13 @@
         <p class="org"><span class="lab">유래</span>모임 뒤풀이와 2차까지 이어지는 부담을 줄이려는 흐름에서 생겼다. 관계를 끊는 게 아니라, 한 번에 필요한 만큼만 만나는 방식이다. 약속을 잡을 때 ‘2차 없이’를 미리 말해 두는 것이 예의가 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="수건 케이크 (마오진젠) TOWEL CAKE 수건처럼 둘둘 만 크림을 채운 디저트. 중국에서 건너와 숏폼 먹방을 채웠다. 수건 케이크 하나가 이렇게 무겁다니. 중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="수건 케이크 (마오진젠) TOWEL CAKE 수건처럼 둘둘 만 크림을 채운 디저트. 중국에서 건너와 숏폼 먹방을 채웠다. 수건 케이크 하나가 이렇게 무겁다니. 중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다. 소비·라이프 유행 음식 음식">
         <div class="meme-head">
           <h3 class="meme-title">수건 케이크 (마오진젠) <span class="rom">TOWEL CAKE</span></h3>
           <span class="no">13</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-food">유행 음식</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -624,12 +665,13 @@
         <p class="org"><span class="lab">유래</span>중국의 ‘마오진젠(毛巾卷)’ 케이크가 편의점 디저트로도 나오며 퍼졌다. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔리는 음식이라, 맛보다 모양이 먼저 화제가 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="회크닉 HOE-PICNIC 회를 포장해 공원이나 강변에서 먹는 나들이. 주말에 회 포장해서 한강에서 회크닉 어때? 2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="회크닉 HOE-PICNIC 회를 포장해 공원이나 강변에서 먹는 나들이. 주말에 회 포장해서 한강에서 회크닉 어때? 2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">회크닉 <span class="rom">HOE-PICNIC</span></h3>
           <span class="no">14</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -641,12 +683,13 @@
         <p class="org"><span class="lab">유래</span>2026년 가을 SNS에서 퍼진 생활형 신조어. 피크닉 준비의 번거로움을 줄이고, 이미 손질된 음식을 들고 나가는 쪽을 택했다. 회를 배달시키는 것과 달리 장소를 직접 고른다는 점이 다르다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="셋로그 3일팅 SETLOG 3-DAY 프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅. 3일 동안 2초 영상만 봤는데 이미 다 아는 사이 같아. 2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="셋로그 3일팅 SETLOG 3-DAY 프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅. 3일 동안 2초 영상만 봤는데 이미 다 아는 사이 같아. 2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">셋로그 3일팅 <span class="rom">SETLOG 3-DAY</span></h3>
           <span class="no">15</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -658,12 +701,13 @@
         <p class="org"><span class="lab">유래</span>2026년 8월 무렵 소개팅 앱 사이에서 퍼졌다. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐다. 사진을 고르는 시간이 사라진 대신, 3일 동안 계속 보여 줘야 한다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="내 직업 불법적으로 설명하기 ILLEGAL JOB 멀쩡한 직업을 범죄 조직의 일처럼 수상하게 포장해 소개하는 밈. 밤마다 남의 서버에 몰래 코드를 심습니다. (개발자) 직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="내 직업 불법적으로 설명하기 ILLEGAL JOB 멀쩡한 직업을 범죄 조직의 일처럼 수상하게 포장해 소개하는 밈. 밤마다 남의 서버에 몰래 코드를 심습니다. (개발자) 직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">내 직업 불법적으로 설명하기 <span class="rom">ILLEGAL JOB</span></h3>
           <span class="no">16</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -675,12 +719,13 @@
         <p class="org"><span class="lab">유래</span>직업을 손님에게 설명하듯 풀어 쓰는 형식에서 시작됐다. 일의 실제 내용은 그대로인데 말만 바꾸면 범죄처럼 들린다는 점이 웃음의 핵심이다. 직업별로 응용이 무한해서 직장인 커뮤니티에서 오래 살아남았다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="나 ○○년생 ○○인데 SELF-INTRO 출생연도와 직업을 먼저 밝힌 뒤 엉뚱한 반전 한 줄로 끝내는 자기소개 형식. 나 98년생 개발자인데, 오늘도 커피는 못 끊겠더라. 짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="나 ○○년생 ○○인데 SELF-INTRO 출생연도와 직업을 먼저 밝힌 뒤 엉뚱한 반전 한 줄로 끝내는 자기소개 형식. 나 98년생 개발자인데, 오늘도 커피는 못 끊겠더라. 짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">나 ○○년생 ○○인데 <span class="rom">SELF-INTRO</span></h3>
           <span class="no">17</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -692,12 +737,13 @@
         <p class="org"><span class="lab">유래</span>짧은 영상의 자기소개 템플릿으로 퍼졌다. 진지한 정보 두 개를 앞세우고 마지막에 힘을 빼는 구성이 정형화됐다. 자기소개 카드 생성기까지 나와 문장만 바꿔 쓰는 방식으로 번졌다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="삐바삐 PPI-BA-PPI 말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다. 오늘 회식 끝! 대박삐 🎉 2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="삐바삐 PPI-BA-PPI 말끝에 ‘삐’를 붙이는 말장난. ‘대박삐’, ‘선배삐’처럼 쓴다. 오늘 회식 끝! 대박삐 🎉 2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">삐바삐 <span class="rom">PPI-BA-PPI</span></h3>
           <span class="no">18</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -709,12 +755,13 @@
         <p class="org"><span class="lab">유래</span>2026년 8월 커뮤니티의 ‘삐에로 남친’ 결혼 고민 글에서 파생됐다. ‘삐에로 바이 삐에로’가 ‘삐바삐’로 줄었고, 거기서 말끝 ‘삐’가 떨어져 나와 혼자 쓰이게 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="꼬마선장 (파추 잘루르) KKOMA CAPTAIN 인도네시아 전통 보트 경주 ‘파추 잘루르’의 뱃머리에서 선글라스 낀 소년이 무표정으로 리듬을 타는 영상. 그 여유로운 손짓과 태도를 따라 하는 밈. 오늘 컨디션은 꼬마선장. 무표정으로 다 해냈어. 2025년 파추 잘루르 경기 영상이 해외에서 ‘아우라 파밍’ 밈으로 퍼졌고, 2026년 한국에서는 사카낙션의 ‘밤의 무희’를 입힌 버전이 유행했다. 뱃머리의 아이는 노 젓는 박자를 맞추고 팀을 이끄는 ‘투캉 타리’ 역으로, 배의 균형을 위해 가벼운 어린이가 맡는다. 노래는 14년 만에 역주행해 오리콘 스트리밍 1위에 올랐다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="꼬마선장 (파추 잘루르) KKOMA CAPTAIN 인도네시아 전통 보트 경주 ‘파추 잘루르’의 뱃머리에서 선글라스 낀 소년이 무표정으로 리듬을 타는 영상. 그 여유로운 손짓과 태도를 따라 하는 밈. 오늘 컨디션은 꼬마선장. 무표정으로 다 해냈어. 2025년 파추 잘루르 경기 영상이 해외에서 ‘아우라 파밍’ 밈으로 퍼졌고, 2026년 한국에서는 사카낙션의 ‘밤의 무희’를 입힌 버전이 유행했다. 뱃머리의 아이는 노 젓는 박자를 맞추고 팀을 이끄는 ‘투캉 타리’ 역으로, 배의 균형을 위해 가벼운 어린이가 맡는다. 노래는 14년 만에 역주행해 오리콘 스트리밍 1위에 올랐다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">꼬마선장 (파추 잘루르) <span class="rom">KKOMA CAPTAIN</span></h3>
           <span class="no">19</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -726,12 +773,13 @@
         <p class="org"><span class="lab">유래</span>2025년 파추 잘루르 경기 영상이 해외에서 ‘아우라 파밍’ 밈으로 퍼졌고, 2026년 한국에서는 사카낙션의 ‘밤의 무희’를 입힌 버전이 유행했다. 뱃머리의 아이는 노 젓는 박자를 맞추고 팀을 이끄는 ‘투캉 타리’ 역으로, 배의 균형을 위해 가벼운 어린이가 맡는다. 노래는 14년 만에 역주행해 오리콘 스트리밍 1위에 올랐다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="체포하겠어 (You’re Under Arrest) CHAE-PO 아일릿의 노래 ‘체포하겠어’에 맞춰 손가락 총을 겨누는 안무를 따라 하거나, ‘체포하겠어’ 자리에 내 소원을 넣어 부르는 챌린지. 내일 최종 면접이지? 취뽀하겠어. 2026년 10월 26일 아일릿 미니 5집 ‘BREAK EVEN’의 타이틀곡으로 나왔다. 앙코르 콘서트 무대가 먼저 공개되며 후렴이 이모지 가사로 퍼졌고, ‘취뽀하겠어’로 들린다는 말장난이 취업·수능 응원으로 번졌다. 손가락 총 하나로 누구나 따라 할 수 있는 동작이 확산을 도왔다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="체포하겠어 (You’re Under Arrest) CHAE-PO 아일릿의 노래 ‘체포하겠어’에 맞춰 손가락 총을 겨누는 안무를 따라 하거나, ‘체포하겠어’ 자리에 내 소원을 넣어 부르는 챌린지. 내일 최종 면접이지? 취뽀하겠어. 2026년 10월 26일 아일릿 미니 5집 ‘BREAK EVEN’의 타이틀곡으로 나왔다. 앙코르 콘서트 무대가 먼저 공개되며 후렴이 이모지 가사로 퍼졌고, ‘취뽀하겠어’로 들린다는 말장난이 취업·수능 응원으로 번졌다. 손가락 총 하나로 누구나 따라 할 수 있는 동작이 확산을 도왔다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">체포하겠어 (You’re Under Arrest) <span class="rom">CHAE-PO</span></h3>
           <span class="no">20</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -743,12 +791,13 @@
         <p class="org"><span class="lab">유래</span>2026년 10월 26일 아일릿 미니 5집 ‘BREAK EVEN’의 타이틀곡으로 나왔다. 앙코르 콘서트 무대가 먼저 공개되며 후렴이 이모지 가사로 퍼졌고, ‘취뽀하겠어’로 들린다는 말장난이 취업·수능 응원으로 번졌다. 손가락 총 하나로 누구나 따라 할 수 있는 동작이 확산을 도왔다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="라우럴 (Louder) RAU-REOL 가수가 관객에게 ‘더 크게’를 부탁하는 영어 ‘Louder’가 ‘라우럴’로 들린 것을 그대로 옮긴 말. 담담하게 더 큰 호응을 요청할 때 쓴다. 오늘 무대 진짜 좋았어. 라우럴. 2026년 11월 8일 SBS ‘인기가요’에서 지수가 ‘ADDICTED’ 무대 전에 관객을 향해 짧게 “Louder”라고 말한 장면에서 시작됐다. 큰 함성 뒤에 이어진 담담한 한마디가 반전으로 웃음을 줬고, 지수가 직접 ‘ㄹㅏ우럴’이라고 적은 사진을 올리며 밈으로 굳었다. 넷플릭스 코리아가 하품 소리 ‘라을라’와 엮은 패러디를 올리기도 했다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="라우럴 (Louder) RAU-REOL 가수가 관객에게 ‘더 크게’를 부탁하는 영어 ‘Louder’가 ‘라우럴’로 들린 것을 그대로 옮긴 말. 담담하게 더 큰 호응을 요청할 때 쓴다. 오늘 무대 진짜 좋았어. 라우럴. 2026년 11월 8일 SBS ‘인기가요’에서 지수가 ‘ADDICTED’ 무대 전에 관객을 향해 짧게 “Louder”라고 말한 장면에서 시작됐다. 큰 함성 뒤에 이어진 담담한 한마디가 반전으로 웃음을 줬고, 지수가 직접 ‘ㄹㅏ우럴’이라고 적은 사진을 올리며 밈으로 굳었다. 넷플릭스 코리아가 하품 소리 ‘라을라’와 엮은 패러디를 올리기도 했다. 숏폼·챌린지 신조어">
         <div class="meme-head">
           <h3 class="meme-title">라우럴 (Louder) <span class="rom">RAU-REOL</span></h3>
           <span class="no">21</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -760,12 +809,13 @@
         <p class="org"><span class="lab">유래</span>2026년 11월 8일 SBS ‘인기가요’에서 지수가 ‘ADDICTED’ 무대 전에 관객을 향해 짧게 “Louder”라고 말한 장면에서 시작됐다. 큰 함성 뒤에 이어진 담담한 한마디가 반전으로 웃음을 줬고, 지수가 직접 ‘ㄹㅏ우럴’이라고 적은 사진을 올리며 밈으로 굳었다. 넷플릭스 코리아가 하품 소리 ‘라을라’와 엮은 패러디를 올리기도 했다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="L을 가져가 (Take the L) TAKE THE L 영어 ‘Take the L(패배를 인정해)’을 그대로 옮긴 말. 게임에서 이긴 쪽이 진 쪽을 놀리거나, 자기 실수를 웃어넘길 때 손동작과 함께 외친다. 이번 판은 내가 졌다. L을 가져가. 로블록스 게임 ‘RIVALS’의 감정표현 이름이 원형으로, 포트나이트의 같은 이름 춤에서 넘어왔다. 2026년 로블록스 유튜버 권루트가 이 춤을 현실에서 따라 하며 ‘L을 가져가’를 외친 영상이 퍼져 ‘권루트 챌린지’가 됐다. 여기서 L은 Loss(패배)의 첫 글자다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="L을 가져가 (Take the L) TAKE THE L 영어 ‘Take the L(패배를 인정해)’을 그대로 옮긴 말. 게임에서 이긴 쪽이 진 쪽을 놀리거나, 자기 실수를 웃어넘길 때 손동작과 함께 외친다. 이번 판은 내가 졌다. L을 가져가. 로블록스 게임 ‘RIVALS’의 감정표현 이름이 원형으로, 포트나이트의 같은 이름 춤에서 넘어왔다. 2026년 로블록스 유튜버 권루트가 이 춤을 현실에서 따라 하며 ‘L을 가져가’를 외친 영상이 퍼져 ‘권루트 챌린지’가 됐다. 여기서 L은 Loss(패배)의 첫 글자다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">L을 가져가 (Take the L) <span class="rom">TAKE THE L</span></h3>
           <span class="no">22</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -777,12 +827,13 @@
         <p class="org"><span class="lab">유래</span>로블록스 게임 ‘RIVALS’의 감정표현 이름이 원형으로, 포트나이트의 같은 이름 춤에서 넘어왔다. 2026년 로블록스 유튜버 권루트가 이 춤을 현실에서 따라 하며 ‘L을 가져가’를 외친 영상이 퍼져 ‘권루트 챌린지’가 됐다. 여기서 L은 Loss(패배)의 첫 글자다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="딸깍 TTAL-KKAK 마우스를 누르는 소리. AI에게 한 번 지시해 글·그림·자료를 뚝딱 얻어내는 상황, 또는 그렇게 만든 결과물을 가리킨다. 보고서 초안은 AI로 딸깍 했어. 원래 게임·e스포츠에서 클릭 한 번으로 성과를 내는 상황에 쓰던 말이다. 생성형 AI가 일상화된 2026년, 1월부터 10월 20일까지 SNS 언급량 33만 건을 넘겨 그해 가장 많이 쓰인 밈으로 꼽혔다. 편리함과 ‘노력 없이 날로 먹는다’는 비꼼이 한 단어에 같이 담긴다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="딸깍 TTAL-KKAK 마우스를 누르는 소리. AI에게 한 번 지시해 글·그림·자료를 뚝딱 얻어내는 상황, 또는 그렇게 만든 결과물을 가리킨다. 보고서 초안은 AI로 딸깍 했어. 원래 게임·e스포츠에서 클릭 한 번으로 성과를 내는 상황에 쓰던 말이다. 생성형 AI가 일상화된 2026년, 1월부터 10월 20일까지 SNS 언급량 33만 건을 넘겨 그해 가장 많이 쓰인 밈으로 꼽혔다. 편리함과 ‘노력 없이 날로 먹는다’는 비꼼이 한 단어에 같이 담긴다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">딸깍 <span class="rom">TTAL-KKAK</span></h3>
           <span class="no">23</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2026</span>
         </div>
@@ -794,12 +845,13 @@
         <p class="org"><span class="lab">유래</span>원래 게임·e스포츠에서 클릭 한 번으로 성과를 내는 상황에 쓰던 말이다. 생성형 AI가 일상화된 2026년, 1월부터 10월 20일까지 SNS 언급량 33만 건을 넘겨 그해 가장 많이 쓰인 밈으로 꼽혔다. 편리함과 ‘노력 없이 날로 먹는다’는 비꼼이 한 단어에 같이 담긴다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="밤티 BAM-TI 옷차림·디자인·결과물이 촌스럽거나 어설프게 느껴질 때 쓰는 가벼운 평가. 사람의 외모에 붙이면 곧바로 비하가 되니 사물과 결과물에 쓰는 편이 안전하다. 이 코디 색 조합 살짝 밤티인데, 그게 또 네 느낌이야. 아바타 게임 ‘라인플레이’에서 ‘밤티’라는 닉네임 이용자의 아바타를 두고 오간 조롱 섞인 대화 캡처가 2020년 무렵 퍼지며 시작됐다. 2025년부터 SNS에서 다시 유행해 2026년에는 패션·디자인 평가로 쓰임이 넓어졌다. 어감이 무딘 대신, 듣는 사람에 따라 모욕이 될 수 있다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="밤티 BAM-TI 옷차림·디자인·결과물이 촌스럽거나 어설프게 느껴질 때 쓰는 가벼운 평가. 사람의 외모에 붙이면 곧바로 비하가 되니 사물과 결과물에 쓰는 편이 안전하다. 이 코디 색 조합 살짝 밤티인데, 그게 또 네 느낌이야. 아바타 게임 ‘라인플레이’에서 ‘밤티’라는 닉네임 이용자의 아바타를 두고 오간 조롱 섞인 대화 캡처가 2020년 무렵 퍼지며 시작됐다. 2025년부터 SNS에서 다시 유행해 2026년에는 패션·디자인 평가로 쓰임이 넓어졌다. 어감이 무딘 대신, 듣는 사람에 따라 모욕이 될 수 있다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">밤티 <span class="rom">BAM-TI</span></h3>
           <span class="no">24</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025 · 2026</span>
         </div>
@@ -811,12 +863,13 @@
         <p class="org"><span class="lab">유래</span>아바타 게임 ‘라인플레이’에서 ‘밤티’라는 닉네임 이용자의 아바타를 두고 오간 조롱 섞인 대화 캡처가 2020년 무렵 퍼지며 시작됐다. 2025년부터 SNS에서 다시 유행해 2026년에는 패션·디자인 평가로 쓰임이 넓어졌다. 어감이 무딘 대신, 듣는 사람에 따라 모욕이 될 수 있다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="아자스 A-JA-SEU 일본어 ‘아리가토 고자이마스(감사합니다)’를 극단적으로 줄인 말. 가볍게 고맙다고 답하거나, 상황을 대충 넘길 때 쓴다. 택배 찾아줘서 아자스~ 일본 젊은 층이 ‘아리가토 고자이마스’를 ‘아자스’로 줄여 쓰던 말이 국내로 들어왔다. 2026년 틱톡커들의 사용으로 퍼지면서 감사보다 ‘대충 넘기기·살짝 비꼬기’에 가까운 뉘앙스도 붙었다. 격식 있는 자리에는 어울리지 않는다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="아자스 A-JA-SEU 일본어 ‘아리가토 고자이마스(감사합니다)’를 극단적으로 줄인 말. 가볍게 고맙다고 답하거나, 상황을 대충 넘길 때 쓴다. 택배 찾아줘서 아자스~ 일본 젊은 층이 ‘아리가토 고자이마스’를 ‘아자스’로 줄여 쓰던 말이 국내로 들어왔다. 2026년 틱톡커들의 사용으로 퍼지면서 감사보다 ‘대충 넘기기·살짝 비꼬기’에 가까운 뉘앙스도 붙었다. 격식 있는 자리에는 어울리지 않는다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">아자스 <span class="rom">A-JA-SEU</span></h3>
           <span class="no">25</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2026</span>
         </div>
@@ -828,12 +881,13 @@
         <p class="org"><span class="lab">유래</span>일본 젊은 층이 ‘아리가토 고자이마스’를 ‘아자스’로 줄여 쓰던 말이 국내로 들어왔다. 2026년 틱톡커들의 사용으로 퍼지면서 감사보다 ‘대충 넘기기·살짝 비꼬기’에 가까운 뉘앙스도 붙었다. 격식 있는 자리에는 어울리지 않는다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="야르 YA-REU 기분이 좋거나 신날 때 ‘앗싸·오예·나이스’ 대신 외치는 감탄사. 반대로 기분 나쁠 때 쓰는 ‘샤갈’과 짝을 이룬다. 월급 들어왔다. 야르! 어원은 확정되지 않았다. 2000년대에도 10대 사이에서 ‘좋다’는 뜻으로 쓰인 기록이 있고, 2025년 코미디언 류근일이 먹방 콘텐츠에서 ‘야르~’를 밀면서 다시 퍼졌다. ‘야 야 야르는 기분 좋을 때, 샤 샤 샤갈은 기분 나쁠 때’라는 리듬과 함께 2026년까지 쓰이고 있다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="야르 YA-REU 기분이 좋거나 신날 때 ‘앗싸·오예·나이스’ 대신 외치는 감탄사. 반대로 기분 나쁠 때 쓰는 ‘샤갈’과 짝을 이룬다. 월급 들어왔다. 야르! 어원은 확정되지 않았다. 2000년대에도 10대 사이에서 ‘좋다’는 뜻으로 쓰인 기록이 있고, 2025년 코미디언 류근일이 먹방 콘텐츠에서 ‘야르~’를 밀면서 다시 퍼졌다. ‘야 야 야르는 기분 좋을 때, 샤 샤 샤갈은 기분 나쁠 때’라는 리듬과 함께 2026년까지 쓰이고 있다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">야르 <span class="rom">YA-REU</span></h3>
           <span class="no">26</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2025 · 2026</span>
         </div>
@@ -845,12 +899,13 @@
         <p class="org"><span class="lab">유래</span>어원은 확정되지 않았다. 2000년대에도 10대 사이에서 ‘좋다’는 뜻으로 쓰인 기록이 있고, 2025년 코미디언 류근일이 먹방 콘텐츠에서 ‘야르~’를 밀면서 다시 퍼졌다. ‘야 야 야르는 기분 좋을 때, 샤 샤 샤갈은 기분 나쁠 때’라는 리듬과 함께 2026년까지 쓰이고 있다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2026" data-text="인외콤 (가로등 신사) IN-OE-KOM 인간이 아닌 존재, 그중에서도 사물을 머리로 한 캐릭터에 매력을 느끼는 취향. ‘인외(人外)’와 ‘콤플렉스’를 합친 인터넷 말이다. 가로등인데 왜 설레지? 나 인외콤인가 봐. 서브컬처에서 쓰던 말이 2026년 9월 롯데월드 ‘다크 판타지 페스티벌’의 가로등 머리 신사 베스퍼를 계기로 대중에 퍼졌다. 얼굴이 없어 표정을 읽을 수 없고, 그 빈자리를 보는 사람이 상상으로 채우는 구조가 매력으로 꼽힌다. 전북119안전체험관의 ‘소화기 신사’ 같은 패러디도 나왔다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2026" data-text="인외콤 (가로등 신사) IN-OE-KOM 인간이 아닌 존재, 그중에서도 사물을 머리로 한 캐릭터에 매력을 느끼는 취향. ‘인외(人外)’와 ‘콤플렉스’를 합친 인터넷 말이다. 가로등인데 왜 설레지? 나 인외콤인가 봐. 서브컬처에서 쓰던 말이 2026년 9월 롯데월드 ‘다크 판타지 페스티벌’의 가로등 머리 신사 베스퍼를 계기로 대중에 퍼졌다. 얼굴이 없어 표정을 읽을 수 없고, 그 빈자리를 보는 사람이 상상으로 채우는 구조가 매력으로 꼽힌다. 전북119안전체험관의 ‘소화기 신사’ 같은 패러디도 나왔다. 성향·테스트 신조어">
         <div class="meme-head">
           <h3 class="meme-title">인외콤 (가로등 신사) <span class="rom">IN-OE-KOM</span></h3>
           <span class="no">27</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2026</span>
         </div>
@@ -862,12 +917,13 @@
         <p class="org"><span class="lab">유래</span>서브컬처에서 쓰던 말이 2026년 9월 롯데월드 ‘다크 판타지 페스티벌’의 가로등 머리 신사 베스퍼를 계기로 대중에 퍼졌다. 얼굴이 없어 표정을 읽을 수 없고, 그 빈자리를 보는 사람이 상상으로 채우는 구조가 매력으로 꼽힌다. 전북119안전체험관의 ‘소화기 신사’ 같은 패러디도 나왔다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="젬민이 JEM-MIN-I 점심 메뉴부터 답장 문구까지, 크고 작은 결정을 구글 제미나이 같은 AI에게 먼저 물어보는 사람. 오늘 점심도 제미나이한테 물어봤어. 완전 젬민이지. AI 이름 ‘제미나이’와 ‘잼민이’를 닮은 소리에서 나온 말장난으로, 2026년 1월 신조어 기사에 오르며 퍼졌다. 어린이를 낮춰 부르는 ‘잼민이’와는 다른 말이다. AI 추천을 참고하는 것과 판단까지 넘기는 것은 다르다는 지적이 함께 붙는다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="젬민이 JEM-MIN-I 점심 메뉴부터 답장 문구까지, 크고 작은 결정을 구글 제미나이 같은 AI에게 먼저 물어보는 사람. 오늘 점심도 제미나이한테 물어봤어. 완전 젬민이지. AI 이름 ‘제미나이’와 ‘잼민이’를 닮은 소리에서 나온 말장난으로, 2026년 1월 신조어 기사에 오르며 퍼졌다. 어린이를 낮춰 부르는 ‘잼민이’와는 다른 말이다. AI 추천을 참고하는 것과 판단까지 넘기는 것은 다르다는 지적이 함께 붙는다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">젬민이 <span class="rom">JEM-MIN-I</span></h3>
           <span class="no">28</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -879,12 +935,13 @@
         <p class="org"><span class="lab">유래</span>AI 이름 ‘제미나이’와 ‘잼민이’를 닮은 소리에서 나온 말장난으로, 2026년 1월 신조어 기사에 오르며 퍼졌다. 어린이를 낮춰 부르는 ‘잼민이’와는 다른 말이다. AI 추천을 참고하는 것과 판단까지 넘기는 것은 다르다는 지적이 함께 붙는다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2026" data-text="커터칼퇴 KEOTEO-KAL-TOE 정시에 칼같이 나서는 ‘칼퇴’는 못 하지만, 눈치를 보며 조금이라도 일찍 나서는 퇴근. 6시 20분, 오늘은 커터칼퇴하고 갑니다. ‘칼퇴(칼같이 퇴근)’의 ‘칼’을 날을 조금씩 빼 쓰는 ‘커터칼’로 바꾼 말이다. 2026년 1월 언론의 신조어 정리 기사에 실리며 퍼졌다. 상사 앞에서 쓰기에는 아직 위험하고, 동료끼리의 농담으로 쓰인다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2026" data-text="커터칼퇴 KEOTEO-KAL-TOE 정시에 칼같이 나서는 ‘칼퇴’는 못 하지만, 눈치를 보며 조금이라도 일찍 나서는 퇴근. 6시 20분, 오늘은 커터칼퇴하고 갑니다. ‘칼퇴(칼같이 퇴근)’의 ‘칼’을 날을 조금씩 빼 쓰는 ‘커터칼’로 바꾼 말이다. 2026년 1월 언론의 신조어 정리 기사에 실리며 퍼졌다. 상사 앞에서 쓰기에는 아직 위험하고, 동료끼리의 농담으로 쓰인다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">커터칼퇴 <span class="rom">KEOTEO-KAL-TOE</span></h3>
           <span class="no">29</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2026</span>
         </div>
@@ -896,12 +953,13 @@
         <p class="org"><span class="lab">유래</span>‘칼퇴(칼같이 퇴근)’의 ‘칼’을 날을 조금씩 빼 쓰는 ‘커터칼’로 바꾼 말이다. 2026년 1월 언론의 신조어 정리 기사에 실리며 퍼졌다. 상사 앞에서 쓰기에는 아직 위험하고, 동료끼리의 농담으로 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="줴줴이야 JWE-JWE-I-YA 게임이 끝났을 때 건네는 인사 ‘GG(Good Game)’를 ‘줴줴’로 길게 늘여 부르는 말. 진 판에서의 체념 섞인 탄식으로 시작했지만, 지금은 일이 뜻대로 안 풀릴 때 두루 던지는 추임새가 됐다. 한타 대패하고 채팅창에 줴줴이야… 하고 껐어. 2025년 초 SOOP 스트리머 저라뎃이 리그 오브 레전드 대회를 지켜보다 승패가 기운 상황에서 “줴줴이야”를 연달아 외친 장면이 클립으로 퍼지며 시작됐다. 2026년 11월 배우 고수가 인스타그램에 “열차, 힐링 줴줴이야”라고 적었다가 지우고 다시 남기면서 한 번 더 화제가 됐다. 지금은 ‘예?’, ‘엄’, ‘아뇨아뇨아뇨’ 같은 말과 한 세트처럼 묶여 쓰인다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="줴줴이야 JWE-JWE-I-YA 게임이 끝났을 때 건네는 인사 ‘GG(Good Game)’를 ‘줴줴’로 길게 늘여 부르는 말. 진 판에서의 체념 섞인 탄식으로 시작했지만, 지금은 일이 뜻대로 안 풀릴 때 두루 던지는 추임새가 됐다. 한타 대패하고 채팅창에 줴줴이야… 하고 껐어. 2025년 초 SOOP 스트리머 저라뎃이 리그 오브 레전드 대회를 지켜보다 승패가 기운 상황에서 “줴줴이야”를 연달아 외친 장면이 클립으로 퍼지며 시작됐다. 2026년 11월 배우 고수가 인스타그램에 “열차, 힐링 줴줴이야”라고 적었다가 지우고 다시 남기면서 한 번 더 화제가 됐다. 지금은 ‘예?’, ‘엄’, ‘아뇨아뇨아뇨’ 같은 말과 한 세트처럼 묶여 쓰인다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">줴줴이야 <span class="rom">JWE-JWE-I-YA</span></h3>
           <span class="no">30</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -913,12 +971,13 @@
         <p class="org"><span class="lab">유래</span>2025년 초 SOOP 스트리머 저라뎃이 리그 오브 레전드 대회를 지켜보다 승패가 기운 상황에서 “줴줴이야”를 연달아 외친 장면이 클립으로 퍼지며 시작됐다. 2026년 11월 배우 고수가 인스타그램에 “열차, 힐링 줴줴이야”라고 적었다가 지우고 다시 남기면서 한 번 더 화제가 됐다. 지금은 ‘예?’, ‘엄’, ‘아뇨아뇨아뇨’ 같은 말과 한 세트처럼 묶여 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="회사 와졌어 WA-JYEOT-E ‘어쩌다 보니 출근해 버렸다’는 수동태 표현. 내 의지로 간 게 아니라 정신을 차려 보니 몸이 사무실에 와 있는 상태를 뜻한다. ‘오다’에 ‘-어지다’를 붙여, 출근을 당한 것처럼 말한다. 알람 끄고 눈 감았다 뜨니 회사 와졌어. 2026년 11월 초 커뮤니티에 올라온 익명 커플의 메신저 대화 캡처에서 “회사 와졌어”라는 답장이 눈에 띄며 X로 퍼졌다. 출근을 ‘하는’ 게 아니라 ‘당하는’ 느낌이 직장인 공감을 샀고, ‘학교 와졌어’, ‘농구장 와졌어’처럼 장소만 바꿔 쓰는 틀이 됐다. 11월 9일 뉴스레터 ‘트렌드어워드’가 ‘00 와졌어’라는 문형으로 소개하며 자리를 잡았다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="회사 와졌어 WA-JYEOT-E ‘어쩌다 보니 출근해 버렸다’는 수동태 표현. 내 의지로 간 게 아니라 정신을 차려 보니 몸이 사무실에 와 있는 상태를 뜻한다. ‘오다’에 ‘-어지다’를 붙여, 출근을 당한 것처럼 말한다. 알람 끄고 눈 감았다 뜨니 회사 와졌어. 2026년 11월 초 커뮤니티에 올라온 익명 커플의 메신저 대화 캡처에서 “회사 와졌어”라는 답장이 눈에 띄며 X로 퍼졌다. 출근을 ‘하는’ 게 아니라 ‘당하는’ 느낌이 직장인 공감을 샀고, ‘학교 와졌어’, ‘농구장 와졌어’처럼 장소만 바꿔 쓰는 틀이 됐다. 11월 9일 뉴스레터 ‘트렌드어워드’가 ‘00 와졌어’라는 문형으로 소개하며 자리를 잡았다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">회사 와졌어 <span class="rom">WA-JYEOT-E</span></h3>
           <span class="no">31</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2026</span>
         </div>
@@ -930,12 +989,13 @@
         <p class="org"><span class="lab">유래</span>2026년 11월 초 커뮤니티에 올라온 익명 커플의 메신저 대화 캡처에서 “회사 와졌어”라는 답장이 눈에 띄며 X로 퍼졌다. 출근을 ‘하는’ 게 아니라 ‘당하는’ 느낌이 직장인 공감을 샀고, ‘학교 와졌어’, ‘농구장 와졌어’처럼 장소만 바꿔 쓰는 틀이 됐다. 11월 9일 뉴스레터 ‘트렌드어워드’가 ‘00 와졌어’라는 문형으로 소개하며 자리를 잡았다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="어차피 오늘 울려고 했음 UL-RYEO-GO 감동적인 영상이나 게시물을 보고 눈물이 났을 때, 그 콘텐츠 때문에 운 게 아니라 원래 오늘 울 계획이었다고 시치미 떼는 댓글. 감동은 인정하되 지고 싶지 않은 마음을 한 문장으로 눙친다. 아직 오후 두 시인데 벌써 울어버림. 어차피 오늘 울려고 했음. 2026년 11월 인스타그램 릴스와 X 댓글에서 퍼졌다. 특정 영상 하나에서 나온 말이 아니라, 감동 콘텐츠 아래에 “마침 울려고 했음”, “오늘 자기 전에 울려고 했음”처럼 변주가 붙으며 댓글 말투로 굳었다. 12월 1일 ‘트렌드어워드’가 겨울 정서와 엮어 소개하며 한 번 더 주목받았다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="어차피 오늘 울려고 했음 UL-RYEO-GO 감동적인 영상이나 게시물을 보고 눈물이 났을 때, 그 콘텐츠 때문에 운 게 아니라 원래 오늘 울 계획이었다고 시치미 떼는 댓글. 감동은 인정하되 지고 싶지 않은 마음을 한 문장으로 눙친다. 아직 오후 두 시인데 벌써 울어버림. 어차피 오늘 울려고 했음. 2026년 11월 인스타그램 릴스와 X 댓글에서 퍼졌다. 특정 영상 하나에서 나온 말이 아니라, 감동 콘텐츠 아래에 “마침 울려고 했음”, “오늘 자기 전에 울려고 했음”처럼 변주가 붙으며 댓글 말투로 굳었다. 12월 1일 ‘트렌드어워드’가 겨울 정서와 엮어 소개하며 한 번 더 주목받았다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">어차피 오늘 울려고 했음 <span class="rom">UL-RYEO-GO</span></h3>
           <span class="no">32</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -947,12 +1007,13 @@
         <p class="org"><span class="lab">유래</span>2026년 11월 인스타그램 릴스와 X 댓글에서 퍼졌다. 특정 영상 하나에서 나온 말이 아니라, 감동 콘텐츠 아래에 “마침 울려고 했음”, “오늘 자기 전에 울려고 했음”처럼 변주가 붙으며 댓글 말투로 굳었다. 12월 1일 ‘트렌드어워드’가 겨울 정서와 엮어 소개하며 한 번 더 주목받았다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="자연저능 JA-YEON-JEO-NEUNG AI 도움 없이 제 머리로 해냈다는 자조. ‘인공지능’의 ‘인공’을 ‘자연’으로, ‘지능’을 ‘저능’으로 바꾼 말장난이다. 이 글은 순수 자연저능으로 썼습니다. 2026년 11월 세무사 시험 수석 합격자가 AI로 부정행위를 했다고 자백한 사건 뒤, 이례적인 고득점을 두고 “누구 솜씨냐”를 묻는 분위기가 생겼다. 그 틈에서 “순수 자연저능으로 풀었습니다”라는 말이 퍼졌고, 11월 24일 조선일보가 AI 시대 유행어로 정리하며 널리 알려졌다. 남을 깎는 말이 아니라 나부터 낮추며 ‘기계는 안 썼다’고 미리 밝히는 쪽에 가깝다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="자연저능 JA-YEON-JEO-NEUNG AI 도움 없이 제 머리로 해냈다는 자조. ‘인공지능’의 ‘인공’을 ‘자연’으로, ‘지능’을 ‘저능’으로 바꾼 말장난이다. 이 글은 순수 자연저능으로 썼습니다. 2026년 11월 세무사 시험 수석 합격자가 AI로 부정행위를 했다고 자백한 사건 뒤, 이례적인 고득점을 두고 “누구 솜씨냐”를 묻는 분위기가 생겼다. 그 틈에서 “순수 자연저능으로 풀었습니다”라는 말이 퍼졌고, 11월 24일 조선일보가 AI 시대 유행어로 정리하며 널리 알려졌다. 남을 깎는 말이 아니라 나부터 낮추며 ‘기계는 안 썼다’고 미리 밝히는 쪽에 가깝다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">자연저능 <span class="rom">JA-YEON-JEO-NEUNG</span></h3>
           <span class="no">33</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -964,12 +1025,13 @@
         <p class="org"><span class="lab">유래</span>2026년 11월 세무사 시험 수석 합격자가 AI로 부정행위를 했다고 자백한 사건 뒤, 이례적인 고득점을 두고 “누구 솜씨냐”를 묻는 분위기가 생겼다. 그 틈에서 “순수 자연저능으로 풀었습니다”라는 말이 퍼졌고, 11월 24일 조선일보가 AI 시대 유행어로 정리하며 널리 알려졌다. 남을 깎는 말이 아니라 나부터 낮추며 ‘기계는 안 썼다’고 미리 밝히는 쪽에 가깝다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="영크크 / 늙크크 YEONG-KEU-KEU ‘영크크’는 젊고 트렌디한 감각, ‘늙크크’는 유행을 못 따라가는 쪽. 나이가 아니라 감각을 가르는 말이라, 40대도 새 밈에 바로 반응하면 영크크고 20대도 “그게 뭐야?” 하면 늙크크다. 늙크크를 회사에서 석방하라. 2026년 보이그룹 코르티스의 곡 ‘YOUNGCREATORCREW(영 크리에이터 크루)’에서 앞글자를 딴 ‘영크크’가 먼저 퍼졌다. 2월 챌린지 영상으로 번진 뒤 “모른다는 것 자체가 영크크하지 않다”는 놀림이 붙으며 반대편 ‘늙크크’가 생겼다. 원곡의 공식 반대말은 ‘올크크(Old Creator Crew)’지만, 더 웃긴 ‘늙크크’가 실제로는 훨씬 많이 쓰인다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="영크크 / 늙크크 YEONG-KEU-KEU ‘영크크’는 젊고 트렌디한 감각, ‘늙크크’는 유행을 못 따라가는 쪽. 나이가 아니라 감각을 가르는 말이라, 40대도 새 밈에 바로 반응하면 영크크고 20대도 “그게 뭐야?” 하면 늙크크다. 늙크크를 회사에서 석방하라. 2026년 보이그룹 코르티스의 곡 ‘YOUNGCREATORCREW(영 크리에이터 크루)’에서 앞글자를 딴 ‘영크크’가 먼저 퍼졌다. 2월 챌린지 영상으로 번진 뒤 “모른다는 것 자체가 영크크하지 않다”는 놀림이 붙으며 반대편 ‘늙크크’가 생겼다. 원곡의 공식 반대말은 ‘올크크(Old Creator Crew)’지만, 더 웃긴 ‘늙크크’가 실제로는 훨씬 많이 쓰인다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">영크크 / 늙크크 <span class="rom">YEONG-KEU-KEU</span></h3>
           <span class="no">34</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2026</span>
         </div>
@@ -981,12 +1043,13 @@
         <p class="org"><span class="lab">유래</span>2026년 보이그룹 코르티스의 곡 ‘YOUNGCREATORCREW(영 크리에이터 크루)’에서 앞글자를 딴 ‘영크크’가 먼저 퍼졌다. 2월 챌린지 영상으로 번진 뒤 “모른다는 것 자체가 영크크하지 않다”는 놀림이 붙으며 반대편 ‘늙크크’가 생겼다. 원곡의 공식 반대말은 ‘올크크(Old Creator Crew)’지만, 더 웃긴 ‘늙크크’가 실제로는 훨씬 많이 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2026" data-text="장원영 JANG WON-YOUNG 마음에 쏙 드는 음식·물건·상태 앞에 붙여 ‘흠잡을 데 없이 좋다’고 칭찬하는 말. ‘완전 장원영 불닭이다’, ‘장원영 말랑이’처럼 쓰고, ‘장원영급’처럼 정도를 재는 말로도 쓴다. 불닭이 촉촉하게 잘 끓여졌네. 이거 완전 장원영 불닭이다. 2026년 9월 무렵 릴스·틱톡 댓글에서 퍼졌다. 비비가 JTBC ‘냉장고를 부탁해’에서 “장원영 당면” 같은 표현을 쓰며 화제가 됐고, 정작 장원영 본인은 검색 결과를 보고 SNS에 “Me?”라고 올리며 더 퍼졌다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2026" data-text="장원영 JANG WON-YOUNG 마음에 쏙 드는 음식·물건·상태 앞에 붙여 ‘흠잡을 데 없이 좋다’고 칭찬하는 말. ‘완전 장원영 불닭이다’, ‘장원영 말랑이’처럼 쓰고, ‘장원영급’처럼 정도를 재는 말로도 쓴다. 불닭이 촉촉하게 잘 끓여졌네. 이거 완전 장원영 불닭이다. 2026년 9월 무렵 릴스·틱톡 댓글에서 퍼졌다. 비비가 JTBC ‘냉장고를 부탁해’에서 “장원영 당면” 같은 표현을 쓰며 화제가 됐고, 정작 장원영 본인은 검색 결과를 보고 SNS에 “Me?”라고 올리며 더 퍼졌다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">장원영 <span class="rom">JANG WON-YOUNG</span></h3>
           <span class="no">35</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2026</span>
         </div>
@@ -998,12 +1061,13 @@
         <p class="org"><span class="lab">유래</span>2026년 9월 무렵 릴스·틱톡 댓글에서 퍼졌다. 비비가 JTBC ‘냉장고를 부탁해’에서 “장원영 당면” 같은 표현을 쓰며 화제가 됐고, 정작 장원영 본인은 검색 결과를 보고 SNS에 “Me?”라고 올리며 더 퍼졌다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2026" data-text="난리자베스 NAN-RI-JA-BE-SE ‘난리’에 영국 여왕 이름 ‘엘리자베스’를 붙인 과장 감탄. 판이 엉망으로 뒤집히거나 정신없이 돌아갈 때 쓴다. 뜻보다 소리의 재미로 붙은 말이라, 좋은 일에 감탄할 때도 ‘감성 난리자베스’처럼 쓴다. 오늘 회의실 완전 난리자베스였어. 2025년 12월 31일 공개된 인스타그램 릴스가 출발점으로 꼽히고, 2026년 1월부터 SNS에서 퍼졌다. 7월 언론의 신조어 해설 코너에 실렸고, 감탄떡볶이 같은 브랜드 광고에도 쓰이며 ‘~자베스’로 변형됐다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2026" data-text="난리자베스 NAN-RI-JA-BE-SE ‘난리’에 영국 여왕 이름 ‘엘리자베스’를 붙인 과장 감탄. 판이 엉망으로 뒤집히거나 정신없이 돌아갈 때 쓴다. 뜻보다 소리의 재미로 붙은 말이라, 좋은 일에 감탄할 때도 ‘감성 난리자베스’처럼 쓴다. 오늘 회의실 완전 난리자베스였어. 2025년 12월 31일 공개된 인스타그램 릴스가 출발점으로 꼽히고, 2026년 1월부터 SNS에서 퍼졌다. 7월 언론의 신조어 해설 코너에 실렸고, 감탄떡볶이 같은 브랜드 광고에도 쓰이며 ‘~자베스’로 변형됐다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">난리자베스 <span class="rom">NAN-RI-JA-BE-SE</span></h3>
           <span class="no">36</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2026</span>
         </div>
@@ -1015,12 +1079,13 @@
         <p class="org"><span class="lab">유래</span>2025년 12월 31일 공개된 인스타그램 릴스가 출발점으로 꼽히고, 2026년 1월부터 SNS에서 퍼졌다. 7월 언론의 신조어 해설 코너에 실렸고, 감탄떡볶이 같은 브랜드 광고에도 쓰이며 ‘~자베스’로 변형됐다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2026" data-text="맥싱 / 모깅 MAXXING / MOGGING 2026년 영어 사전 두 곳이 나란히 올해의 단어로 고른 Z세대 말. 맥싱은 외모·능력처럼 한 분야를 극한까지 끌어올리는 시도(룩스맥싱, 슬립맥싱)이고, 모깅은 옆 사람과 나란히 섰을 때 존재감으로 압도해 상대를 묻히게 하는 것이다. 맥싱이 올리는 과정이라면 모깅은 비교의 결과다. 운동 3개월 하고 룩스맥싱 중인데, 단체 사진에서 모깅당했다. 맥싱은 2010년대 외모 관리 커뮤니티의 ‘룩스맥싱’에서 퍼진 말로, 2026년 10월 25일 딕셔너리닷컴이 올해의 단어로 발표했다. 모깅은 ‘집단 내 알파 남성(AMOG)’에서 나온 말로, 11월 3일 콜린스 사전이 올해의 단어로 골랐다. 콜린스는 모깅 사용량이 1년 사이 210% 늘었다고 밝혔다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2026" data-text="맥싱 / 모깅 MAXXING / MOGGING 2026년 영어 사전 두 곳이 나란히 올해의 단어로 고른 Z세대 말. 맥싱은 외모·능력처럼 한 분야를 극한까지 끌어올리는 시도(룩스맥싱, 슬립맥싱)이고, 모깅은 옆 사람과 나란히 섰을 때 존재감으로 압도해 상대를 묻히게 하는 것이다. 맥싱이 올리는 과정이라면 모깅은 비교의 결과다. 운동 3개월 하고 룩스맥싱 중인데, 단체 사진에서 모깅당했다. 맥싱은 2010년대 외모 관리 커뮤니티의 ‘룩스맥싱’에서 퍼진 말로, 2026년 10월 25일 딕셔너리닷컴이 올해의 단어로 발표했다. 모깅은 ‘집단 내 알파 남성(AMOG)’에서 나온 말로, 11월 3일 콜린스 사전이 올해의 단어로 골랐다. 콜린스는 모깅 사용량이 1년 사이 210% 늘었다고 밝혔다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">맥싱 / 모깅 <span class="rom">MAXXING / MOGGING</span></h3>
           <span class="no">37</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2026</span>
         </div>
@@ -1042,12 +1107,13 @@
         <span class="ycount">18개</span>
       </div>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="앙탈 챌린지 ANG-TAL 노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지. 퇴근하고 앙탈 챌린지 세 번 찍었다. 귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="앙탈 챌린지 ANG-TAL 노래에 맞춰 입을 내밀고 눈을 찡그리는 과장된 표정을 따라 하는 댄스 챌린지. 퇴근하고 앙탈 챌린지 세 번 찍었다. 귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">앙탈 챌린지 <span class="rom">ANG-TAL</span></h3>
           <span class="no">38</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1059,12 +1125,13 @@
         <p class="org"><span class="lab">유래</span>귀여운 척하는 표정 연기가 밈이 되면서 챌린지 형식으로 번졌다. 동작이 어려운 대신 표정이 관건이라, 잘할수록 웃기고 못할수록 더 웃긴 구조다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="6 7 (식스 세븐) SIX SEVEN 뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다. 뭐가 그렇게 신나? 식스 세븐! 래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="6 7 (식스 세븐) SIX SEVEN 뜻이 없는 숫자 추임새. 손동작과 함께 감탄사처럼 외친다. 뭐가 그렇게 신나? 식스 세븐! 래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">6 7 (식스 세븐) <span class="rom">SIX SEVEN</span></h3>
           <span class="no">39</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1076,12 +1143,13 @@
         <p class="org"><span class="lab">유래</span>래퍼 스크릴라의 곡 ‘Doot Doot (6 7)’ 가사에서 퍼졌고, 2025년 영어 사전의 올해의 단어로 뽑히며 전 세계로 번졌다. “무슨 뜻이냐”고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙이다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="이탈리안 브레인롯 ITALIAN BRAINROT AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열. 조카가 트랄랄레로 트랄랄라만 하루 종일 불러. 운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="이탈리안 브레인롯 ITALIAN BRAINROT AI로 만든 기괴한 캐릭터와 이탈리아어처럼 들리는 엉터리 음성을 붙인 숏폼 밈 계열. 조카가 트랄랄레로 트랄랄라만 하루 종일 불러. 운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">이탈리안 브레인롯 <span class="rom">ITALIAN BRAINROT</span></h3>
           <span class="no">40</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1093,12 +1161,13 @@
         <p class="org"><span class="lab">유래</span>운동화를 신은 상어 같은 캐릭터가 대표적이다. 짧은 영상이 뇌를 녹이는 ‘브레인롯’ 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어진다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="오츠카레 섬머 OTSUKARE SUMMER 여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증. 8월 정산. 오츠카레 섬머 🌊 일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="오츠카레 섬머 OTSUKARE SUMMER 여름이 끝날 때 ‘여름 한 철 수고했다’는 뜻으로 여름 사진을 모아 올리는 마무리 인증. 8월 정산. 오츠카레 섬머 🌊 일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">오츠카레 섬머 <span class="rom">OTSUKARE SUMMER</span></h3>
           <span class="no">41</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1110,12 +1179,13 @@
         <p class="org"><span class="lab">유래</span>일본어 ‘오츠카레사마(수고하셨습니다)’에 summer를 붙였다. 계절이 끝나는 시점에 그 계절을 정리하는 인증 문화가 하나의 밈이 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="test" data-year="2025" data-text="에겐남 · 테토녀 EGEN · TETO 에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류. 나는 계획 세우는 테토녀, 쟤는 감성 에겐남. MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2025" data-text="에겐남 · 테토녀 EGEN · TETO 에스트로겐(섬세·다정)과 테스토스테론(적극·직진) 이미지로 성향을 나누는 4분류. 나는 계획 세우는 테토녀, 쟤는 감성 에겐남. MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다. 성향·테스트 신조어">
         <div class="meme-head">
           <h3 class="meme-title">에겐남 · 테토녀 <span class="rom">EGEN · TETO</span></h3>
           <span class="no">42</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2025</span>
         </div>
@@ -1127,12 +1197,13 @@
         <p class="org"><span class="lab">유래</span>MBTI가 식상해진 자리에 호르몬 이름을 빌려온 분류가 들어왔다. 에겐남·에겐녀·테토남·테토녀 네 칸으로 단순해서 대화 소재로 쓰기 좋다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2025" data-text="도파민 쇼핑 DOPAMINE SHOPPING 필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비. 스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어. 숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2025" data-text="도파민 쇼핑 DOPAMINE SHOPPING 필요해서가 아니라 기분 전환을 위해 즉흥적으로 결제하는 소비. 스트레스 받아서 도파민 쇼핑으로 양말 다섯 켤레 샀어. 숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">도파민 쇼핑 <span class="rom">DOPAMINE SHOPPING</span></h3>
           <span class="no">43</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
         </div>
@@ -1144,12 +1215,13 @@
         <p class="org"><span class="lab">유래</span>숏폼을 넘기듯 물건을 담고 결제하는 흐름을 자극성 보상에 빗댄 말. 사고 나서 후회하는 ‘텅장’ 이야기와 세트로 등장한다. 결제 직전의 설렘과 도착한 뒤의 무덤덤함이 이 밈의 단골 소재다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2025" data-text="저속노화 SLOW AGING 혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드. 밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작. 2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2025" data-text="저속노화 SLOW AGING 혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 관리 키워드. 밥은 천천히, 디저트는 밥 뒤에. 저속노화 시작. 2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">저속노화 <span class="rom">SLOW AGING</span></h3>
           <span class="no">44</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
         </div>
@@ -1161,12 +1233,13 @@
         <p class="org"><span class="lab">유래</span>2030세대의 건강 관리가 ‘다이어트’에서 ‘노화 속도’로 옮겨가며 퍼졌다. 끊는 것보다 순서와 속도를 바꾸는 쪽을 강조해서, 식단을 완전히 포기하지 않아도 되는 점이 확산에 유리했다.</p>
       </article>
 
-      <article class="meme" data-cat="life" data-year="2025" data-text="텍스트힙 TEXT HIP 책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다. 요즘 가방에 항상 책. 텍스트힙이라 불러도 되나. 독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다. 소비·라이프">
+      <article class="meme" data-cat="life" data-year="2025" data-text="텍스트힙 TEXT HIP 책 읽기와 글쓰기가 멋있는 취향이 된 현상. ‘책꾸(책 꾸미기)’도 여기서 나왔다. 요즘 가방에 항상 책. 텍스트힙이라 불러도 되나. 독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다. 소비·라이프 신조어">
         <div class="meme-head">
           <h3 class="meme-title">텍스트힙 <span class="rom">TEXT HIP</span></h3>
           <span class="no">45</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat life">소비·라이프</span>
           <span class="badge era">2025</span>
         </div>
@@ -1178,12 +1251,13 @@
         <p class="org"><span class="lab">유래</span>독서가 인증 가능한 취향으로 소비되면서 생겼다. 다만 읽는 것보다 읽는 모습을 찍는 쪽으로 흐르는 부작용도 같이 이야기된다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="영포티 YOUNG FORTY 원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다. 그 모자에 그 후드티는 좀 영포티 같은데. 2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="영포티 YOUNG FORTY 원래는 젊게 사는 40대. 지금은 눈치 없이 젊어 보이려는 사람을 꼬집을 때 더 많이 쓴다. 그 모자에 그 후드티는 좀 영포티 같은데. 2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">영포티 <span class="rom">YOUNG FORTY</span></h3>
           <span class="no">46</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1195,12 +1269,13 @@
         <p class="org"><span class="lab">유래</span>2025년 하반기부터 확산했고, ‘나잇값’ 논쟁이 붙으면서 칭찬에서 조롱으로 기울었다. 같은 단어의 뜻이 몇 해 만에 뒤집힌 사례로, 지금은 쓰는 자리에 따라 해석이 크게 갈린다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="프로 눈치캥 PRO-NUNCHI-KAENG 부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나. 월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥. 생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="프로 눈치캥 PRO-NUNCHI-KAENG 부모 집에 얹혀살면서 눈치만 보며 지내는 유형. 캥거루족의 3단 변형 중 하나. 월세는커녕 생활비도 안 내고 사니 나는 프로 눈치캥. 생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">프로 눈치캥 <span class="rom">PRO-NUNCHI-KAENG</span></h3>
           <span class="no">47</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1212,12 +1287,13 @@
         <p class="org"><span class="lab">유래</span>생활비를 내는 ‘유료캥’, 용돈을 받는 ‘블루투스캥’, 눈치만 보는 ‘프로 눈치캥’으로 갈라졌다. 원형인 캥거루족을 알아야 단계가 읽히는 구조다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="포기하겠습니다 → 역시 하겠습니다 GIVE UP 고민 끝에 “포기하겠습니다”라고 보냈다가 1분 만에 “역시 하겠습니다”로 번복하는 밈. 면접 포기하겠습니다… 아니 역시 보겠습니다. 취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="포기하겠습니다 → 역시 하겠습니다 GIVE UP 고민 끝에 “포기하겠습니다”라고 보냈다가 1분 만에 “역시 하겠습니다”로 번복하는 밈. 면접 포기하겠습니다… 아니 역시 보겠습니다. 취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">포기하겠습니다 → 역시 하겠습니다 <span class="rom">GIVE UP</span></h3>
           <span class="no">48</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1229,12 +1305,13 @@
         <p class="org"><span class="lab">유래</span>취업 커뮤니티에 올라온 실제 문자 캡처에서 시작됐다. 망설임이 짧은 시간에 두 번 뒤집히는 모양 자체가 웃겨서, 지원·약속·다이어트 등 어떤 상황에도 이식됐다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="AI 슬롭 AI SLOP AI가 인터넷에 무분별하게 찍어낸 저품질 콘텐츠. 이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네. 음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="AI 슬롭 AI SLOP AI가 인터넷에 무분별하게 찍어낸 저품질 콘텐츠. 이 영상 알고리즘이 왜 이래. AI 슬롭만 나오네. 음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">AI 슬롭 <span class="rom">AI SLOP</span></h3>
           <span class="no">49</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1246,12 +1323,13 @@
         <p class="org"><span class="lab">유래</span>음식물 찌꺼기를 뜻하는 slop에서 왔다. AI가 만든 이미지·영상·글이 넘치면서 ‘양은 많고 질은 낮은 것’을 부르는 말로 굳었다. 슬롭을 걸러 내는 것 자체가 요즘의 읽기 능력이 됐다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="매끈매끈하다 (형용사 암기송) MAEK-KKEUN 카니가 한국어 형용사를 외우려고 만든 즉석 랩. ‘매끈매끈하다 매끈매끈한’ 가락에 아무 형용사나 바꿔 넣어 부르는 챌린지가 됐다. 발표 자료 표지가 매끈매끈하다, 매끈매끈한. 2025년 11월 MBC 웹예능 ‘카니를 찾아서’에서 프랑스 출신 안무가 카니가 ‘매끈매끈하다·울퉁불퉁하다·평평하다’를 리듬과 안무로 외운 장면에서 시작됐다. 샤이니 키를 비롯해 트와이스·르세라핌 등이 챌린지에 참여했고, 수능을 앞두고 퍼져 ‘수능 금지곡’이라는 별명이 붙었다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="매끈매끈하다 (형용사 암기송) MAEK-KKEUN 카니가 한국어 형용사를 외우려고 만든 즉석 랩. ‘매끈매끈하다 매끈매끈한’ 가락에 아무 형용사나 바꿔 넣어 부르는 챌린지가 됐다. 발표 자료 표지가 매끈매끈하다, 매끈매끈한. 2025년 11월 MBC 웹예능 ‘카니를 찾아서’에서 프랑스 출신 안무가 카니가 ‘매끈매끈하다·울퉁불퉁하다·평평하다’를 리듬과 안무로 외운 장면에서 시작됐다. 샤이니 키를 비롯해 트와이스·르세라핌 등이 챌린지에 참여했고, 수능을 앞두고 퍼져 ‘수능 금지곡’이라는 별명이 붙었다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">매끈매끈하다 (형용사 암기송) <span class="rom">MAEK-KKEUN</span></h3>
           <span class="no">50</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1263,12 +1341,13 @@
         <p class="org"><span class="lab">유래</span>2025년 11월 MBC 웹예능 ‘카니를 찾아서’에서 프랑스 출신 안무가 카니가 ‘매끈매끈하다·울퉁불퉁하다·평평하다’를 리듬과 안무로 외운 장면에서 시작됐다. 샤이니 키를 비롯해 트와이스·르세라핌 등이 챌린지에 참여했고, 수능을 앞두고 퍼져 ‘수능 금지곡’이라는 별명이 붙었다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2025" data-text="허거덩거덩스 HEO-GEO-DEONG ‘헉’을 길게 늘인 감탄사. 예상 못 한 일에 놀라거나 어이없을 때, 상황을 설명하지 않고 감정만 던진다. 마감이 하루 앞당겨졌다고? 리얼 허거덩거덩스한 상황. 2025년 2월 인스타그램 계정 ‘잇츠쿨띵’이 팔짱 낀 남성 사진에 ‘리얼 허거덩거덩스한 상황’이라는 문구를 붙인 게시물에서 시작됐다. 뒤의 ‘-스’는 뜻이 없어서 어디에나 붙일 수 있었고, 뉴진스·카리나 등이 쓰면서 빠르게 퍼졌다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2025" data-text="허거덩거덩스 HEO-GEO-DEONG ‘헉’을 길게 늘인 감탄사. 예상 못 한 일에 놀라거나 어이없을 때, 상황을 설명하지 않고 감정만 던진다. 마감이 하루 앞당겨졌다고? 리얼 허거덩거덩스한 상황. 2025년 2월 인스타그램 계정 ‘잇츠쿨띵’이 팔짱 낀 남성 사진에 ‘리얼 허거덩거덩스한 상황’이라는 문구를 붙인 게시물에서 시작됐다. 뒤의 ‘-스’는 뜻이 없어서 어디에나 붙일 수 있었고, 뉴진스·카리나 등이 쓰면서 빠르게 퍼졌다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">허거덩거덩스 <span class="rom">HEO-GEO-DEONG</span></h3>
           <span class="no">51</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2025</span>
         </div>
@@ -1280,12 +1359,13 @@
         <p class="org"><span class="lab">유래</span>2025년 2월 인스타그램 계정 ‘잇츠쿨띵’이 팔짱 낀 남성 사진에 ‘리얼 허거덩거덩스한 상황’이라는 문구를 붙인 게시물에서 시작됐다. 뒤의 ‘-스’는 뜻이 없어서 어디에나 붙일 수 있었고, 뉴진스·카리나 등이 쓰면서 빠르게 퍼졌다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="이건 첫 번째 레슨 (Thank U) FIRST LESSON 유노윤호의 ‘Thank U’ 첫 가사. 진지한 말투로 인생 교훈을 늘어놓거나, ‘이건 n번째 레슨’으로 바꿔 상황을 정리할 때 쓴다. 이건 첫 번째 레슨, 월요일엔 커피를 먼저 산다. 2021년 유노윤호 미니 2집 ‘NOIR’의 타이틀곡 ‘Thank U’가 2025년 여름 다시 주목받았다. 음악 유튜버 룩삼이 뮤직비디오를 보고 웃음을 터뜨린 리액션이 퍼지면서 가사가 밈이 됐고, 유노윤호가 라이즈와 함께 ‘레슨 완료’ 챌린지를 찍어 1000만 뷰를 넘겼다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="이건 첫 번째 레슨 (Thank U) FIRST LESSON 유노윤호의 ‘Thank U’ 첫 가사. 진지한 말투로 인생 교훈을 늘어놓거나, ‘이건 n번째 레슨’으로 바꿔 상황을 정리할 때 쓴다. 이건 첫 번째 레슨, 월요일엔 커피를 먼저 산다. 2021년 유노윤호 미니 2집 ‘NOIR’의 타이틀곡 ‘Thank U’가 2025년 여름 다시 주목받았다. 음악 유튜버 룩삼이 뮤직비디오를 보고 웃음을 터뜨린 리액션이 퍼지면서 가사가 밈이 됐고, 유노윤호가 라이즈와 함께 ‘레슨 완료’ 챌린지를 찍어 1000만 뷰를 넘겼다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">이건 첫 번째 레슨 (Thank U) <span class="rom">FIRST LESSON</span></h3>
           <span class="no">52</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1297,12 +1377,13 @@
         <p class="org"><span class="lab">유래</span>2021년 유노윤호 미니 2집 ‘NOIR’의 타이틀곡 ‘Thank U’가 2025년 여름 다시 주목받았다. 음악 유튜버 룩삼이 뮤직비디오를 보고 웃음을 터뜨린 리액션이 퍼지면서 가사가 밈이 됐고, 유노윤호가 라이즈와 함께 ‘레슨 완료’ 챌린지를 찍어 1000만 뷰를 넘겼다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2025" data-text="햄북스딱스 햄부기온앤온 HAM-BUK 햄버거를 ‘햄부기’로 바꿔 부르는 데서 시작해, 비슷한 발음의 말을 끝없이 이어 붙인 주문 문장. 뜻은 없고 소리로 웃긴다. 햄부기햄북 햄북어 햄북스딱스 함부르크햄부가우가 햄부기온앤온을 차려오거라. 2024년 여름 ‘친구가 햄버거를 자꾸 햄부기라고 불러서 짜증 난다’는 커뮤니티 글에서 시작됐다. 글쓴이가 결국 자기도 햄부기라고 말하게 됐다는 반전이 웃음을 샀고, X에서 함부르크·부가티 같은 비슷한 소리를 붙인 긴 주문으로 늘어났다. 2025년 2월 사극 투로 읽는 낭독 영상과 함께 정점을 찍었다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2025" data-text="햄북스딱스 햄부기온앤온 HAM-BUK 햄버거를 ‘햄부기’로 바꿔 부르는 데서 시작해, 비슷한 발음의 말을 끝없이 이어 붙인 주문 문장. 뜻은 없고 소리로 웃긴다. 햄부기햄북 햄북어 햄북스딱스 함부르크햄부가우가 햄부기온앤온을 차려오거라. 2024년 여름 ‘친구가 햄버거를 자꾸 햄부기라고 불러서 짜증 난다’는 커뮤니티 글에서 시작됐다. 글쓴이가 결국 자기도 햄부기라고 말하게 됐다는 반전이 웃음을 샀고, X에서 함부르크·부가티 같은 비슷한 소리를 붙인 긴 주문으로 늘어났다. 2025년 2월 사극 투로 읽는 낭독 영상과 함께 정점을 찍었다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">햄북스딱스 햄부기온앤온 <span class="rom">HAM-BUK</span></h3>
           <span class="no">53</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2025</span>
         </div>
@@ -1314,12 +1395,13 @@
         <p class="org"><span class="lab">유래</span>2024년 여름 ‘친구가 햄버거를 자꾸 햄부기라고 불러서 짜증 난다’는 커뮤니티 글에서 시작됐다. 글쓴이가 결국 자기도 햄부기라고 말하게 됐다는 반전이 웃음을 샀고, X에서 함부르크·부가티 같은 비슷한 소리를 붙인 긴 주문으로 늘어났다. 2025년 2월 사극 투로 읽는 낭독 영상과 함께 정점을 찍었다.</p>
       </article>
 
-      <article class="meme" data-cat="short" data-year="2025" data-text="나니가스키~? (초코민트보다 당신) NANI-GA-SUKI 일본어 ‘나니가 스키?(뭘 좋아해?)’에 ‘초코민트보다 너’라고 답하는 주고받기. 좋아하는 것을 빗대 고백하는 립싱크 챌린지다. 하이! 나니가스키? 초코민트보다… 너. 러브라이브! 시리즈 유닛 AiScReam이 2025년 1월 낸 ‘아이♡스크림!’의 한 구절에서 시작됐다. 루비·아유무·시키가 각자 좋아하는 아이스크림 맛보다 ‘당신’을 더 좋아한다고 답하는 구성이 틱톡 립싱크로 번졌고, 한국에서는 2025년 4월 스포티파이 바이럴 차트 1위에 올랐다. 숏폼·챌린지">
+      <article class="meme" data-cat="short" data-year="2025" data-text="나니가스키~? (초코민트보다 당신) NANI-GA-SUKI 일본어 ‘나니가 스키?(뭘 좋아해?)’에 ‘초코민트보다 너’라고 답하는 주고받기. 좋아하는 것을 빗대 고백하는 립싱크 챌린지다. 하이! 나니가스키? 초코민트보다… 너. 러브라이브! 시리즈 유닛 AiScReam이 2025년 1월 낸 ‘아이♡스크림!’의 한 구절에서 시작됐다. 루비·아유무·시키가 각자 좋아하는 아이스크림 맛보다 ‘당신’을 더 좋아한다고 답하는 구성이 틱톡 립싱크로 번졌고, 한국에서는 2025년 4월 스포티파이 바이럴 차트 1위에 올랐다. 숏폼·챌린지 밈">
         <div class="meme-head">
           <h3 class="meme-title">나니가스키~? (초코민트보다 당신) <span class="rom">NANI-GA-SUKI</span></h3>
           <span class="no">54</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat short">숏폼·챌린지</span>
           <span class="badge era">2025</span>
         </div>
@@ -1331,12 +1413,13 @@
         <p class="org"><span class="lab">유래</span>러브라이브! 시리즈 유닛 AiScReam이 2025년 1월 낸 ‘아이♡스크림!’의 한 구절에서 시작됐다. 루비·아유무·시키가 각자 좋아하는 아이스크림 맛보다 ‘당신’을 더 좋아한다고 답하는 구성이 틱톡 립싱크로 번졌고, 한국에서는 2025년 4월 스포티파이 바이럴 차트 1위에 올랐다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="2025" data-text="감다살 / 감다죽 GAM-DA-SAL ‘감이 다 살았다 / 감이 다 죽었다’의 줄임말. 센스와 분위기가 살아 있는 결과물에는 감다살, 아쉬운 쪽에는 감다죽을 쓴다. 이번 무대 연출은 진짜 감다살이야. ‘감 좋네’, ‘감 떨어졌다’처럼 오래 쓰던 표현을 세 글자로 줄인 말이다. 2025년 3월 K팝 업계가 소속사의 기획을 평가하는 말로 다루면서 널리 퍼졌고, 이후 옷차림·사진·기획처럼 정답이 없는 영역의 칭찬으로 쓰임이 넓어졌다. 반대말은 감다죽, 더 센 말은 감다뒤다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="2025" data-text="감다살 / 감다죽 GAM-DA-SAL ‘감이 다 살았다 / 감이 다 죽었다’의 줄임말. 센스와 분위기가 살아 있는 결과물에는 감다살, 아쉬운 쪽에는 감다죽을 쓴다. 이번 무대 연출은 진짜 감다살이야. ‘감 좋네’, ‘감 떨어졌다’처럼 오래 쓰던 표현을 세 글자로 줄인 말이다. 2025년 3월 K팝 업계가 소속사의 기획을 평가하는 말로 다루면서 널리 퍼졌고, 이후 옷차림·사진·기획처럼 정답이 없는 영역의 칭찬으로 쓰임이 넓어졌다. 반대말은 감다죽, 더 센 말은 감다뒤다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">감다살 / 감다죽 <span class="rom">GAM-DA-SAL</span></h3>
           <span class="no">55</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2025</span>
         </div>
@@ -1358,12 +1441,13 @@
         <span class="ycount">2개</span>
       </div>
 
-      <article class="meme" data-cat="test" data-year="2024" data-text="럭키비키 (원영적 사고) LUCKY VICKY 어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?” 버스 놓쳤는데 노을 봤어. 럭키비키. 아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다. 성향·테스트">
+      <article class="meme" data-cat="test" data-year="2024" data-text="럭키비키 (원영적 사고) LUCKY VICKY 어떤 상황에서도 좋은 쪽으로 해석하는 긍정 사고. “완전 럭키비키잖아?” 버스 놓쳤는데 노을 봤어. 럭키비키. 아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다. 성향·테스트 신조어">
         <div class="meme-head">
           <h3 class="meme-title">럭키비키 (원영적 사고) <span class="rom">LUCKY VICKY</span></h3>
           <span class="no">56</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat test">성향·테스트</span>
           <span class="badge era">2024</span>
         </div>
@@ -1375,12 +1459,13 @@
         <p class="org"><span class="lab">유래</span>아이브 장원영의 영어 이름 비키(Vicky)와 럭키를 합친 말에서 시작됐다. 억지로 밝히는 것이 아니라, 이미 벌어진 일에서 괜찮은 부분을 찾는 쪽에 가깝다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="2024" data-text="칠가이 CHILL GUY 선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈. 마감이 내일인데 나는 칠가이 모드. 미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="2024" data-text="칠가이 CHILL GUY 선글라스를 쓰고 주머니에 손을 넣은 채 ‘별일 아니야’ 표정을 짓는 강아지 캐릭터 밈. 마감이 내일인데 나는 칠가이 모드. 미국 일러스트레이터가 그린 캐릭터가 2024년 전 세계로 퍼졌다. 여유롭게 넘기라는 태도를 대신하는 그림이라, 말보다 짤로 먼저 쓰인다. 실제로 여유로운 것과 여유로운 척하는 것 사이에서 쓰인다. 커뮤니티·X 밈">
         <div class="meme-head">
           <h3 class="meme-title">칠가이 <span class="rom">CHILL GUY</span></h3>
           <span class="no">57</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-meme">밈</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2024</span>
         </div>
@@ -1402,12 +1487,13 @@
         <span class="ycount">11개</span>
       </div>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="느좋 NEU-JOT ‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다. 이 카페 조명이랑 음악 조합 완전 느좋이야. 긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="느좋 NEU-JOT ‘느낌 좋다’의 줄임말. 예쁘다·맛있다처럼 대상을 평가하기보다, 그 장면의 분위기가 마음에 든다는 쪽에 가깝다. 이 카페 조명이랑 음악 조합 완전 느좋이야. 긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">느좋 <span class="rom">NEU-JOT</span></h3>
           <span class="no">58</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2023~</span>
         </div>
@@ -1419,12 +1505,13 @@
         <p class="org"><span class="lab">유래</span>긴 감상을 두 글자로 줄이려는 SNS 말투에서 자리 잡았다. 사진과 영상으로 장면을 먼저 보는 습관이 퍼지면서, 무엇이 좋은지 말하지 않고도 통하는 감탄이 자연스러워졌다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="오운완 O-UN-WAN ‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다. 새벽 러닝 5km 끝. 오운완 ✅ 운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="오운완 O-UN-WAN ‘오늘 운동 완료’. 헬스·러닝·수영 등 그날의 운동을 마쳤다는 인증에 붙인다. 새벽 러닝 5km 끝. 오운완 ✅ 운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">오운완 <span class="rom">O-UN-WAN</span></h3>
           <span class="no">59</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
         </div>
@@ -1436,12 +1523,13 @@
         <p class="org"><span class="lab">유래</span>운동 인증 문화가 커지면서 ‘오늘 운동 완료’의 앞 글자만 딴 태그로 굳었다. 같은 방식으로 ‘오공완(오늘 공부 완료)’ 같은 변형이 계속 만들어지고 있다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="점메추 JEOM-ME-CHU ‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말. 12시인데 다들 점메추 좀. 급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="점메추 JEOM-ME-CHU ‘점심 메뉴 추천’. 회사·학교 단톡방에서 메뉴를 못 정했을 때 던지는 말. 12시인데 다들 점메추 좀. 급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">점메추 <span class="rom">JEOM-ME-CHU</span></h3>
           <span class="no">60</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2019~</span>
         </div>
@@ -1453,12 +1541,13 @@
         <p class="org"><span class="lab">유래</span>급식·구내식당 메뉴를 묻던 말이 줄었다. 저녁은 ‘저메추’, 아침은 ‘아메추’로 같은 방식이 이어진다. 정작 추천은 잘 안 해 준다는 것이 이 말의 농담 포인트다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="캘박 KAEL-BAK ‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻. 다음 주 토요일 2시, 방금 캘박했어. ‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="캘박 KAEL-BAK ‘캘린더 박제’. 약속이나 할 일을 정하자마자 캘린더에 고정해 둔다는 뜻. 다음 주 토요일 2시, 방금 캘박했어. ‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">캘박 <span class="rom">KAEL-BAK</span></h3>
           <span class="no">61</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
         </div>
@@ -1470,12 +1559,13 @@
         <p class="org"><span class="lab">유래</span>‘박제’가 원래 표본을 그대로 보존한다는 뜻인데, 온라인에서 ‘지워지지 않게 남긴다’는 의미로 확장됐다. 캘박은 그중에서도 잊지 않게 미리 못 박아 둔다는 쪽이다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="갓생 GAT-SAENG God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다. 6시 기상, 운동, 독서까지. 오늘도 갓생 살았다. 자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="갓생 GAT-SAENG God과 인생을 합친 말. 계획을 세우고 부지런히 사는 모범적인 루틴을 뜻한다. 6시 기상, 운동, 독서까지. 오늘도 갓생 살았다. 자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">갓생 <span class="rom">GAT-SAENG</span></h3>
           <span class="no">62</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2021~</span>
         </div>
@@ -1487,12 +1577,13 @@
         <p class="org"><span class="lab">유래</span>자기계발 콘텐츠가 유행하던 시기에 ‘갓’을 붙여 강조하는 말투에서 나왔다. 루틴이 무너진 날은 스스로 ‘갓생 실패’라고 적는다. 목표가 높을수록 자조도 같이 커지는 구조다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="추구미 CHU-GU-MI ‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다. 깔끔한 셔츠에 슬랙스, 요즘 내 추구미야. ‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="추구미 CHU-GU-MI ‘추구하는 미(美)’. 내가 닮고 싶은 이미지나 스타일을 가리킨다. 깔끔한 셔츠에 슬랙스, 요즘 내 추구미야. ‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">추구미 <span class="rom">CHU-GU-MI</span></h3>
           <span class="no">63</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2022~</span>
         </div>
@@ -1504,12 +1595,13 @@
         <p class="org"><span class="lab">유래</span>‘취향’이 무엇을 좋아하는지를 말한다면, ‘추구미’는 어떤 사람이 되고 싶은지를 말한다. 옷과 머리, 말투까지 한 묶음으로 자기 이미지를 규정하는 단어로 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="분좋카 BUN-JOT-KA ‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳. 오늘은 조용한 분좋카에서 책 읽으려고. 공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="분좋카 BUN-JOT-KA ‘분위기 좋은 카페’. 커피 맛보다 조명·음악·창가 자리까지 함께 보는 곳. 오늘은 조용한 분좋카에서 책 읽으려고. 공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">분좋카 <span class="rom">BUN-JOT-KA</span></h3>
           <span class="no">64</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2022~</span>
         </div>
@@ -1521,12 +1613,13 @@
         <p class="org"><span class="lab">유래</span>공간을 사진으로 먼저 소비하는 습관이 퍼지면서 생겼다. ‘맛집’ 대신 ‘사진 찍기 좋은 곳’을 찾는 검색이 늘어난 것과 같은 흐름이다. 파생어로 분좋숍, 분좋바도 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="완내스 WAN-NAE-SE ‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다. 이 바지 핏 완내스인데? ‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="완내스 WAN-NAE-SE ‘완전 내 스타일’. 물건이나 사람이 취향에 딱 맞을 때 쓴다. 이 바지 핏 완내스인데? ‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">완내스 <span class="rom">WAN-NAE-SE</span></h3>
           <span class="no">65</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2019~</span>
         </div>
@@ -1538,12 +1631,13 @@
         <p class="org"><span class="lab">유래</span>‘완전 내 스타일’에서 앞 글자만 남겨 줄인 말. 줄임말이 다시 문장처럼 길게 늘어나 원문으로 돌아가 쓰이기도 하는, 몇 안 되는 왕복 사례다.</p>
       </article>
 
-      <article class="meme" data-cat="daily" data-year="old" data-text="딜룰루 DIL-LUL-LU 영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다. 그 사람이 나한테 인사했다? 딜룰루 가동한다. 영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다. 일상·줄임말">
+      <article class="meme" data-cat="daily" data-year="old" data-text="딜룰루 DIL-LUL-LU 영어 delusional(망상적인)을 줄인 말. 현실성 없는 상상이나 기대를 즐길 때 쓴다. 그 사람이 나한테 인사했다? 딜룰루 가동한다. 영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다. 일상·줄임말 신조어">
         <div class="meme-head">
           <h3 class="meme-title">딜룰루 <span class="rom">DIL-LUL-LU</span></h3>
           <span class="no">66</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat daily">일상·줄임말</span>
           <span class="badge era">2023~</span>
         </div>
@@ -1555,12 +1649,13 @@
         <p class="org"><span class="lab">유래</span>영어권 숏폼에서 ‘delulu is the solulu(망상이 해답)’라는 문장으로 퍼졌다. 한국에서는 자기를 비하하기보다, 망상인 걸 알면서 잠깐 즐기겠다는 뉘앙스로 쓰인다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="old" data-text="스불재 SEU-BUL-JAE ‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학. 새벽 3시까지 정리하다니. 이게 바로 스불재. 게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="old" data-text="스불재 SEU-BUL-JAE ‘스스로 불러온 재앙’. 내가 벌인 일 때문에 내가 고생할 때 쓰는 자학. 새벽 3시까지 정리하다니. 이게 바로 스불재. 게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">스불재 <span class="rom">SEU-BUL-JAE</span></h3>
           <span class="no">67</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2020~</span>
         </div>
@@ -1572,12 +1667,13 @@
         <p class="org"><span class="lab">유래</span>게시판에서 시작된 축약형이 커뮤니티를 거치며 굳었다. 남 탓을 하지 않는다는 점에서 책임 회피와는 반대되는 웃음이다. ‘스불재’라고 적는 순간 이미 상황을 인정한 셈이 된다.</p>
       </article>
 
-      <article class="meme" data-cat="comm" data-year="old" data-text="맑눈광 MAEK-NUN-GWANG ‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람. 맑은 눈으로 12시간 코딩하네. 완전 맑눈광. 커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다. 커뮤니티·X">
+      <article class="meme" data-cat="comm" data-year="old" data-text="맑눈광 MAEK-NUN-GWANG ‘맑은 눈의 광인’. 겉은 순하고 해맑은데 하는 일은 집요하거나 과한 사람. 맑은 눈으로 12시간 코딩하네. 완전 맑눈광. 커뮤니티에서 반려동물 사진에 붙이던 표현이 사람에게 옮겨갔다. 겉모습과 행동의 간격을 웃음으로 잡는 말이라, 칭찬인지 놀림인지 경계에 걸쳐 있다. 커뮤니티·X 신조어">
         <div class="meme-head">
           <h3 class="meme-title">맑눈광 <span class="rom">MAEK-NUN-GWANG</span></h3>
           <span class="no">68</span>
         </div>
         <div class="badges">
+          <span class="badge kind k-slang">신조어</span>
           <span class="badge cat comm">커뮤니티·X</span>
           <span class="badge era">2023~</span>
         </div>
