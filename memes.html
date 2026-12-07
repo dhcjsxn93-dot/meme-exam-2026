@@ -46,14 +46,7 @@
     --c-life-bg: rgba(15, 122, 70, 0.11);
     --c-comm: #a05c00;
     --c-comm-bg: rgba(160, 92, 0, 0.12);
-    --k-slang: #4338ca;
-    --k-slang-bg: rgba(67, 56, 202, 0.09);
-    --k-meme: #b01c68;
-    --k-meme-bg: rgba(176, 28, 104, 0.09);
-    --k-food: #b45309;
-    --k-food-bg: rgba(180, 83, 9, 0.10);
-    --k-item: #0f766e;
-    --k-item-bg: rgba(15, 118, 110, 0.10);
+    --k-chip: rgba(23, 23, 23, 0.045);
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -78,14 +71,7 @@
       --c-life-bg: rgba(88, 214, 155, 0.15);
       --c-comm: #f0b95e;
       --c-comm-bg: rgba(240, 185, 94, 0.15);
-      --k-slang: #a5b4fc;
-      --k-slang-bg: rgba(165, 180, 252, 0.14);
-      --k-meme: #f9a8d4;
-      --k-meme-bg: rgba(249, 168, 212, 0.14);
-      --k-food: #fcd34d;
-      --k-food-bg: rgba(252, 211, 77, 0.14);
-      --k-item: #5eead4;
-      --k-item-bg: rgba(94, 234, 212, 0.14);
+      --k-chip: rgba(255, 255, 255, 0.05);
       --fig-bg: #efe9da;
     }
   }
@@ -250,15 +236,16 @@
   .badge.era { color: var(--muted); background: transparent; border: 1px solid var(--line); padding: 2px 6px; }
   .badge.kind {
     display: inline-flex; align-items: center; gap: 4px;
-    background: transparent; border: 1px solid currentColor; padding: 2px 7px 2px 6px;
+    color: var(--ink); background: var(--k-chip); border: 1px solid var(--line);
+    padding: 2px 7px 2px 6px;
   }
   .badge.kind::before {
-    content: ""; width: 4px; height: 4px; border-radius: 50%; background: currentColor; flex: none;
+    content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--k-dot); flex: none;
   }
-  .badge.kind.k-slang { color: var(--k-slang); background: var(--k-slang-bg); }
-  .badge.kind.k-meme { color: var(--k-meme); background: var(--k-meme-bg); }
-  .badge.kind.k-food { color: var(--k-food); background: var(--k-food-bg); }
-  .badge.kind.k-item { color: var(--k-item); background: var(--k-item-bg); }
+  .badge.kind.k-slang { --k-dot: #4f46e5; }
+  .badge.kind.k-meme { --k-dot: #d6247a; }
+  .badge.kind.k-food { --k-dot: #d97706; }
+  .badge.kind.k-item { --k-dot: #0d9488; }
   .meme-fig {
     display: flex; align-items: center; justify-content: center;
     height: 176px; margin: 0 0 12px; overflow: hidden;
