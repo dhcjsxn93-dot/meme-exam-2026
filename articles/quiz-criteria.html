@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko" id="top">
+<head>
+<meta charset="UTF-8" />
+<meta name="google-adsense-account" content="ca-pub-5411865740645835">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5411865740645835"
+     crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<title>밈 능력고사는 어떻게 출제되는가 — 50문항 설계 기준 - 밈밈 연구소</title>
+<meta name="description" content="5단계 50문항, 제한시간 7초. 후보 120개에서 문항을 고르는 네 가지 검사와 오답을 만드는 세 원칙, 7초가 갈라놓는 것을 공개한다." />
+<link rel="canonical" href="https://www.mimmimlab.com/articles/quiz-criteria.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="밈밈 연구소" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="밈 능력고사는 어떻게 출제되는가 — 50문항 설계 기준" />
+<meta property="og:description" content="5단계 50문항, 제한시간 7초. 후보 120개에서 문항을 고르는 네 가지 검사와 오답을 만드는 세 원칙, 7초가 갈라놓는 것을 공개한다." />
+<meta property="og:url" content="https://www.mimmimlab.com/articles/quiz-criteria.html" />
+<meta property="og:image" content="https://www.mimmimlab.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="밈 능력고사는 어떻게 출제되는가 — 50문항 설계 기준" />
+<meta property="article:published_time" content="2026-12-14T09:00:00+09:00" />
+<meta property="article:modified_time" content="2026-12-14T09:00:00+09:00" />
+<meta property="article:section" content="출제 기준" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.mimmimlab.com/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mimmimlab.com/articles/quiz-criteria.html#article",
+      "headline": "밈 능력고사는 어떻게 출제되는가 — 50문항 설계 기준",
+      "description": "5단계 50문항, 제한시간 7초. 후보 120개에서 문항을 고르는 네 가지 검사와 오답을 만드는 세 원칙, 7초가 갈라놓는 것을 공개한다.",
+      "url": "https://www.mimmimlab.com/articles/quiz-criteria.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mimmimlab.com/articles/quiz-criteria.html"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "inLanguage": "ko-KR",
+      "articleSection": "출제 기준",
+      "keywords": "밈 능력고사, 출제 기준, 퀴즈 설계, 오답, 해설집",
+      "author": {
+        "@type": "Organization",
+        "name": "밈밈 연구소 편집팀",
+        "url": "https://www.mimmimlab.com/about.html"
+      },
+      "publisher": {
+        "@id": "https://www.mimmimlab.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://www.mimmimlab.com/articles.html#page"
+      },
+      "image": "https://www.mimmimlab.com/og-image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "인터넷 밈·신조어"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.mimmimlab.com/articles/quiz-criteria.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://www.mimmimlab.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "칼럼",
+          "item": "https://www.mimmimlab.com/articles.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "50문항 설계 기준",
+          "item": "https://www.mimmimlab.com/articles/quiz-criteria.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f3ea;
+    --paper: #fffdf7;
+    --ink: #171717;
+    --muted: #66635b;
+    --line: #d9d3c3;
+    --accent: #ff3b30;
+    --accent-soft: #ffe8e6;
+    --ok: #12804a;
+    --ok-soft: #e3f6ec;
+    --gold: #d98200;
+    --shadow: 0 10px 28px rgba(23, 23, 23, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --paper: #1e1e1c;
+      --ink: #f3f1ea;
+      --muted: #a39f93;
+      --line: #33322d;
+      --accent: #ff5a4f;
+      --accent-soft: rgba(255, 90, 79, 0.16);
+      --ok: #30c47a;
+      --ok-soft: rgba(48, 196, 122, 0.16);
+      --gold: #ffb020;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  body { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 16px 18px 0; }
+  a { color: inherit; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);
+    padding: 7px 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+  }
+  .top .brand { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: inherit; cursor: pointer; }
+  .brand-ico { width: 28px; height: 28px; object-fit: contain; display: block; flex: none; }
+  .top nav { display: flex; flex-wrap: nowrap; align-items: center; justify-content: flex-end; gap: 14px; }
+  .top nav a { text-decoration: none; color: var(--muted); }
+  .top nav a:hover { color: var(--ink); }
+  .top nav a.here { color: var(--accent); }
+  .kick { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; margin: 20px 0 6px; }
+  h1, h2.card-title {
+    font-family: "Black Han Sans", "Pretendard", sans-serif;
+    letter-spacing: -0.02em; word-break: keep-all;
+  }
+  h1 { font-size: 27px; line-height: 1.24; margin: 0 0 10px; }
+  .sub { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0 0 18px; word-break: keep-all; }
+
+  .crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 16px 0 0; font-size: 11.5px; color: var(--muted); }
+  .crumb a { text-decoration: none; }
+  .crumb a:hover { color: var(--ink); }
+  .crumb .sep { opacity: 0.45; }
+  .crumb .now { color: var(--ink); font-weight: 700; }
+
+  .art-label {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.05em;
+    color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 3px 8px; margin: 14px 0 9px;
+  }
+  .art-meta { font-size: 12px; color: var(--muted); margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+  .art-meta b { color: var(--ink); font-weight: 700; }
+
+  article.body {
+    background: var(--paper); border: 1.5px solid var(--ink); border-radius: 16px;
+    padding: 22px 18px 18px; box-shadow: var(--shadow);
+  }
+  article.body p { font-size: 14.5px; line-height: 1.82; margin: 0 0 14px; word-break: keep-all; }
+  article.body p b { font-weight: 800; }
+  .lead { font-size: 15.5px !important; font-weight: 700; line-height: 1.72 !important; }
+  .quote {
+    margin: 6px 0 16px; padding: 14px 15px; border-left: 4px solid var(--accent);
+    background: var(--bg); border-radius: 0 10px 10px 0;
+    font-size: 13.8px; line-height: 1.72; font-weight: 700; word-break: keep-all;
+  }
+  .sub-h {
+    font-size: 15px; font-weight: 800; margin: 22px 0 9px;
+    display: flex; align-items: center; gap: 7px; word-break: keep-all;
+  }
+  .sub-h::before { content: ""; width: 7px; height: 7px; background: var(--accent); border-radius: 2px; flex-shrink: 0; }
+  ul.points { list-style: none; margin: 0 0 15px; padding: 0; }
+  ul.points li {
+    position: relative; padding: 9px 0 9px 22px; font-size: 14px; line-height: 1.68;
+    border-bottom: 1px dashed var(--line); word-break: keep-all;
+  }
+  ul.points li:last-child { border-bottom: 0; }
+  ul.points li::before { content: "›"; position: absolute; left: 4px; top: 8px; color: var(--accent); font-weight: 900; }
+  ol.rank { list-style: none; margin: 0 0 15px; padding: 0; counter-reset: r; }
+  ol.rank li {
+    counter-increment: r; position: relative; padding: 12px 0 12px 38px;
+    border-bottom: 1px dashed var(--line); font-size: 14px; line-height: 1.72; word-break: keep-all;
+  }
+  ol.rank li:last-child { border-bottom: 0; }
+  ol.rank li::before {
+    content: counter(r); position: absolute; left: 0; top: 13px;
+    width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--paper);
+    font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+  }
+  ol.rank li b.word { display: block; font-size: 15px; margin-bottom: 4px; }
+  ol.rank li b.word em { font-style: normal; font-size: 11px; font-weight: 800; color: var(--ok); background: var(--ok-soft); border-radius: 5px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; }
+
+  .tbl { margin: 4px 0 18px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.data {
+    width: 100%; border-collapse: collapse; background: var(--paper);
+    border: 1.5px solid var(--line); border-radius: 12px; font-size: 12px; line-height: 1.55;
+    table-layout: auto;
+  }
+  table.data caption {
+    caption-side: top; text-align: left; font-size: 11.5px; font-weight: 700;
+    color: var(--muted); padding: 0 2px 7px; letter-spacing: 0.01em;
+  }
+  table.data th {
+    background: var(--bg); text-align: left; font-weight: 800; font-size: 11px;
+    color: var(--muted); padding: 8px 8px; border-bottom: 1px solid var(--line); letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+  table.data td { padding: 8px 8px; border-bottom: 1px solid var(--line); vertical-align: top; word-break: keep-all; }
+  table.data tr:last-child td { border-bottom: 0; }
+  table.data td:first-child { font-weight: 700; }
+
+  .cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .cta a {
+    flex: 1 1 46%; text-decoration: none; text-align: center;
+    border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 8px;
+    font-size: 12.5px; font-weight: 800; line-height: 1.35; background: var(--bg);
+  }
+  .cta a.main { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+  .rel { margin: 22px 0 0; }
+  .rel-head { font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 9px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips a {
+    font-size: 12px; font-weight: 700; text-decoration: none; color: var(--muted);
+    border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 12px; background: var(--paper);
+  }
+  .chips a:hover { color: var(--ink); border-color: var(--ink); }
+  .chips a::before { content: "#"; opacity: 0.45; margin-right: 2px; }
+
+  .pager { display: flex; gap: 9px; margin: 22px 0 0; }
+  .pager a {
+    flex: 1 1 0; min-width: 0; text-decoration: none; background: var(--paper);
+    border: 1.5px solid var(--ink); border-radius: 12px; padding: 11px 13px; box-shadow: var(--shadow);
+  }
+  .pager .dir { display: block; font-size: 10.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.06em; margin-bottom: 4px; }
+  .pager .ttl { display: block; font-size: 12.8px; font-weight: 800; line-height: 1.42; word-break: keep-all; }
+  .pager a.next { text-align: right; }
+  .pager a.solo { flex: 0 0 100%; text-align: center; }
+
+  .to-list { margin: 22px 0 0; font-size: 12.5px; font-weight: 700; }
+  .to-list a { text-decoration: none; color: var(--muted); }
+  .to-list a:hover { color: var(--ink); }
+  .backtop { text-align: center; margin: 22px 0 4px; font-size: 12.5px; }
+  footer {
+    margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line);
+    text-align: center; font-size: 12px; color: var(--muted); line-height: 1.8;
+  }
+  footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; margin-bottom: 6px; }
+  footer a { text-decoration: none; }
+  .site-foot nav { align-items: center; gap: 4px 6px; }
+  .site-foot nav a.brand-link { color: var(--ink); font-weight: 800; }
+  .site-foot nav a + a::before { content: "·"; margin-right: 8px; opacity: 0.45; font-weight: 400; }
+  .site-foot .domain { display: block; margin-top: 5px; font-size: 11.5px; opacity: 0.75; letter-spacing: 0.01em; }
+  @media (max-width: 400px) {
+    .top { font-size: 11.5px; }
+    .top nav { gap: 11px; }
+    h1 { font-size: 24.5px; }
+    article.body { padding: 20px 15px 16px; }
+    .pager .ttl { font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../index.html"><img class="brand-ico" src="../mascot-head.png" width="28" height="28" alt="" />밈밈 연구소</a>
+    <nav>
+      <a href="../memes.html">밈도감</a>
+      <a href="../articles.html" class="here">칼럼</a>
+      <a href="../guide.html">해설집</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+
+  <nav class="crumb" aria-label="위치">
+    <a href="../index.html">홈</a><span class="sep">›</span>
+    <a href="../articles.html">칼럼</a><span class="sep">›</span>
+    <span class="now">50문항 설계 기준</span>
+  </nav>
+
+  <span class="art-label">출제 기준</span>
+  <h1>밈 능력고사는 어떻게 출제되는가 — 50문항 설계 기준</h1>
+  <p class="art-meta"><b>밈밈 연구소 편집팀</b><span>·</span><time datetime="2026-12-14">2026.12.14</time><span>·</span><span>읽는 시간 7분</span></p>
+
+  <article class="body">
+<p class="lead">50문항은 감으로 고르지 않는다. 도감 129항목에서 후보를 뽑고, 한 문장으로 설명되는지 확인하고, 오답이 실제로 쓰이는 말인지 검사한다. 이 과정을 공개해 두면 문제를 푸는 쪽도 무엇을 준비해야 하는지 알 수 있다.</p>
+
+<p>
+  능력고사는 5단계, 단계마다 10문항입니다. 한 문항의 제한시간은 7초이고, 단계가 올라갈수록 묻는 것이
+  ‘뜻을 아는가’에서 ‘어디서 나왔는가’로 옮겨갑니다. 같은 7초라도 준비해야 하는 것이 다릅니다.
+</p>
+
+<div class="sub-h">단계 이름이 이렇게 붙은 이유</div>
+<p>
+  단계 이름은 계급이 아니라 놀이 이름입니다. LV.1 ‘디지털 석기시대’는 나이가 많은 사람을 뜻하는 말이 아니라,
+  최근 1~2년 사이에 들어온 말이 낯설게 느껴지는 상태를 가리킵니다. LV.2 ‘2016년 냉동인간’은 그때의 말투에서 멈춰 있는 상태,
+  LV.3 ‘영포티 의심자’는 세대 표지가 되는 말을 일부만 알아듣는 상태입니다. LV.4와 LV.5는 숏폼에서 만들어진 장면과
+  연도 단위 유래를 다룹니다. 이름이 세게 붙을수록 겁이 나지만, 실제로 묻는 것은 어휘의 범위뿐입니다.
+</p>
+
+<div class="tbl"><table class="data">
+  <caption class="cap">5단계가 각각 묻는 것</caption>
+  <thead>
+    <tr><th>단계</th><th>이름</th><th>문항</th><th>묻는 것</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>LV.1</td><td>디지털 석기시대</td><td>10</td><td>지난 1~2년 사이에 들어온 말의 뜻</td></tr>
+    <tr><td>LV.2</td><td>2016년 냉동인간</td><td>10</td><td>몇 해 전에 굳어진 말과 지금 쓰임의 차이</td></tr>
+    <tr><td>LV.3</td><td>영포티 의심자</td><td>10</td><td>세대 표지가 되는 말, 성격·사고 유형</td></tr>
+    <tr><td>LV.4</td><td>도파민 수액 24시간 투여중</td><td>10</td><td>숏폼에서 만들어진 장면과 문형</td></tr>
+    <tr><td>LV.5</td><td>릴스로 뇌 절여진 도파민 괴물</td><td>10</td><td>몬더그린, 올해의 단어, 연도 단위 유래</td></tr>
+  </tbody>
+</table></div>
+
+<div class="sub-h">후보 120개에서 50개로</div>
+<p>
+  출발점은 도감입니다. 도감에 실린 129항목 중에서 문제로 만들 수 있는 것을 먼저 고릅니다.
+  도감에 없는 말은 아무리 유행해도 후보에 올리지 않습니다. 해설에서 근거를 대야 하는데, 도감에 없으면
+  유래를 확인할 기준이 없기 때문입니다. 여기서 120개 안팎이 남습니다.
+</p>
+
+<p>그다음 네 가지를 차례로 검사합니다.</p>
+<ul class="points">
+  <li><b>한 문장으로 설명되는가</b> — 해설이 두 문장을 넘어가면 보기 네 개로 자를 수 없습니다. 여기서 절반 이상이 걸러집니다.</li>
+  <li><b>보기 네 개 안에서 갈리는가</b> — 오답이 너무 쉽거나 너무 멀면 변별력이 없습니다. 정답과 오답이 같은 분류에 속해야 고민이 생깁니다.</li>
+  <li><b>7초 안에 읽히는가</b> — 문제 문장이 길면 시간이 아니라 독해를 재게 됩니다. 문항 본문은 두 줄을 넘기지 않습니다.</li>
+  <li><b>해설에 남길 것이 있는가</b> — 틀린 사람이 읽고 배울 내용이 없으면 그 문항은 넣지 않습니다.</li>
+</ul>
+
+<div class="sub-h">오답을 만드는 세 가지 원칙</div>
+<p>
+  첫째, 오답도 실제로 쓰이는 말로 만듭니다. 존재하지 않는 단어를 넣으면 소거법으로 걸러지기 때문입니다.
+  오답은 대개 도감의 다른 항목에서 가져옵니다. 둘째, 아는 사람을 골탕 먹이지 않습니다.
+  정답을 아는 사람이 확신을 잃게 만드는 문항은 좋은 문항이 아닙니다. 함정은 모르는 사람에게만 작동해야 합니다.
+  셋째, 해설을 정답보다 길게 씁니다. 점수는 한 번의 결과지만 해설은 다음에 그 말을 만났을 때를 위한 것입니다.
+</p>
+
+<p>
+  오답 설계의 실제 예를 하나 들면 이렇습니다. “보고서 초안은 AI로 딸깍 했어”에서 ‘딸깍’의 뜻을 묻는 문항의 오답은
+  ‘밤새 키보드로 직접 타이핑해 냄’, ‘클릭 실수로 파일을 통째로 날림’, ‘회의에서 조용히 넘어가 버림’입니다.
+  세 오답이 모두 ‘딸깍’이라는 소리에서 나올 수 있는 해석이라, 소리만 기억한 사람은 소거법으로도 걸러지지 않습니다.
+  정답인 ‘AI에게 한 번 지시해 결과물을 뚝딱 얻어냄’까지 도달하려면 이 말이 어느 시기에 어떤 뜻으로 굳었는지를 알아야 합니다.
+</p>
+
+<div class="sub-h">7초가 하는 일</div>
+<p>
+  7초는 아는 말과 설명할 수 있는 말을 갈라놓습니다. 뜻을 외운 사람은 7초 안에 답하지만, 유래를 모르는 사람은
+  보기를 읽는 동안 시간이 끝납니다. 이 차이가 점수로 드러나도록 제한시간을 짧게 잡았습니다.
+  대신 문제 문장은 짧게 씁니다. 시간이 부족해서 틀린 것인지 몰라서 틀린 것인지 구분되지 않으면 시험이 아니라 반사신경 검사가 됩니다.
+</p>
+
+<div class="sub-h">문항은 한 번 만들고 끝나지 않는다</div>
+<p>
+  문항은 한 번 만들고 끝나지 않습니다. 도감에 새 항목이 들어오면 후보 목록도 함께 갱신하고,
+  이미 넣은 문항은 6개월에 한 번 다시 봅니다. 그사이 그 말이 사라졌으면 문제도 바꿉니다.
+  1년 전에 뜬 말이라도 여전히 쓰이면 남기고, 지난달에 뜬 말이라도 이미 사라졌으면 뺍니다.
+</p>
+
+<p>
+  시험을 본 뒤에는 점수보다 틀린 단계를 보는 편이 낫습니다. 어느 단계에서 멈췄는지가 지금 내 피드의 범위를 알려줍니다.
+  낮은 단계에서 멈춘 사람은 유행을 몰라서가 아니라 그 말을 쓸 자리가 없었을 가능성이 큽니다.
+  점수는 한 번의 결과이고, 단계는 다음에 어떤 말을 찾아볼지 정하는 지도에 가깝습니다.
+</p>
+
+<div class="quote">
+  좋은 문항은 틀렸을 때 배울 것이 남습니다. 나쁜 문항은 맞혀도 왜 맞았는지 모릅니다.
+</div>
+
+<p>
+  마지막 단계의 어려운 문항일수록 해설을 길게 쓰는 이유도 여기 있습니다.
+  시험은 한 번 보고 끝나지만, 해설집은 그 말을 다시 만날 때까지 남습니다.
+  문제를 푼 뒤에 해설을 한 번 읽는 것만으로도 다음에 같은 말이 대화에 나왔을 때 알아보는 확률이 달라집니다.
+</p>
+
+<div class="cta">
+  <a class="main" href="../index.html">5단계 50문항 풀어보기 →</a>
+  <a href="../guide.html">해설집 50문항 전체 보기</a>
+</div>
+  </article>
+
+  <div class="rel">
+    <div class="rel-head">이 칼럼에 나온 밈 · 도감에서 보기</div>
+    <div class="chips"><a href="../memes.html#meme-ttalkkak">딸깍</a><a href="../memes.html#meme-dujjonku">두쫀쿠</a><a href="../memes.html#meme-yareu">야르</a></div>
+  </div>
+
+  <p class="to-list"><a href="../articles.html">← 칼럼 전체 목록으로</a></p>
+  <div class="pager"><a class="prev" href="food-meme-lifespan.html"><span class="dir">← 이전 칼럼</span><span class="ttl">유행 음식의 수명 주기</span></a><a class="next" href="coinage-rules.html"><span class="dir">다음 칼럼 →</span><span class="ttl">신조어의 여섯 가지 규칙</span></a></div>
+
+  <p class="backtop"><a href="#top">↑ 맨 위로</a></p>
+
+  <footer class="site-foot">
+    <nav>
+      <a class="brand-link" href="../index.html">밈밈 연구소</a>
+      <a href="../articles.html">칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <span class="domain">mimmimlab.com</span>
+  </footer>
+</div>
+</body>
+</html>

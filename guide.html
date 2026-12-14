@@ -149,6 +149,31 @@
   .site-foot nav a.brand-link { color: var(--ink); font-weight: 800; }
   .site-foot nav a + a::before { content: "·"; margin-right: 8px; opacity: 0.45; font-weight: 400; }
   .site-foot .domain { display: block; margin-top: 5px; font-size: 11.5px; opacity: 0.75; letter-spacing: 0.01em; }
+
+  /* ── 문항별 앵커·목차(2-4) ── */
+  .toc {
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px;
+    padding: 13px 14px 6px; margin: 0 0 20px; box-shadow: var(--shadow);
+  }
+  .toc-head { font-size: 12.5px; font-weight: 800; margin: 0 0 4px; }
+  .toc-head span { display: block; font-size: 11px; font-weight: 500; line-height: 1.5; color: var(--muted); margin-top: 3px; word-break: keep-all; }
+  .toc-row { padding: 9px 0 8px; border-top: 1px dashed var(--line); }
+  .toc-lv {
+    display: flex; align-items: center; gap: 6px;
+    text-decoration: none; font-size: 12.5px; font-weight: 800; margin-bottom: 7px;
+  }
+  .toc-lv .toc-no { flex: none; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 800; color: var(--accent); letter-spacing: 0.04em; }
+  .toc-lv .toc-name { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .toc-lv .toc-cnt { flex: none; font-size: 10.5px; font-weight: 700; color: var(--muted); }
+  .toc-nums { display: flex; flex-wrap: wrap; gap: 4px; }
+  .toc-nums a {
+    min-width: 27px; padding: 4px 6px; text-align: center; text-decoration: none;
+    font-size: 11px; font-weight: 700; color: var(--muted);
+    background: var(--bg); border: 1px solid var(--line); border-radius: 7px;
+  }
+  .toc-nums a:hover { color: var(--ink); border-color: var(--muted); }
+  .qa { scroll-margin-top: 12px; }
+  .qa:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow); }
 </style>
 </head>
 <body>
@@ -174,20 +199,39 @@
 
   <a class="home-btn" href="index.html">← 능력고사 홈으로 돌아가기</a>
 
-  <div class="lvl-nav">
-      <a href="#lv1">LV.1</a>
-      <a href="#lv2">LV.2</a>
-      <a href="#lv3">LV.3</a>
-      <a href="#lv4">LV.4</a>
-      <a href="#lv5">LV.5</a>
-  </div>
-
+  <!-- TOC-2-4:START -->
+  <nav class="toc" aria-label="문항 목차">
+    <div class="toc-head">50문항 빠른 이동
+      <span>단계 이름을 누르면 그 단계 처음으로, 번호를 누르면 해당 문항으로 바로 갑니다.</span>
+    </div>
+    <div class="toc-row">
+      <a class="toc-lv" href="#lv1"><span class="toc-no">LV.1</span><span class="toc-name">🗿 디지털 석기시대</span><span class="toc-cnt">10문항</span></a>
+      <div class="toc-nums"><a href="#q1">1</a><a href="#q2">2</a><a href="#q3">3</a><a href="#q4">4</a><a href="#q5">5</a><a href="#q6">6</a><a href="#q7">7</a><a href="#q8">8</a><a href="#q9">9</a><a href="#q10">10</a></div>
+    </div>
+    <div class="toc-row">
+      <a class="toc-lv" href="#lv2"><span class="toc-no">LV.2</span><span class="toc-name">🦖 2016년 냉동인간</span><span class="toc-cnt">10문항</span></a>
+      <div class="toc-nums"><a href="#q11">11</a><a href="#q12">12</a><a href="#q13">13</a><a href="#q14">14</a><a href="#q15">15</a><a href="#q16">16</a><a href="#q17">17</a><a href="#q18">18</a><a href="#q19">19</a><a href="#q20">20</a></div>
+    </div>
+    <div class="toc-row">
+      <a class="toc-lv" href="#lv3"><span class="toc-no">LV.3</span><span class="toc-name">👔 영포티 의심자</span><span class="toc-cnt">10문항</span></a>
+      <div class="toc-nums"><a href="#q21">21</a><a href="#q22">22</a><a href="#q23">23</a><a href="#q24">24</a><a href="#q25">25</a><a href="#q26">26</a><a href="#q27">27</a><a href="#q28">28</a><a href="#q29">29</a><a href="#q30">30</a></div>
+    </div>
+    <div class="toc-row">
+      <a class="toc-lv" href="#lv4"><span class="toc-no">LV.4</span><span class="toc-name">💉 도파민 수액 24시간 투여중</span><span class="toc-cnt">10문항</span></a>
+      <div class="toc-nums"><a href="#q31">31</a><a href="#q32">32</a><a href="#q33">33</a><a href="#q34">34</a><a href="#q35">35</a><a href="#q36">36</a><a href="#q37">37</a><a href="#q38">38</a><a href="#q39">39</a><a href="#q40">40</a></div>
+    </div>
+    <div class="toc-row">
+      <a class="toc-lv" href="#lv5"><span class="toc-no">LV.5</span><span class="toc-name">🧠 릴스로 뇌 절여진 도파민 괴물</span><span class="toc-cnt">10문항</span></a>
+      <div class="toc-nums"><a href="#q41">41</a><a href="#q42">42</a><a href="#q43">43</a><a href="#q44">44</a><a href="#q45">45</a><a href="#q46">46</a><a href="#q47">47</a><a href="#q48">48</a><a href="#q49">49</a><a href="#q50">50</a></div>
+    </div>
+  </nav>
+  <!-- TOC-2-4:END -->
     <section class="lvl-sec" id="lv1">
       <div class="lvl-head">
         <div class="lvl-lv">LV.1 · 10문항</div>
         <h2 class="lvl-name">🗿 디지털 석기시대</h2>
       </div>
-      <article class="qa">
+      <article class="qa" id="q1">
         <div class="qa-tag">LV.1 · AI 밈</div>
         <h3 class="qa-q"><span class="num">1</span>'보고서 초안은 AI로 딸깍 했어'라고 할 때, '딸깍'의 뜻은?</h3>
         <ol class="opts">
@@ -198,7 +242,7 @@
         </ol>
         <p class="exp"><b>해설</b>마우스 누르는 소리에서 온 말이에요. 2026년 1월부터 10월 20일까지 SNS 언급 33만 건을 넘겨 그해 가장 많이 쓰인 밈으로 꼽혔죠. 편리함과 노력 없이 날로 먹는다는 비꼼이 같이 담겨 있어요.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q2">
         <div class="qa-tag">LV.1 · 디저트 밈</div>
         <h3 class="qa-q"><span class="num">2</span>2026년 초 오픈런과 품절 대란을 부른 디저트 줄임말 '두쫀쿠'는?</h3>
         <ol class="opts">
@@ -209,7 +253,7 @@
         </ol>
         <p class="exp"><b>해설</b>'두바이 쫀득쿠키'의 준말이에요. 피스타치오 크림과 카다이프가 들어간 쫀득한 쿠키로, 재료가 동나 편의점 제품까지 나왔죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q3">
         <div class="qa-tag">LV.1 · 챌린지 밈</div>
         <h3 class="qa-q"><span class="num">3</span>'체포하겠어' 챌린지에서 노랫말 대신 내 소원을 넣어 부르며 퍼진 말장난은?</h3>
         <ol class="opts">
@@ -220,7 +264,7 @@
         </ol>
         <p class="exp"><b>해설</b>아일릿 '체포하겠어'의 후렴이 '취뽀하겠어'로 들린다는 데서 시작해 취업·수능 응원으로 번졌어요. 손가락 총 하나면 누구나 따라 할 수 있었죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q4">
         <div class="qa-tag">LV.1 · 화제 인물</div>
         <h3 class="qa-q"><span class="num">4</span>1인칭 알바생 시점 조리 영상으로 1,400만 뷰를 넘기며 '유튜버빔'의 대명사가 된 사람은?</h3>
         <ol class="opts">
@@ -231,7 +275,7 @@
         </ol>
         <p class="exp"><b>해설</b>이삭토스트에서 4년째 일한 이순채 씨의 1인칭 토스트 조리 영상이 역주행했어요. 담담한 발언이 화제가 되고 본사가 500만 원 포상을 하면서, 다른 지점까지 손님이 몰렸죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q5">
         <div class="qa-tag">LV.1 · 챌린지 밈</div>
         <h3 class="qa-q"><span class="num">5</span>잠실야구장 응원단상에서 민소매로 무표정하게 최예나의 '캐치 캐치' 안무를 춰 역주행한 배우는?</h3>
         <ol class="opts">
@@ -242,7 +286,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 5월 웹예능 '워크맨' 야구장 일일 치어리더 촬영분의 직캠이 터졌어요. '이준도 이렇게 열심히 사는데 내가 뭐라고' 같은 자기반성 밈으로 번졌죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q6">
         <div class="qa-tag">LV.1 · 댓글 밈</div>
         <h3 class="qa-q"><span class="num">6</span>릴스 댓글 '이거 완전 장원영 불닭이다'에서 '장원영'이 뜻하는 것은?</h3>
         <ol class="opts">
@@ -253,7 +297,7 @@
         </ol>
         <p class="exp"><b>해설</b>마음에 쏙 드는 음식·물건·상태 앞에 '장원영'을 붙여요. '장원영 말랑이', 비주얼이 좋으면 '장원영급'처럼 정도를 재는 말로도 씁니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q7">
         <div class="qa-tag">LV.1 · 댓글 밈</div>
         <h3 class="qa-q"><span class="num">7</span>감동 영상에 눈물이 났을 때 '콘텐츠 때문에 운 게 아니다'라고 시치미 떼는 2026년 댓글 밈은?</h3>
         <ol class="opts">
@@ -264,7 +308,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 11월 릴스와 X 댓글에서 퍼졌어요. 특정 영상에서 나온 게 아니라 '마침 울려고 했음' 같은 변주가 붙으며 댓글 말투로 굳었죠. 감동은 인정하되 지고 싶지 않은 마음입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q8">
         <div class="qa-tag">LV.1 · 직장 밈</div>
         <h3 class="qa-q"><span class="num">8</span>출근을 '당한' 것처럼 '오다'에 '-어지다'를 붙여 말하는 2026년 직장인 밈은?</h3>
         <ol class="opts">
@@ -275,7 +319,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 11월 메신저 대화 캡처의 '회사 와졌어'가 X로 퍼졌어요. '학교 와졌어', '농구장 와졌어'처럼 장소만 바꿔 쓰는 틀이 됐죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q9">
         <div class="qa-tag">LV.1 · 음악 밈</div>
         <h3 class="qa-q"><span class="num">9</span>'매끈매끈하다 매끈매끈한' 가락에 아무 형용사나 넣어 부르는 이 챌린지는 어디서 시작됐을까요?</h3>
         <ol class="opts">
@@ -286,7 +330,7 @@
         </ol>
         <p class="exp"><b>해설</b>2025년 MBC 웹예능 '카니를 찾아서'에서 프랑스 출신 안무가 카니가 형용사를 리듬으로 외운 장면에서 시작됐어요. 수능 금지곡이라는 별명도 붙었죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q10">
         <div class="qa-tag">LV.1 · 건강 밈</div>
         <h3 class="qa-q"><span class="num">10</span>혈당 스파이크를 줄이고 천천히 늙자는 식습관·생활 키워드는?</h3>
         <ol class="opts">
@@ -304,7 +348,7 @@
         <div class="lvl-lv">LV.2 · 10문항</div>
         <h2 class="lvl-name">🦖 2016년 냉동인간</h2>
       </div>
-      <article class="qa">
+      <article class="qa" id="q11">
         <div class="qa-tag">LV.2 · 상황극 밈</div>
         <h3 class="qa-q"><span class="num">1</span>'윤정아 / 왜요 쌤'으로 주고받은 뒤 '○○하지 말랬지'를 붙이는 상황극 챌린지는?</h3>
         <ol class="opts">
@@ -315,7 +359,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 1월 초등학생 두 명이 개그우먼 정이랑의 학원 콩트 캐릭터를 따라 찍은 영상에서 시작됐어요. 아이돌들이 잇따라 참여하며 상반기 가장 멀리 퍼진 밈이 됐죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q12">
         <div class="qa-tag">LV.2 · 매시업 밈</div>
         <h3 class="qa-q"><span class="num">2</span>아이오아이 '갑자기' 가사에 양의지 응원가가 겹쳐 들리며 '잠 못 드는 밤' 밈이 된 매시업은?</h3>
         <ol class="opts">
@@ -326,7 +370,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 5월 야구 시즌과 맞물려 '양의지가 자동 재생된다'는 식으로 퍼졌어요. 잠들기 직전 머릿속에서 맴도는 멜로디를 자학하는 밈입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q13">
         <div class="qa-tag">LV.2 · 유행어</div>
         <h3 class="qa-q"><span class="num">3</span>앞뒤 맥락 없이 지역명을 외치며 분위기를 띄우는, 리센느 미나미에게서 시작된 유행어는?</h3>
         <ol class="opts">
@@ -337,7 +381,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 7월 리센느 미나미가 촬영 중 갸루 콘셉트로 외친 한마디에서 시작됐어요. '부산 야호', '대구 야호'처럼 지역만 바꿔 패러디했습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q14">
         <div class="qa-tag">LV.2 · 증시 밈</div>
         <h3 class="qa-q"><span class="num">4</span>증시 급등장에서 '지금 아니면 늦는다'는 조바심을 담아 퍼진 2026년 밈은?</h3>
         <ol class="opts">
@@ -348,7 +392,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 2월 반도체·증시 급등장에서 스포츠카 합성 이미지와 함께 퍼졌어요. 급락할 때는 '설명할 시간이 없어, 빨리 내려'로 뒤집어 씁니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q15">
         <div class="qa-tag">LV.2 · 입덕 밈</div>
         <h3 class="qa-q"><span class="num">5</span>엄청 칭찬해 놓고 문장 끝에 '팬은 아님'을 붙여 한 발 빼는 입덕 부정 밈은?</h3>
         <ol class="opts">
@@ -359,7 +403,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 10월 래퍼 스윙스를 칭찬하는 커뮤니티 글에 글쓴이가 줄마다 '팬은 아님'을 붙인 데서 퍼졌어요. 칭찬이 길수록 부정이 더 웃깁니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q16">
         <div class="qa-tag">LV.2 · 리액션 짤</div>
         <h3 class="qa-q"><span class="num">6</span>뾰족한 마법사 모자를 쓴 고양이가 노트북을 난타하는, 야근·마감을 빗댄 2026년 짤은?</h3>
         <ol class="opts">
@@ -370,7 +414,7 @@
         </ol>
         <p class="exp"><b>해설</b>화려한 판타지 복장과 키보드 난타의 대비가 웃음 포인트예요. 대단한 마법을 부릴 것 같은 차림과 달리 현실은 키보드 두드리기라는 점이 핵심입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q17">
         <div class="qa-tag">LV.2 · 리액션 짤</div>
         <h3 class="qa-q"><span class="num">7</span>어이없는 행동에 영혼 없이 천천히 박수로 응답하는 2026년 리액션 짤은?</h3>
         <ol class="opts">
@@ -381,7 +425,7 @@
         </ol>
         <p class="exp"><b>해설</b>칭찬이 아니라 '대단하시네' 쪽이에요. 사람 같은 손과 미묘한 미소로 천천히 박수 치는 AI 영상이 2026년 9~10월 리액션 밈으로 퍼졌습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q18">
         <div class="qa-tag">LV.2 · 신조어</div>
         <h3 class="qa-q"><span class="num">8</span>'눈 감으면 다시 살아난다'를 줄여, 다 끝난 줄 알았던 것이 되살아날 때 쓰는 말은?</h3>
         <ol class="opts">
@@ -392,7 +436,7 @@
         </ol>
         <p class="exp"><b>해설</b>'감다살'은 감으면 다시 살아난다는 뜻이고, 반대인 '감다죽'도 함께 써요. 접었다 싶던 인기나 콘텐츠가 다시 뜰 때 붙입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q19">
         <div class="qa-tag">LV.2 · 요리 패러디</div>
         <h3 class="qa-q"><span class="num">9</span>라면 한 봉지 끓이는 일도 영화처럼 웅장하게 연출하는 2026년 요리 패러디 밈은?</h3>
         <ol class="opts">
@@ -403,7 +447,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 11월 백발 주방장이 사람보다 큰 생선을 썰어내는 AI 영상에 지인 얼굴을 합성하는 포맷에서 퍼졌어요. 거창한 연출과 소박한 실제 요리의 낙차가 웃음이죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q20">
         <div class="qa-tag">LV.2 · 직장 밈</div>
         <h3 class="qa-q"><span class="num">10</span>정시 칼퇴는 못 하지만 눈치 보며 조금 일찍 일어서는 퇴근을 뭐라고 할까요?</h3>
         <ol class="opts">
@@ -421,7 +465,7 @@
         <div class="lvl-lv">LV.3 · 10문항</div>
         <h2 class="lvl-name">👔 영포티 의심자</h2>
       </div>
-      <article class="qa">
+      <article class="qa" id="q21">
         <div class="qa-tag">LV.3 · 숫자 밈</div>
         <h3 class="qa-q"><span class="num">1</span>뜻 없이 손동작과 함께 감탄사처럼 쓰이는, 2025년 말부터 2026년까지 이어진 숫자 밈은?</h3>
         <ol class="opts">
@@ -432,7 +476,7 @@
         </ol>
         <p class="exp"><b>해설</b>래퍼 스크릴라의 'Doot Doot (6 7)'에서 퍼져 영어권 올해의 단어까지 올랐어요. 무슨 뜻이냐고 물으면 설명할 수 없게 만든 것이 이 밈의 규칙입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q22">
         <div class="qa-tag">LV.3 · 감탄사</div>
         <h3 class="qa-q"><span class="num">2</span>기분이 좋을 때 '앗싸·오예' 대신 외치는 감탄사로, 기분 나쁠 때의 '샤갈'과 짝을 이루는 말은?</h3>
         <ol class="opts">
@@ -443,7 +487,7 @@
         </ol>
         <p class="exp"><b>해설</b>'야 야 야르는 기분 좋을 때, 샤 샤 샤갈은 기분 나쁠 때'라는 리듬으로 2026년까지 쓰이고 있어요. 어원은 확정되지 않았습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q23">
         <div class="qa-tag">LV.3 · 패션 밈</div>
         <h3 class="qa-q"><span class="num">3</span>옷차림이나 결과물이 촌스럽고 어설프게 느껴질 때 쓰는, 사람 외모에 붙이면 곧바로 비하가 되는 말은?</h3>
         <ol class="opts">
@@ -454,7 +498,7 @@
         </ol>
         <p class="exp"><b>해설</b>아바타 게임 '라인플레이'에서 '밤티'라는 닉네임 이용자의 아바타를 두고 오간 대화 캡처에서 시작됐어요. 2025년부터 다시 유행해 2026년에는 패션·디자인 평가로 쓰임이 넓어졌습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q24">
         <div class="qa-tag">LV.3 · 신조어</div>
         <h3 class="qa-q"><span class="num">4</span>'택배 찾아줘서 아자스~'라고 할 때, '아자스'의 뜻은?</h3>
         <ol class="opts">
@@ -465,7 +509,7 @@
         </ol>
         <p class="exp"><b>해설</b>일본 젊은 층이 '아리가토 고자이마스'를 '아자스'로 줄인 말이 2026년 틱톡을 타고 들어왔어요. 감사보다 대충 넘기기에 가깝고, 격식 있는 자리엔 어울리지 않습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q25">
         <div class="qa-tag">LV.3 · 게임 밈</div>
         <h3 class="qa-q"><span class="num">5</span>게임이 끝날 때 'GG'를 길게 늘여 부르던 '줴줴이야', 지금은 어떻게 쓰일까요?</h3>
         <ol class="opts">
@@ -476,7 +520,7 @@
         </ol>
         <p class="exp"><b>해설</b>스트리머 저라뎃이 승패가 기운 판에서 연달아 외친 클립에서 퍼졌어요. 지금은 '예?', '엄'처럼 맥 빠진 순간에 붙여 씁니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q26">
         <div class="qa-tag">LV.3 · 성격 테스트</div>
         <h3 class="qa-q"><span class="num">6</span>'사망자', '가난뱅이'처럼 웃픈 자학 유형으로 결과를 내는 2026년 성격 테스트는?</h3>
         <ol class="opts">
@@ -487,7 +531,7 @@
         </ol>
         <p class="exp"><b>해설</b>Silly Big Personality Test의 약자예요. 유형 이름이 세게 붙을수록 캡처가 잘 돼서 퍼졌고, 진지하게 쓰기보다 결과를 웃자고 돌리는 놀이에 가깝습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q27">
         <div class="qa-tag">LV.3 · 사주 테스트</div>
         <h3 class="qa-q"><span class="num">7</span>생년월일의 오행을 계산해 닮은 캐릭터와 궁합을 뽑아주는 2026년 8월 테스트는?</h3>
         <ol class="opts">
@@ -498,7 +542,7 @@
         </ol>
         <p class="exp"><b>해설</b>X와 스레드에서 링크가 돌며 퍼졌어요. 결과 캡처를 올리는 것 자체가 참여가 되는 구조라, 링크보다 결과 이미지가 먼저 퍼집니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q28">
         <div class="qa-tag">LV.3 · 사주 테스트</div>
         <h3 class="qa-q"><span class="num">8</span>생일로 나와 잘 맞는 '귀인'을 찾아, 결과를 인스타 스토리에 올리게 되는 2026년 9월 테스트는?</h3>
         <ol class="opts">
@@ -509,7 +553,7 @@
         </ol>
         <p class="exp"><b>해설</b>친구에게 직접 묻기 어려운 것을 링크 하나로 대신 묻는 방식이었어요. 스토리가 하루 만에 사라지는 것도 확산에 한몫했습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q29">
         <div class="qa-tag">LV.3 · 사고 밈</div>
         <h3 class="qa-q"><span class="num">9</span>남의 시선에 흔들리지 않고 내 하고 싶은 대로 사는 태도를 뜻하는 2026년 사고 밈은?</h3>
         <ol class="opts">
@@ -520,7 +564,7 @@
         </ol>
         <p class="exp"><b>해설</b>영화감독 장항준이 방송에서 보여준 태도가 2026년 2월부터 밈으로 정리됐어요. '원영적 사고'가 긍정으로 돌리는 쪽이라면 이쪽은 신경 끄기와 여유입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q30">
         <div class="qa-tag">LV.3 · 캐릭터 밈</div>
         <h3 class="qa-q"><span class="num">10</span>인도네시아 전통 보트 경주 '파추 잘루르' 뱃머리에서 선글라스 낀 소년이 무표정으로 리듬을 타는 밈은?</h3>
         <ol class="opts">
@@ -538,7 +582,7 @@
         <div class="lvl-lv">LV.4 · 10문항</div>
         <h2 class="lvl-name">💉 도파민 수액 24시간 투여중</h2>
       </div>
-      <article class="qa">
+      <article class="qa" id="q31">
         <div class="qa-tag">LV.4 · 챌린지 밈</div>
         <h3 class="qa-q"><span class="num">1</span>답이 안 나오는 현실 앞에서 해결 대신 엉뚱하게 춤을 추며 넘기는 2026년 회피형 밈은?</h3>
         <ol class="opts">
@@ -549,7 +593,7 @@
         </ol>
         <p class="exp"><b>해설</b>리센느 미나미가 낚시 촬영 중 반주 없이 즉흥으로 춘 장면에서 시작됐어요. 어색한 무표정과 일본식 레트로 팔 동작의 온도 차가 웃음이죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q32">
         <div class="qa-tag">LV.4 · 상황극 밈</div>
         <h3 class="qa-q"><span class="num">2</span>크리에이터 팔리아치의 출소 상황극에서 나와, 오랜만에 복귀한 사람을 과장되게 소개할 때 쓰는 대사는?</h3>
         <ol class="opts">
@@ -560,7 +604,7 @@
         </ol>
         <p class="exp"><b>해설</b>'그래! 검은 흑곰이 돌아왔다!' 같은 우렁찬 대사가 2026년 하반기 SNS에서 퍼졌어요. 장기 휴가 복귀나 라이브 컴백 인사에 붙입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q33">
         <div class="qa-tag">LV.4 · 대사 밈</div>
         <h3 class="qa-q"><span class="num">3</span>드라마 '스물다섯 스물하나'의 대사를 빌려, 빨리 끝났으면 싶은 순간을 반어로 표현하는 2026년 밈은?</h3>
         <ol class="opts">
@@ -571,7 +615,7 @@
         </ol>
         <p class="exp"><b>해설</b>리도어의 '영원은 그렇듯'이 깔린 숏폼에서 재유행했어요. 로맨틱한 원래 대사와 달리, 하기 싫은 일이 끝나지 않을 것 같은 마음을 비꼬는 쪽입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q34">
         <div class="qa-tag">LV.4 · 음식 밈</div>
         <h3 class="qa-q"><span class="num">4</span>수건처럼 둘둘 말아 크림을 채운, 올해 숏폼 먹방을 도배한 디저트는?</h3>
         <ol class="opts">
@@ -582,7 +626,7 @@
         </ol>
         <p class="exp"><b>해설</b>중국 '마오진젠(毛巾卷)'에서 온 디저트예요. 자르는 장면과 쫀득한 단면이 영상으로 잘 팔려 맛보다 모양이 먼저 화제가 됐습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q35">
         <div class="qa-tag">LV.4 · 밸런스 밈</div>
         <h3 class="qa-q"><span class="num">5</span>좌석 배치도에 최악·최애 캐릭터를 앉혀 두고 '너라면 어디 앉음?' 묻는 2026년 밸런스 밈은?</h3>
         <ol class="opts">
@@ -593,7 +637,7 @@
         </ol>
         <p class="exp"><b>해설</b>정답이 없는 질문이라 댓글 싸움이 붙기 쉽고 그래서 더 퍼졌어요. 최애와 최악을 한 칸씩 넣는 것이 포맷의 규칙입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q36">
         <div class="qa-tag">LV.4 · 모임 밈</div>
         <h3 class="qa-q"><span class="num">6</span>뒤풀이나 다음 약속 부담 없이 딱 한 가지 경험만 같이 하고 흩어지는 모임은?</h3>
         <ol class="opts">
@@ -604,7 +648,7 @@
         </ol>
         <p class="exp"><b>해설</b>'2차 없이'를 미리 말해 두는 게 예의가 된 모임 방식이에요. 관계를 끊는 게 아니라 한 번에 필요한 만큼만 만나는 거죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q37">
         <div class="qa-tag">LV.4 · 숏폼 밈</div>
         <h3 class="qa-q"><span class="num">7</span>AI로 만든 기괴한 캐릭터(운동화 신은 상어 등)와 엉터리 이탈리아어 음성이 붙어 유행한 밈 계열은?</h3>
         <ol class="opts">
@@ -615,7 +659,7 @@
         </ol>
         <p class="exp"><b>해설</b>운동화를 신은 상어 같은 캐릭터가 트랄랄레로 트랄랄라를 부르는 식이에요. 짧은 영상이 뇌를 녹이는 브레인롯 현상을 스스로 흉내 낸 장르라, 일부러 유치하고 반복적으로 만들어집니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q38">
         <div class="qa-tag">LV.4 · 말버릇 밈</div>
         <h3 class="qa-q"><span class="num">8</span>말끝마다 '대박삐', '선배삐'처럼 '삐'를 붙이던 2026년 말버릇의 원형은?</h3>
         <ol class="opts">
@@ -626,7 +670,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 8월 커뮤니티의 '삐에로 남친' 글에서 '삐에로 바이 삐에로'가 '삐바삐'로 줄었고, 거기서 말끝 '삐'가 떨어져 나왔어요.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q39">
         <div class="qa-tag">LV.4 · 중국어 밈</div>
         <h3 class="qa-q"><span class="num">9</span>중국 애니 캐릭터가 노려보는 장면과 함께 '누가 감히 상상했겠어'라는 뜻으로 쓰이는 밈은?</h3>
         <ol class="opts">
@@ -637,7 +681,7 @@
         </ol>
         <p class="exp"><b>해설</b>중국어 '谁敢想(쉐이칸샹)' 음성이 중독성 있게 퍼진 숏폼 밈이에요. 뜻보다 억양과 표정이 먼저 기억되는 유형입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q40">
         <div class="qa-tag">LV.4 · 취향 밈</div>
         <h3 class="qa-q"><span class="num">10</span>'가로등인데 왜 설레지? 나 인외콤인가 봐'에서 '인외콤'의 뜻은?</h3>
         <ol class="opts">
@@ -655,7 +699,7 @@
         <div class="lvl-lv">LV.5 · 10문항</div>
         <h2 class="lvl-name">🧠 릴스로 뇌 절여진 도파민 괴물</h2>
       </div>
-      <article class="qa">
+      <article class="qa" id="q41">
         <div class="qa-tag">LV.5 · 몬더그린</div>
         <h3 class="qa-q"><span class="num">1</span>'이혼앤비혼'은 2026년 어떤 계기로 퍼진 밈일까요?</h3>
         <ol class="opts">
@@ -666,7 +710,7 @@
         </ol>
         <p class="exp"><b>해설</b>A2O LITE 데뷔곡 'NEON' 후렴구가 한국어 '이혼앤비혼'처럼 들린다는 몬더그린에서 시작됐어요. 한 번 그렇게 들리면 원래 가사로 안 들린다는 반응이 퍼졌죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q42">
         <div class="qa-tag">LV.5 · 올해의 단어</div>
         <h3 class="qa-q"><span class="num">2</span>2026년 영어 사전 두 곳이 나란히 올해의 단어로 고른 '맥싱'과 '모깅', 둘의 차이는?</h3>
         <ol class="opts">
@@ -677,7 +721,7 @@
         </ol>
         <p class="exp"><b>해설</b>맥싱은 룩스맥싱·슬립맥싱처럼 끌어올리는 과정, 모깅은 나란히 섰을 때 상대를 묻히게 하는 결과예요. 딕셔너리닷컴과 콜린스가 각각 올해의 단어로 골랐죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q43">
         <div class="qa-tag">LV.5 · 언어 밈</div>
         <h3 class="qa-q"><span class="num">3</span>'이 글은 순수 자연저능으로 썼습니다'에서 '자연저능'이 뜻하는 것은?</h3>
         <ol class="opts">
@@ -688,7 +732,7 @@
         </ol>
         <p class="exp"><b>해설</b>'인공지능'의 인공을 자연으로, 지능을 저능으로 바꾼 말장난이에요. 세무사 시험 수석의 AI 부정행위 사건 뒤 '누구 솜씨냐'는 분위기에서 퍼졌죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q44">
         <div class="qa-tag">LV.5 · 콘서트 밈</div>
         <h3 class="qa-q"><span class="num">4</span>지수가 '인기가요' 무대 전에 관객에게 짧게 'Louder'라고 말한 장면에서 굳은 밈은?</h3>
         <ol class="opts">
@@ -699,7 +743,7 @@
         </ol>
         <p class="exp"><b>해설</b>큰 함성 뒤에 이어진 담담한 한마디가 반전으로 웃음을 줬어요. 지수가 직접 'ㄹㅏ우럴'이라고 적은 사진을 올리며 밈이 됐죠. 넷플릭스 코리아는 하품 소리 '라을라'와 엮어 패러디했습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q45">
         <div class="qa-tag">LV.5 · 게임 밈</div>
         <h3 class="qa-q"><span class="num">5</span>'L을 가져가'에서 L이 뜻하는 것은?</h3>
         <ol class="opts">
@@ -710,7 +754,7 @@
         </ol>
         <p class="exp"><b>해설</b>로블록스 게임 'RIVALS'의 감정표현이 원형으로, 2026년 로블록스 유튜버 권루트가 이 춤을 현실에서 따라 하며 '권루트 챌린지'가 됐어요. 이긴 쪽이 진 쪽을 놀리거나 자기 실수를 웃어넘길 때 씁니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q46">
         <div class="qa-tag">LV.5 · AI 신조어</div>
         <h3 class="qa-q"><span class="num">6</span>점심 메뉴부터 답장 문구까지, 크고 작은 결정을 AI에게 먼저 물어보는 2026년 신조어는?</h3>
         <ol class="opts">
@@ -721,7 +765,7 @@
         </ol>
         <p class="exp"><b>해설</b>AI 이름 '제미나이'와 '잼민이'를 닮은 소리에서 나온 말장난이에요. 어린이를 낮춰 부르는 '잼민이'와는 다른 말이고, 판단까지 넘기는 건 다르다는 지적도 붙습니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q47">
         <div class="qa-tag">LV.5 · 세대 밈</div>
         <h3 class="qa-q"><span class="num">7</span>나이가 아니라 감각으로 사람을 가르는, '유행을 못 따라가는 쪽'을 부르는 2026년 말은?</h3>
         <ol class="opts">
@@ -732,7 +776,7 @@
         </ol>
         <p class="exp"><b>해설</b>'영크크'는 보이그룹 코르티스의 곡 'YOUNGCREATORCREW'에서 나왔고, 반대편으로 '늙크크'가 생겼어요. 원곡의 공식 반대말은 '올크크'지만 실제로는 '늙크크'가 훨씬 많이 쓰입니다.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q48">
         <div class="qa-tag">LV.5 · 감탄 밈</div>
         <h3 class="qa-q"><span class="num">8</span>'난리'에 영국 여왕 이름을 붙여, 판이 엉망으로 뒤집힐 때 쓰는 과장 감탄은?</h3>
         <ol class="opts">
@@ -743,7 +787,7 @@
         </ol>
         <p class="exp"><b>해설</b>뜻보다 소리의 재미로 붙은 말이라, 좋은 일에 감탄할 때도 '감성 난리자베스'처럼 씁니다. 2026년 1월부터 SNS에서 퍼져 7월 언론의 신조어 해설 코너에 실렸어요.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q49">
         <div class="qa-tag">LV.5 · 소개팅 밈</div>
         <h3 class="qa-q"><span class="num">9</span>프로필 사진 대신 매시간 2초 영상으로 3일간 일상을 주고받은 뒤 만나는 소개팅은?</h3>
         <ol class="opts">
@@ -754,7 +798,7 @@
         </ol>
         <p class="exp"><b>해설</b>2026년 8월 무렵 소개팅 앱 사이에서 퍼졌어요. 잘 꾸민 사진 한 장보다 편집 없는 일상이 상대를 판단하는 재료가 됐죠.</p>
       </article>
-      <article class="qa">
+      <article class="qa" id="q50">
         <div class="qa-tag">LV.5 · 소비 키워드</div>
         <h3 class="qa-q"><span class="num">10</span>가성비보다 '내 기분'을 먼저 보는 소비 태도를 뜻하는 2026년 키워드는?</h3>
         <ol class="opts">
