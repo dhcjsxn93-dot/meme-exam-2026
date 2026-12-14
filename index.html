@@ -23,6 +23,44 @@
 <meta property="og:image:alt" content="2026 연말 밈·신조어 능력고사 - 밈밈 연구소" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://www.mimmimlab.com/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.mimmimlab.com/#organization",
+      "name": "밈밈 연구소",
+      "alternateName": "Mimmim Lab",
+      "url": "https://www.mimmimlab.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.mimmimlab.com/mascot.png",
+        "caption": "밈밈 연구소 고양이 소장님 캐릭터"
+      },
+      "image": "https://www.mimmimlab.com/og-image.png",
+      "email": "mimmimlab26@gmail.com",
+      "description": "2020년부터 2026년까지 인터넷에서 실제로 쓰인 밈과 신조어를 뜻·예문·유래로 정리하는 아카이브."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mimmimlab.com/#website",
+      "url": "https://www.mimmimlab.com/",
+      "name": "밈밈 연구소",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://www.mimmimlab.com/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.mimmimlab.com/memes.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #f6f3ea;
@@ -778,6 +816,74 @@
     .daily-badge.b-food { color: #ffc470; background: rgba(255, 196, 112, 0.15); }
   }
 
+  /* 하단 정적 안내: 무슨 사이트인지 + FAQ (퀴즈 아래에 두어 사용 흐름을 가리지 않는다) */
+  .about-site {
+    margin-top: 20px;
+    background: var(--paper);
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 18px 6px;
+    box-shadow: var(--shadow);
+  }
+  .about-site h2 {
+    font-size: 16.5px;
+    line-height: 1.4;
+    margin: 0 0 10px;
+    padding-left: 9px;
+    border-left: 3px solid var(--accent);
+    word-break: keep-all;
+  }
+  .about-site h2.faq-h { margin-top: 18px; }
+  .about-site p {
+    font-size: 13.5px;
+    line-height: 1.78;
+    margin: 0 0 11px;
+    word-break: keep-all;
+  }
+  .about-site .faq { border-top: 1px solid var(--line); }
+  .about-site .qa { border-bottom: 1px dashed var(--line); padding: 11px 0 10px; }
+  .about-site .qa .q {
+    position: relative;
+    font-size: 13.5px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 0 0 5px;
+    padding-left: 19px;
+    word-break: keep-all;
+  }
+  .about-site .qa .q::before {
+    content: "Q";
+    position: absolute;
+    left: 2px;
+    top: 0;
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--accent);
+  }
+  .about-site .qa .a {
+    font-size: 13px;
+    line-height: 1.72;
+    color: var(--muted);
+    margin: 0;
+    padding-left: 19px;
+  }
+  .about-site .more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 14px 0 12px;
+  }
+  .about-site .more a {
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1.5px solid var(--line);
+    border-radius: 9px;
+    padding: 7px 10px;
+  }
+
   /* 하단 푸터: 브랜드 · 소개 · 개인정보처리방침 */
   .site-foot {
     margin-top: 22px;
@@ -919,10 +1025,64 @@
     <div id="review-list" class="review-list hidden"></div>
   </section>
 
+  <!-- 하단 정적 안내: 사이트 소개 + FAQ (퀴즈 흐름을 가리지 않도록 맨 아래에 둔다) -->
+  <section class="about-site" id="about-site" aria-labelledby="about-site-title">
+    <h2 id="about-site-title">밈밈 연구소는 무엇을 하는 곳인가</h2>
+    <p>
+      밈밈 연구소는 2020년부터 2026년까지 인터넷에서 실제로 쓰인 밈과 신조어를 모아 두는 작은 아카이브입니다.
+      사전처럼 단어만 늘어놓지 않고, 그 말이 어느 장면에서 시작됐고 지금은 어떤 문장으로 쓰이는지를 함께 적습니다.
+      처음 온 사람은 위에서 시험을 한 번 풀어 보고, 궁금한 말을 도감에서 찾는 순서가 가장 빠릅니다.
+    </p>
+    <p>
+      사이트는 네 부분으로 나뉩니다. 위쪽의 <b>밈·신조어 능력고사</b>는 5단계 50문항으로 내 어휘 감각을 확인하는 시험이고,
+      <b>밈 도감</b>은 129개 항목을 뜻·예문·유래로 정리한 목록입니다. <b>칼럼</b>은 유행이 생기고 사라지는 흐름을 길게 읽는 글,
+      <b>해설집</b>은 시험 50문항의 정답과 해설을 한 번에 보는 페이지입니다. 넷은 서로 이어져 있어서 시험에서 헷갈린 말을
+      도감과 해설집에서 바로 찾아볼 수 있습니다.
+    </p>
+    <p>
+      문제와 그림, 글은 모두 밈밈 연구소가 직접 만들고 고칩니다. 도감의 그림은 원작 캐릭터와 인물을 고양이 소장님으로 다시 그린
+      비공식 팬 일러스트이며, 원작과 인물의 권리는 각 권리자에게 있습니다. 유행이 빠른 주제라 확인된 범위와 추정을 구분해 적고,
+      틀린 부분은 제보를 받은 뒤 본문과 해설을 고칩니다. 회원가입도, 개인정보 입력도 없이 누구나 무료로 볼 수 있습니다.
+      도감은 매주 월요일과 목요일에 새로 뜬 밈을 확인해 갱신하고, 마지막 정리일을 페이지마다 적어 둡니다.
+    </p>
+
+    <h2 class="faq-h">자주 묻는 질문</h2>
+    <div class="faq">
+      <div class="qa">
+        <p class="q">이용하는 데 돈이 드나요?</p>
+        <p class="a">모든 콘텐츠가 무료입니다. 회원가입, 로그인, 결제 절차가 없고 개인정보를 입력받지도 않습니다. 운영 비용은 사이트에 게재되는 광고로 충당하며, 광고가 문제와 글의 판단에 영향을 주지는 않습니다. 광고를 차단해도 모든 콘텐츠를 그대로 볼 수 있습니다.</p>
+      </div>
+      <div class="qa">
+        <p class="q">시험 기록이 서버에 저장되나요?</p>
+        <p class="a">저장되지 않습니다. 레벨별 최고 점수와 통과 여부만 내 브라우저(localStorage)에 남고 외부로 보내지 않습니다. 브라우저 기록을 지우면 함께 사라지고, 다른 기기와 점수가 이어지지도 않습니다. 같은 레벨을 다시 풀어도 이전 기록은 최고 점수만 남습니다.</p>
+      </div>
+      <div class="qa">
+        <p class="q">시험 중에는 왜 정답을 알려 주지 않나요?</p>
+        <p class="a">같은 문제를 다시 풀 때 답을 외워서 고르지 않게 하려는 것입니다. 시험이 끝나면 결과 화면의 ‘오답·해설’에서 틀린 문항만 확인할 수 있고, 50문항 전체 정답과 유래는 해설집에 모아 두었습니다.</p>
+      </div>
+      <div class="qa">
+        <p class="q">밈은 어떤 기준으로 고르나요?</p>
+        <p class="a">지금도 실제로 쓰이는 말인지를 먼저 봅니다. 몇 해 전에 뜬 말이라도 여전히 쓰이면 유행한 해를 표시해 남기고, 최근에 떴어도 이미 사라졌으면 넣지 않습니다. 뜻이 바뀐 말은 새 쓰임을 덧붙이고, 확인된 범위와 추정을 구분해 적습니다. 독자 제보로 들어온 말도 같은 기준으로 확인한 뒤 다음 갱신에 반영합니다.</p>
+      </div>
+      <div class="qa">
+        <p class="q">문의나 제보는 어디로 하나요?</p>
+        <p class="a">mimmimlab26@gmail.com으로 보내 주시면 됩니다. 뜻이나 유래가 틀린 부분, 정답이 애매한 문제, 깨진 링크, 그림 삭제 요청을 같은 창구에서 받습니다. 문제가 된 페이지 주소를 함께 적어 주시면 더 빠르게 확인할 수 있습니다.</p>
+      </div>
+    </div>
+
+    <div class="more">
+      <a href="memes.html">밈 도감 129선</a>
+      <a href="guide.html">50문항 해설집</a>
+      <a href="articles.html">밈 트렌드 칼럼</a>
+      <a href="about.html">사이트 소개</a>
+    </div>
+  </section>
+
   <footer class="site-foot">
     <nav>
       <a class="brand-link" href="index.html">밈밈 연구소</a>
       <a href="about.html">소개</a>
+      <a href="terms.html">이용약관</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
     <span class="domain">mimmimlab.com</span>
